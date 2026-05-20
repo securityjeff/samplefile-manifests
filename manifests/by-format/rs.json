@@ -1,0 +1,86 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "rs",
+  "count": 6,
+  "api_url": "https://samplefile.com/samples/api/random?format=rs",
+  "files": [
+    {
+      "name": "rs_sample_file_1MB.rs",
+      "category": "code",
+      "format": "rs",
+      "extension": ".rs",
+      "mime_type": "application/rls-services+xml",
+      "size_bytes": 1048576,
+      "size_human": "1.0 MB",
+      "sha256": "0b1da431bb4b532647808460bfc6da671148ec8e566bf5c0cc28501db47bf849",
+      "download_url": "https://samplefile.com/samples/download/code/rs/rs_sample_file_1MB.rs/",
+      "format_url": "https://samplefile.com/samples/code/rs/",
+      "manifest_url": "https://samplefile.com/samples/code/rs/manifest.json"
+    },
+    {
+      "name": "rs_sample_file_200KB.rs",
+      "category": "code",
+      "format": "rs",
+      "extension": ".rs",
+      "mime_type": "application/rls-services+xml",
+      "size_bytes": 204800,
+      "size_human": "200.0 KB",
+      "sha256": "2382c741ad3eb36a92804d6e20983c3b85038c8b7c72e1ad5f89a13d7b0ab211",
+      "download_url": "https://samplefile.com/samples/download/code/rs/rs_sample_file_200KB.rs/",
+      "format_url": "https://samplefile.com/samples/code/rs/",
+      "manifest_url": "https://samplefile.com/samples/code/rs/manifest.json"
+    },
+    {
+      "name": "rs_sample_file_2MB.rs",
+      "category": "code",
+      "format": "rs",
+      "extension": ".rs",
+      "mime_type": "application/rls-services+xml",
+      "size_bytes": 2097199,
+      "size_human": "2.0 MB",
+      "sha256": "114f44a846087da7f1ad74c9fb5f7153284fb8312090a1ad692278c4a5436382",
+      "download_url": "https://samplefile.com/samples/download/code/rs/rs_sample_file_2MB.rs/",
+      "format_url": "https://samplefile.com/samples/code/rs/",
+      "manifest_url": "https://samplefile.com/samples/code/rs/manifest.json"
+    },
+    {
+      "name": "rs_sample_file_500KB.rs",
+      "category": "code",
+      "format": "rs",
+      "extension": ".rs",
+      "mime_type": "application/rls-services+xml",
+      "size_bytes": 512000,
+      "size_human": "500.0 KB",
+      "sha256": "10c773e31fb02de386f86ffd1f3409569c692612e2eab5f93dadb0966025dcc4",
+      "download_url": "https://samplefile.com/samples/download/code/rs/rs_sample_file_500KB.rs/",
+      "format_url": "https://samplefile.com/samples/code/rs/",
+      "manifest_url": "https://samplefile.com/samples/code/rs/manifest.json"
+    },
+    {
+      "name": "rs_sample_file_50KB.rs",
+      "category": "code",
+      "format": "rs",
+      "extension": ".rs",
+      "mime_type": "application/rls-services+xml",
+      "size_bytes": 51200,
+      "size_human": "50.0 KB",
+      "sha256": "1043a8e23747263b20f0c55d1784edc07def5ae77a35b1ad2923b0d2ec295b9f",
+      "download_url": "https://samplefile.com/samples/download/code/rs/rs_sample_file_50KB.rs/",
+      "format_url": "https://samplefile.com/samples/code/rs/",
+      "manifest_url": "https://samplefile.com/samples/code/rs/manifest.json"
+    },
+    {
+      "name": "rs_sample_file_5MB.rs",
+      "category": "code",
+      "format": "rs",
+      "extension": ".rs",
+      "mime_type": "application/rls-services+xml",
+      "size_bytes": 5242916,
+      "size_human": "5.0 MB",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "download_url": "https://samplefile.com/samples/download/code/rs/rs_sample_file_5MB.rs/",
+      "format_url": "https://samplefile.com/samples/code/rs/",
+      "manifest_url": "https://samplefile.com/samples/code/rs/manifest.json"
+    }
+  ]
+}

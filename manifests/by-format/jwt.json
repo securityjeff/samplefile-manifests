@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "jwt",
+  "count": 4,
+  "api_url": "https://samplefile.com/samples/api/random?format=jwt",
+  "files": [
+    {
+      "name": "jwt_expired_refresh_token_sample.jwt",
+      "category": "data",
+      "format": "jwt",
+      "extension": ".jwt",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 351,
+      "size_human": "351 B",
+      "sha256": "11af1edda374aa502a0dd8d71cb96dce5e9eb7c181039fe0bcf9307b3d7cce95",
+      "download_url": "https://samplefile.com/samples/download/data/jwt/jwt_expired_refresh_token_sample.jwt/",
+      "format_url": "https://samplefile.com/samples/data/jwt/",
+      "manifest_url": "https://samplefile.com/samples/data/jwt/manifest.json"
+    },
+    {
+      "name": "jwt_hs256_access_token_sample.jwt",
+      "category": "data",
+      "format": "jwt",
+      "extension": ".jwt",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 365,
+      "size_human": "365 B",
+      "sha256": "210386f5a7b43d07cf65ed4438364bd400fab4da9829bb5ed2b6899d7f3b9106",
+      "download_url": "https://samplefile.com/samples/download/data/jwt/jwt_hs256_access_token_sample.jwt/",
+      "format_url": "https://samplefile.com/samples/data/jwt/",
+      "manifest_url": "https://samplefile.com/samples/data/jwt/manifest.json"
+    },
+    {
+      "name": "jwt_invalid_signature_sample.jwt",
+      "category": "data",
+      "format": "jwt",
+      "extension": ".jwt",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 347,
+      "size_human": "347 B",
+      "sha256": "2ac8f2d916dba4c7f772e26e91cb6d96e4f4c5b8cd8615122738bde158f30e24",
+      "download_url": "https://samplefile.com/samples/download/data/jwt/jwt_invalid_signature_sample.jwt/",
+      "format_url": "https://samplefile.com/samples/data/jwt/",
+      "manifest_url": "https://samplefile.com/samples/data/jwt/manifest.json"
+    },
+    {
+      "name": "jwt_service_claims_token_sample.jwt",
+      "category": "data",
+      "format": "jwt",
+      "extension": ".jwt",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 500,
+      "size_human": "500 B",
+      "sha256": "ed5020bec3c736aae42276f21ca207559754247965060b3b620e41ebdc72d05e",
+      "download_url": "https://samplefile.com/samples/download/data/jwt/jwt_service_claims_token_sample.jwt/",
+      "format_url": "https://samplefile.com/samples/data/jwt/",
+      "manifest_url": "https://samplefile.com/samples/data/jwt/manifest.json"
+    }
+  ]
+}

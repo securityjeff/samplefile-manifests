@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "7z",
+  "count": 4,
+  "api_url": "https://samplefile.com/samples/api/random?format=7z",
+  "files": [
+    {
+      "name": "7z_sample_file_1MB.7z",
+      "category": "archive",
+      "format": "7z",
+      "extension": ".7z",
+      "mime_type": "application/x-7z-compressed",
+      "size_bytes": 1048706,
+      "size_human": "1.0 MB",
+      "sha256": "7e264b5bfde5b1a5748c08dd5afaa29c5943c6ca96d2c37ede3d1a4456766643",
+      "download_url": "https://samplefile.com/samples/download/archive/7z/7z_sample_file_1MB.7z/",
+      "format_url": "https://samplefile.com/samples/archive/7z/",
+      "manifest_url": "https://samplefile.com/samples/archive/7z/manifest.json"
+    },
+    {
+      "name": "7z_sample_file_200KB.7z",
+      "category": "archive",
+      "format": "7z",
+      "extension": ".7z",
+      "mime_type": "application/x-7z-compressed",
+      "size_bytes": 204930,
+      "size_human": "200.1 KB",
+      "sha256": "1e7f07e72d4c9814f501c31cf8da4b98d04dfbd28ac469e2b9312e70ae8a2df6",
+      "download_url": "https://samplefile.com/samples/download/archive/7z/7z_sample_file_200KB.7z/",
+      "format_url": "https://samplefile.com/samples/archive/7z/",
+      "manifest_url": "https://samplefile.com/samples/archive/7z/manifest.json"
+    },
+    {
+      "name": "7z_sample_file_500KB.7z",
+      "category": "archive",
+      "format": "7z",
+      "extension": ".7z",
+      "mime_type": "application/x-7z-compressed",
+      "size_bytes": 512130,
+      "size_human": "500.1 KB",
+      "sha256": "6fe07da5018c94e1b104934a2ad0f099919979f8926a7852af2c69e733966335",
+      "download_url": "https://samplefile.com/samples/download/archive/7z/7z_sample_file_500KB.7z/",
+      "format_url": "https://samplefile.com/samples/archive/7z/",
+      "manifest_url": "https://samplefile.com/samples/archive/7z/manifest.json"
+    },
+    {
+      "name": "7z_sample_file_50KB.7z",
+      "category": "archive",
+      "format": "7z",
+      "extension": ".7z",
+      "mime_type": "application/x-7z-compressed",
+      "size_bytes": 51330,
+      "size_human": "50.1 KB",
+      "sha256": "0d0a2379b68282b99619b011736d02181d0bbb6729588a4459cd19e5e0895a71",
+      "download_url": "https://samplefile.com/samples/download/archive/7z/7z_sample_file_50KB.7z/",
+      "format_url": "https://samplefile.com/samples/archive/7z/",
+      "manifest_url": "https://samplefile.com/samples/archive/7z/manifest.json"
+    }
+  ]
+}

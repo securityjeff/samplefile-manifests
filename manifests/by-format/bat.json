@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "bat",
+  "count": 4,
+  "api_url": "https://samplefile.com/samples/api/random?format=bat",
+  "files": [
+    {
+      "name": "bat_sample_file_1MB.bat",
+      "category": "code",
+      "format": "bat",
+      "extension": ".bat",
+      "mime_type": "application/x-msdownload",
+      "size_bytes": 1048576,
+      "size_human": "1.0 MB",
+      "sha256": "61aaf0b5e732247210cca6ebc39b7fc258ce5fddba0132fbdbc5c7cbae660ae2",
+      "download_url": "https://samplefile.com/samples/download/code/bat/bat_sample_file_1MB.bat/",
+      "format_url": "https://samplefile.com/samples/code/bat/",
+      "manifest_url": "https://samplefile.com/samples/code/bat/manifest.json"
+    },
+    {
+      "name": "bat_sample_file_200KB.bat",
+      "category": "code",
+      "format": "bat",
+      "extension": ".bat",
+      "mime_type": "application/x-msdownload",
+      "size_bytes": 204800,
+      "size_human": "200.0 KB",
+      "sha256": "156decfc67e8010da6f862bcd24e3e83b72be2f1ae60e0c564be65e78e003160",
+      "download_url": "https://samplefile.com/samples/download/code/bat/bat_sample_file_200KB.bat/",
+      "format_url": "https://samplefile.com/samples/code/bat/",
+      "manifest_url": "https://samplefile.com/samples/code/bat/manifest.json"
+    },
+    {
+      "name": "bat_sample_file_500KB.bat",
+      "category": "code",
+      "format": "bat",
+      "extension": ".bat",
+      "mime_type": "application/x-msdownload",
+      "size_bytes": 512000,
+      "size_human": "500.0 KB",
+      "sha256": "b3e66415ec742d4b4936ca3dd63b7b3212ed11dd2e977d3a663649652642160b",
+      "download_url": "https://samplefile.com/samples/download/code/bat/bat_sample_file_500KB.bat/",
+      "format_url": "https://samplefile.com/samples/code/bat/",
+      "manifest_url": "https://samplefile.com/samples/code/bat/manifest.json"
+    },
+    {
+      "name": "bat_sample_file_50KB.bat",
+      "category": "code",
+      "format": "bat",
+      "extension": ".bat",
+      "mime_type": "application/x-msdownload",
+      "size_bytes": 51200,
+      "size_human": "50.0 KB",
+      "sha256": "30da99aed9a630b4f6bccc937e70519e5e18e37b8ca62ae986181882330d8062",
+      "download_url": "https://samplefile.com/samples/download/code/bat/bat_sample_file_50KB.bat/",
+      "format_url": "https://samplefile.com/samples/code/bat/",
+      "manifest_url": "https://samplefile.com/samples/code/bat/manifest.json"
+    }
+  ]
+}

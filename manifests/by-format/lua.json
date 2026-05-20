@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "lua",
+  "count": 4,
+  "api_url": "https://samplefile.com/samples/api/random?format=lua",
+  "files": [
+    {
+      "name": "lua_sample_file_1MB.lua",
+      "category": "code",
+      "format": "lua",
+      "extension": ".lua",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 1048576,
+      "size_human": "1.0 MB",
+      "sha256": "90b9dc91d1dc2b1e2eac60ad57214b492c2de5f810f745ee6d8504e14115a3d1",
+      "download_url": "https://samplefile.com/samples/download/code/lua/lua_sample_file_1MB.lua/",
+      "format_url": "https://samplefile.com/samples/code/lua/",
+      "manifest_url": "https://samplefile.com/samples/code/lua/manifest.json"
+    },
+    {
+      "name": "lua_sample_file_200KB.lua",
+      "category": "code",
+      "format": "lua",
+      "extension": ".lua",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 204800,
+      "size_human": "200.0 KB",
+      "sha256": "da664e315d9a1510892ada117101bf8e008cd8f1bd25e7ade94706c199a5af66",
+      "download_url": "https://samplefile.com/samples/download/code/lua/lua_sample_file_200KB.lua/",
+      "format_url": "https://samplefile.com/samples/code/lua/",
+      "manifest_url": "https://samplefile.com/samples/code/lua/manifest.json"
+    },
+    {
+      "name": "lua_sample_file_500KB.lua",
+      "category": "code",
+      "format": "lua",
+      "extension": ".lua",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 512000,
+      "size_human": "500.0 KB",
+      "sha256": "1edcfc2b382d8bdb5d044c7f34d5f4b71a00b4137567b020e9cb1e75255beada",
+      "download_url": "https://samplefile.com/samples/download/code/lua/lua_sample_file_500KB.lua/",
+      "format_url": "https://samplefile.com/samples/code/lua/",
+      "manifest_url": "https://samplefile.com/samples/code/lua/manifest.json"
+    },
+    {
+      "name": "lua_sample_file_50KB.lua",
+      "category": "code",
+      "format": "lua",
+      "extension": ".lua",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 51200,
+      "size_human": "50.0 KB",
+      "sha256": "80a8d85e45251e8cc8940de9d9d435109af981dc238fbaf311b9001092fc7bb9",
+      "download_url": "https://samplefile.com/samples/download/code/lua/lua_sample_file_50KB.lua/",
+      "format_url": "https://samplefile.com/samples/code/lua/",
+      "manifest_url": "https://samplefile.com/samples/code/lua/manifest.json"
+    }
+  ]
+}

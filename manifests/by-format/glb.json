@@ -1,0 +1,47 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "glb",
+  "count": 3,
+  "api_url": "https://samplefile.com/samples/api/random?format=glb",
+  "files": [
+    {
+      "name": "glb_box_preview_sample.glb",
+      "category": "three-d",
+      "format": "glb",
+      "extension": ".glb",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 892,
+      "size_human": "892 B",
+      "sha256": "f7547dac8566a8b588bd0bfc1640e62f7fca5722ab15bc874b593f668da62cf4",
+      "download_url": "https://samplefile.com/samples/download/three-d/glb/glb_box_preview_sample.glb/",
+      "format_url": "https://samplefile.com/samples/three-d/glb/",
+      "manifest_url": "https://samplefile.com/samples/three-d/glb/manifest.json"
+    },
+    {
+      "name": "glb_material_chip_sample.glb",
+      "category": "three-d",
+      "format": "glb",
+      "extension": ".glb",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 928,
+      "size_human": "928 B",
+      "sha256": "78a7a6a737e186f187bfe7c8e0f7cb47a0f1020d76510aeeb1ec2b8d8677573e",
+      "download_url": "https://samplefile.com/samples/download/three-d/glb/glb_material_chip_sample.glb/",
+      "format_url": "https://samplefile.com/samples/three-d/glb/",
+      "manifest_url": "https://samplefile.com/samples/three-d/glb/manifest.json"
+    },
+    {
+      "name": "glb_scene_node_sample.glb",
+      "category": "three-d",
+      "format": "glb",
+      "extension": ".glb",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 920,
+      "size_human": "920 B",
+      "sha256": "824f256d241d12bce2e6b2f5d50ff6c0031d49d6179486329a43c8b77c8b5b28",
+      "download_url": "https://samplefile.com/samples/download/three-d/glb/glb_scene_node_sample.glb/",
+      "format_url": "https://samplefile.com/samples/three-d/glb/",
+      "manifest_url": "https://samplefile.com/samples/three-d/glb/manifest.json"
+    }
+  ]
+}

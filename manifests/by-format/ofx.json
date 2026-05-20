@@ -1,0 +1,47 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "ofx",
+  "count": 3,
+  "api_url": "https://samplefile.com/samples/api/random?format=ofx",
+  "files": [
+    {
+      "name": "ofx_checking_statement_sample.ofx",
+      "category": "data",
+      "format": "ofx",
+      "extension": ".ofx",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 1802,
+      "size_human": "1.8 KB",
+      "sha256": "8511eb578221a4472400a6d65d7debfb381f081235e6801efb727fc8b0a5e73f",
+      "download_url": "https://samplefile.com/samples/download/data/ofx/ofx_checking_statement_sample.ofx/",
+      "format_url": "https://samplefile.com/samples/data/ofx/",
+      "manifest_url": "https://samplefile.com/samples/data/ofx/manifest.json"
+    },
+    {
+      "name": "ofx_credit_card_statement_sample.ofx",
+      "category": "data",
+      "format": "ofx",
+      "extension": ".ofx",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 1205,
+      "size_human": "1.2 KB",
+      "sha256": "9b9e6b51841df2bd2843cdc73a8fc9acdf01aa01a2123e8da4224398a993da79",
+      "download_url": "https://samplefile.com/samples/download/data/ofx/ofx_credit_card_statement_sample.ofx/",
+      "format_url": "https://samplefile.com/samples/data/ofx/",
+      "manifest_url": "https://samplefile.com/samples/data/ofx/manifest.json"
+    },
+    {
+      "name": "ofx_loan_activity_sample.ofx",
+      "category": "data",
+      "format": "ofx",
+      "extension": ".ofx",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 1006,
+      "size_human": "1006 B",
+      "sha256": "55207903d6c79d2fa527499ff9079bc68313050759923fd79f33eae9c2956ce1",
+      "download_url": "https://samplefile.com/samples/download/data/ofx/ofx_loan_activity_sample.ofx/",
+      "format_url": "https://samplefile.com/samples/data/ofx/",
+      "manifest_url": "https://samplefile.com/samples/data/ofx/manifest.json"
+    }
+  ]
+}

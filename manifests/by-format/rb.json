@@ -1,0 +1,86 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "rb",
+  "count": 6,
+  "api_url": "https://samplefile.com/samples/api/random?format=rb",
+  "files": [
+    {
+      "name": "rb_sample_file_1MB.rb",
+      "category": "code",
+      "format": "rb",
+      "extension": ".rb",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 1048623,
+      "size_human": "1.0 MB",
+      "sha256": "906e292b9c626977d98475a4ddc13143a7001c5191b7326f7c815b90764dbf71",
+      "download_url": "https://samplefile.com/samples/download/code/rb/rb_sample_file_1MB.rb/",
+      "format_url": "https://samplefile.com/samples/code/rb/",
+      "manifest_url": "https://samplefile.com/samples/code/rb/manifest.json"
+    },
+    {
+      "name": "rb_sample_file_200KB.rb",
+      "category": "code",
+      "format": "rb",
+      "extension": ".rb",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 204800,
+      "size_human": "200.0 KB",
+      "sha256": "5b2435679cbbd820bddc50195283ebd657a68c1958c07b6cf3a362998c238230",
+      "download_url": "https://samplefile.com/samples/download/code/rb/rb_sample_file_200KB.rb/",
+      "format_url": "https://samplefile.com/samples/code/rb/",
+      "manifest_url": "https://samplefile.com/samples/code/rb/manifest.json"
+    },
+    {
+      "name": "rb_sample_file_2MB.rb",
+      "category": "code",
+      "format": "rb",
+      "extension": ".rb",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 2097187,
+      "size_human": "2.0 MB",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "download_url": "https://samplefile.com/samples/download/code/rb/rb_sample_file_2MB.rb/",
+      "format_url": "https://samplefile.com/samples/code/rb/",
+      "manifest_url": "https://samplefile.com/samples/code/rb/manifest.json"
+    },
+    {
+      "name": "rb_sample_file_500KB.rb",
+      "category": "code",
+      "format": "rb",
+      "extension": ".rb",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 512000,
+      "size_human": "500.0 KB",
+      "sha256": "0a2f098edc059d7be7d0fb32e7afcf07319b7dd5da66411048b562c5341a0242",
+      "download_url": "https://samplefile.com/samples/download/code/rb/rb_sample_file_500KB.rb/",
+      "format_url": "https://samplefile.com/samples/code/rb/",
+      "manifest_url": "https://samplefile.com/samples/code/rb/manifest.json"
+    },
+    {
+      "name": "rb_sample_file_50KB.rb",
+      "category": "code",
+      "format": "rb",
+      "extension": ".rb",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 51200,
+      "size_human": "50.0 KB",
+      "sha256": "9e98fec6a329a78fc9848c560021e68a36c6e27389e4325beb366c2212ce0eba",
+      "download_url": "https://samplefile.com/samples/download/code/rb/rb_sample_file_50KB.rb/",
+      "format_url": "https://samplefile.com/samples/code/rb/",
+      "manifest_url": "https://samplefile.com/samples/code/rb/manifest.json"
+    },
+    {
+      "name": "rb_sample_file_5MB.rb",
+      "category": "code",
+      "format": "rb",
+      "extension": ".rb",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 5242903,
+      "size_human": "5.0 MB",
+      "sha256": "247e28f2af92e793e3bbc5fe46c7c5d84a0c33d792b10364377cb7d0f1b243f9",
+      "download_url": "https://samplefile.com/samples/download/code/rb/rb_sample_file_5MB.rb/",
+      "format_url": "https://samplefile.com/samples/code/rb/",
+      "manifest_url": "https://samplefile.com/samples/code/rb/manifest.json"
+    }
+  ]
+}

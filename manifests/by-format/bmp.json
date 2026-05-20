@@ -1,0 +1,99 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "bmp",
+  "count": 7,
+  "api_url": "https://samplefile.com/samples/api/random?format=bmp",
+  "files": [
+    {
+      "name": "bmp_1000x600_sample_file_2.3MB.bmp",
+      "category": "image",
+      "format": "bmp",
+      "extension": ".3MB.bmp",
+      "mime_type": "image/bmp",
+      "size_bytes": 2400138,
+      "size_human": "2.3 MB",
+      "sha256": "16c0271914c6b028c3cf04ad09827a4dd931cd85610aa48a39daf566053f3bd8",
+      "download_url": "https://samplefile.com/samples/download/image/bmp/bmp_1000x600_sample_file_2.3MB.bmp/",
+      "format_url": "https://samplefile.com/samples/image/bmp/",
+      "manifest_url": "https://samplefile.com/samples/image/bmp/manifest.json"
+    },
+    {
+      "name": "bmp_100x100_sample_file_40KB.bmp",
+      "category": "image",
+      "format": "bmp",
+      "extension": ".bmp",
+      "mime_type": "image/bmp",
+      "size_bytes": 40138,
+      "size_human": "39.2 KB",
+      "sha256": "d298b5c7d4d5fa8a91664c788a86dad092d7aff29a47b19dd04659eddaa3d0a5",
+      "download_url": "https://samplefile.com/samples/download/image/bmp/bmp_100x100_sample_file_40KB.bmp/",
+      "format_url": "https://samplefile.com/samples/image/bmp/",
+      "manifest_url": "https://samplefile.com/samples/image/bmp/manifest.json"
+    },
+    {
+      "name": "bmp_1920x1080_sample_file_5.9MB.bmp",
+      "category": "image",
+      "format": "bmp",
+      "extension": ".9MB.bmp",
+      "mime_type": "image/bmp",
+      "size_bytes": 6220854,
+      "size_human": "5.9 MB",
+      "sha256": "2da1700c3a252bc2381f8d514d62b451129b3315dcae792b325c919df6c9ec79",
+      "download_url": "https://samplefile.com/samples/download/image/bmp/bmp_1920x1080_sample_file_5.9MB.bmp/",
+      "format_url": "https://samplefile.com/samples/image/bmp/",
+      "manifest_url": "https://samplefile.com/samples/image/bmp/manifest.json"
+    },
+    {
+      "name": "bmp_2000x1200_sample_file_9.2MB.bmp",
+      "category": "image",
+      "format": "bmp",
+      "extension": ".2MB.bmp",
+      "mime_type": "image/bmp",
+      "size_bytes": 9600138,
+      "size_human": "9.2 MB",
+      "sha256": "702e30333be93ece811c7f55dae73d918a9e9d27ad7cd53d5a70d8ec90e78124",
+      "download_url": "https://samplefile.com/samples/download/image/bmp/bmp_2000x1200_sample_file_9.2MB.bmp/",
+      "format_url": "https://samplefile.com/samples/image/bmp/",
+      "manifest_url": "https://samplefile.com/samples/image/bmp/manifest.json"
+    },
+    {
+      "name": "bmp_200x200_sample_file_118KB.bmp",
+      "category": "image",
+      "format": "bmp",
+      "extension": ".bmp",
+      "mime_type": "image/bmp",
+      "size_bytes": 120054,
+      "size_human": "117.2 KB",
+      "sha256": "6b3be81743f6e8ede4e9b56d5b2e2a2bc68d7e3a61707a1d9575b665c4d2f0aa",
+      "download_url": "https://samplefile.com/samples/download/image/bmp/bmp_200x200_sample_file_118KB.bmp/",
+      "format_url": "https://samplefile.com/samples/image/bmp/",
+      "manifest_url": "https://samplefile.com/samples/image/bmp/manifest.json"
+    },
+    {
+      "name": "bmp_500x300_sample_file_587KB.bmp",
+      "category": "image",
+      "format": "bmp",
+      "extension": ".bmp",
+      "mime_type": "image/bmp",
+      "size_bytes": 600138,
+      "size_human": "586.1 KB",
+      "sha256": "3176880a52c00c52b6f629a4ed305e416e884f4fdceba57d5ea38bac829221b0",
+      "download_url": "https://samplefile.com/samples/download/image/bmp/bmp_500x300_sample_file_587KB.bmp/",
+      "format_url": "https://samplefile.com/samples/image/bmp/",
+      "manifest_url": "https://samplefile.com/samples/image/bmp/manifest.json"
+    },
+    {
+      "name": "bmp_800x600_sample_file_1.4MB.bmp",
+      "category": "image",
+      "format": "bmp",
+      "extension": ".4MB.bmp",
+      "mime_type": "image/bmp",
+      "size_bytes": 1440054,
+      "size_human": "1.4 MB",
+      "sha256": "ff59fe40754a68fc431ea527089c3887188371b8eed115286b889d8f1600523a",
+      "download_url": "https://samplefile.com/samples/download/image/bmp/bmp_800x600_sample_file_1.4MB.bmp/",
+      "format_url": "https://samplefile.com/samples/image/bmp/",
+      "manifest_url": "https://samplefile.com/samples/image/bmp/manifest.json"
+    }
+  ]
+}

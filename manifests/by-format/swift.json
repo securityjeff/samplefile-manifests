@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "swift",
+  "count": 4,
+  "api_url": "https://samplefile.com/samples/api/random?format=swift",
+  "files": [
+    {
+      "name": "swift_sample_file_1MB.swift",
+      "category": "code",
+      "format": "swift",
+      "extension": ".swift",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 1048576,
+      "size_human": "1.0 MB",
+      "sha256": "f243ea74130c75ae37b426ed3d9247a391a5c69ca27ba888d02b282f7ac5a668",
+      "download_url": "https://samplefile.com/samples/download/code/swift/swift_sample_file_1MB.swift/",
+      "format_url": "https://samplefile.com/samples/code/swift/",
+      "manifest_url": "https://samplefile.com/samples/code/swift/manifest.json"
+    },
+    {
+      "name": "swift_sample_file_200KB.swift",
+      "category": "code",
+      "format": "swift",
+      "extension": ".swift",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 204800,
+      "size_human": "200.0 KB",
+      "sha256": "a6c8655b93153ebb02eb5863f33c867fc938e2ec60f34a9a0df4ad971f010b35",
+      "download_url": "https://samplefile.com/samples/download/code/swift/swift_sample_file_200KB.swift/",
+      "format_url": "https://samplefile.com/samples/code/swift/",
+      "manifest_url": "https://samplefile.com/samples/code/swift/manifest.json"
+    },
+    {
+      "name": "swift_sample_file_500KB.swift",
+      "category": "code",
+      "format": "swift",
+      "extension": ".swift",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 519120,
+      "size_human": "507.0 KB",
+      "sha256": "86cb206ab037915617388158eeeaebe3b8d296cb27593e014506e313e611a583",
+      "download_url": "https://samplefile.com/samples/download/code/swift/swift_sample_file_500KB.swift/",
+      "format_url": "https://samplefile.com/samples/code/swift/",
+      "manifest_url": "https://samplefile.com/samples/code/swift/manifest.json"
+    },
+    {
+      "name": "swift_sample_file_50KB.swift",
+      "category": "code",
+      "format": "swift",
+      "extension": ".swift",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 51200,
+      "size_human": "50.0 KB",
+      "sha256": "9b30356a53524f01cc19819ce425334d2e69a0e9499d1cc99242f52d346ac9b9",
+      "download_url": "https://samplefile.com/samples/download/code/swift/swift_sample_file_50KB.swift/",
+      "format_url": "https://samplefile.com/samples/code/swift/",
+      "manifest_url": "https://samplefile.com/samples/code/swift/manifest.json"
+    }
+  ]
+}

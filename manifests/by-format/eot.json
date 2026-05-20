@@ -1,0 +1,21 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "eot",
+  "count": 1,
+  "api_url": "https://samplefile.com/samples/api/random?format=eot",
+  "files": [
+    {
+      "name": "font.eot",
+      "category": "font",
+      "format": "eot",
+      "extension": ".eot",
+      "mime_type": "application/vnd.ms-fontobject",
+      "size_bytes": 759916,
+      "size_human": "742.1 KB",
+      "sha256": "f85a8e01868dfb25e830f4ec5e5153bd5aeab8ade8360680fd285808c07bf918",
+      "download_url": "https://samplefile.com/samples/download/font/eot/font.eot/",
+      "format_url": "https://samplefile.com/samples/font/eot/",
+      "manifest_url": "https://samplefile.com/samples/font/eot/manifest.json"
+    }
+  ]
+}

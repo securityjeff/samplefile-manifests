@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "xlsx",
+  "count": 4,
+  "api_url": "https://samplefile.com/samples/api/random?format=xlsx",
+  "files": [
+    {
+      "name": "xlsx_formula_recalc_sample.xlsx",
+      "category": "document",
+      "format": "xlsx",
+      "extension": ".xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "size_bytes": 2824,
+      "size_human": "2.8 KB",
+      "sha256": "f08a2494f697dc2c980faef083bf07f1fa76bc98fa9b84b75e6ab4b96ae5b604",
+      "download_url": "https://samplefile.com/samples/download/document/xlsx/xlsx_formula_recalc_sample.xlsx/",
+      "format_url": "https://samplefile.com/samples/document/xlsx/",
+      "manifest_url": "https://samplefile.com/samples/document/xlsx/manifest.json"
+    },
+    {
+      "name": "xlsx_inventory_two_sheet_sample.xlsx",
+      "category": "document",
+      "format": "xlsx",
+      "extension": ".xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "size_bytes": 3208,
+      "size_human": "3.1 KB",
+      "sha256": "23ec535664cc82a4a24b65c417ec3f6392d7a3cee9062fc50de5be537a072aab",
+      "download_url": "https://samplefile.com/samples/download/document/xlsx/xlsx_inventory_two_sheet_sample.xlsx/",
+      "format_url": "https://samplefile.com/samples/document/xlsx/",
+      "manifest_url": "https://samplefile.com/samples/document/xlsx/manifest.json"
+    },
+    {
+      "name": "xlsx_monthly_budget_sample.xlsx",
+      "category": "document",
+      "format": "xlsx",
+      "extension": ".xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "size_bytes": 2829,
+      "size_human": "2.8 KB",
+      "sha256": "a36e46fc78660b7854864cde421d4fe98013011a6d03f579993c9331df42db36",
+      "download_url": "https://samplefile.com/samples/download/document/xlsx/xlsx_monthly_budget_sample.xlsx/",
+      "format_url": "https://samplefile.com/samples/document/xlsx/",
+      "manifest_url": "https://samplefile.com/samples/document/xlsx/manifest.json"
+    },
+    {
+      "name": "xlsx_wide_table_sample.xlsx",
+      "category": "document",
+      "format": "xlsx",
+      "extension": ".xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "size_bytes": 3027,
+      "size_human": "3.0 KB",
+      "sha256": "bfb260e93898129a2c65dae94ac9e37507681a93f5b82e92bb485c8040bc732e",
+      "download_url": "https://samplefile.com/samples/download/document/xlsx/xlsx_wide_table_sample.xlsx/",
+      "format_url": "https://samplefile.com/samples/document/xlsx/",
+      "manifest_url": "https://samplefile.com/samples/document/xlsx/manifest.json"
+    }
+  ]
+}

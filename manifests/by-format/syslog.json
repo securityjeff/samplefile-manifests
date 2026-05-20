@@ -1,0 +1,73 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "syslog",
+  "count": 5,
+  "api_url": "https://samplefile.com/samples/api/random?format=syslog",
+  "files": [
+    {
+      "name": "syslog_auth_failure_sample.syslog",
+      "category": "log",
+      "format": "syslog",
+      "extension": ".syslog",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 252,
+      "size_human": "252 B",
+      "sha256": "5ba8564936f08796c8bc025d8df76a2b3318debc02b3c5833b9d9f1f179402eb",
+      "download_url": "https://samplefile.com/samples/download/log/syslog/syslog_auth_failure_sample.syslog/",
+      "format_url": "https://samplefile.com/samples/log/syslog/",
+      "manifest_url": "https://samplefile.com/samples/log/syslog/manifest.json"
+    },
+    {
+      "name": "syslog_sample_file_1MB.syslog",
+      "category": "log",
+      "format": "syslog",
+      "extension": ".syslog",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 1048576,
+      "size_human": "1.0 MB",
+      "sha256": "0f79d24e5751b1a07cbb5a651276ede3b1c0b2d270aec1cc155316d247156e37",
+      "download_url": "https://samplefile.com/samples/download/log/syslog/syslog_sample_file_1MB.syslog/",
+      "format_url": "https://samplefile.com/samples/log/syslog/",
+      "manifest_url": "https://samplefile.com/samples/log/syslog/manifest.json"
+    },
+    {
+      "name": "syslog_sample_file_200KB.syslog",
+      "category": "log",
+      "format": "syslog",
+      "extension": ".syslog",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 204800,
+      "size_human": "200.0 KB",
+      "sha256": "51365e848c12ebe819681ed0c45155962582b92893b92ae73d7f4204eb9d325c",
+      "download_url": "https://samplefile.com/samples/download/log/syslog/syslog_sample_file_200KB.syslog/",
+      "format_url": "https://samplefile.com/samples/log/syslog/",
+      "manifest_url": "https://samplefile.com/samples/log/syslog/manifest.json"
+    },
+    {
+      "name": "syslog_sample_file_500KB.syslog",
+      "category": "log",
+      "format": "syslog",
+      "extension": ".syslog",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 520128,
+      "size_human": "507.9 KB",
+      "sha256": "9428a401b91006f71e217a440a51d5510ec4ec5af438c230afe66f054c19775f",
+      "download_url": "https://samplefile.com/samples/download/log/syslog/syslog_sample_file_500KB.syslog/",
+      "format_url": "https://samplefile.com/samples/log/syslog/",
+      "manifest_url": "https://samplefile.com/samples/log/syslog/manifest.json"
+    },
+    {
+      "name": "syslog_sample_file_50KB.syslog",
+      "category": "log",
+      "format": "syslog",
+      "extension": ".syslog",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 51200,
+      "size_human": "50.0 KB",
+      "sha256": "66791d10b2a19e7922261a0c32462acb893a0e9fd091a436fa5b1bf85410c8be",
+      "download_url": "https://samplefile.com/samples/download/log/syslog/syslog_sample_file_50KB.syslog/",
+      "format_url": "https://samplefile.com/samples/log/syslog/",
+      "manifest_url": "https://samplefile.com/samples/log/syslog/manifest.json"
+    }
+  ]
+}

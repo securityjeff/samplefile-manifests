@@ -1,0 +1,47 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "vcf",
+  "count": 3,
+  "api_url": "https://samplefile.com/samples/api/random?format=vcf",
+  "files": [
+    {
+      "name": "vcf_single_contact_sample.vcf",
+      "category": "document",
+      "format": "vcf",
+      "extension": ".vcf",
+      "mime_type": "text/x-vcard",
+      "size_bytes": 241,
+      "size_human": "241 B",
+      "sha256": "27137dc6a3cc5ba167e91ce8017880ade3ecf485b3b955c10e2b6c493d9f8e1a",
+      "download_url": "https://samplefile.com/samples/download/document/vcf/vcf_single_contact_sample.vcf/",
+      "format_url": "https://samplefile.com/samples/document/vcf/",
+      "manifest_url": "https://samplefile.com/samples/document/vcf/manifest.json"
+    },
+    {
+      "name": "vcf_team_directory_sample.vcf",
+      "category": "document",
+      "format": "vcf",
+      "extension": ".vcf",
+      "mime_type": "text/x-vcard",
+      "size_bytes": 299,
+      "size_human": "299 B",
+      "sha256": "e7242eb416233c282f25fb416343dbbf48544076872c983838543fa5ab53fe3d",
+      "download_url": "https://samplefile.com/samples/download/document/vcf/vcf_team_directory_sample.vcf/",
+      "format_url": "https://samplefile.com/samples/document/vcf/",
+      "manifest_url": "https://samplefile.com/samples/document/vcf/manifest.json"
+    },
+    {
+      "name": "vcf_unicode_contact_sample.vcf",
+      "category": "document",
+      "format": "vcf",
+      "extension": ".vcf",
+      "mime_type": "text/x-vcard",
+      "size_bytes": 220,
+      "size_human": "220 B",
+      "sha256": "30f9ef159795e3fa3dceeea2d70d6c0f95dff3be53873f62e8d558daca805b0a",
+      "download_url": "https://samplefile.com/samples/download/document/vcf/vcf_unicode_contact_sample.vcf/",
+      "format_url": "https://samplefile.com/samples/document/vcf/",
+      "manifest_url": "https://samplefile.com/samples/document/vcf/manifest.json"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "cookie",
+  "count": 4,
+  "api_url": "https://samplefile.com/samples/api/random?format=cookie",
+  "files": [
+    {
+      "name": "cookie_cookiejar_export_sample.cookie",
+      "category": "data",
+      "format": "cookie",
+      "extension": ".cookie",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 158,
+      "size_human": "158 B",
+      "sha256": "99b235cfbe8da805cb4fe1c8ebe2a81d0b5dc6be3a00c18a9c7d0987878c16d6",
+      "download_url": "https://samplefile.com/samples/download/data/cookie/cookie_cookiejar_export_sample.cookie/",
+      "format_url": "https://samplefile.com/samples/data/cookie/",
+      "manifest_url": "https://samplefile.com/samples/data/cookie/manifest.json"
+    },
+    {
+      "name": "cookie_invalid_samesite_sample.cookie",
+      "category": "data",
+      "format": "cookie",
+      "extension": ".cookie",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 143,
+      "size_human": "143 B",
+      "sha256": "61c05691311bad0c65932b7532e7197e318cfd240af77b4416f5176db4050de8",
+      "download_url": "https://samplefile.com/samples/download/data/cookie/cookie_invalid_samesite_sample.cookie/",
+      "format_url": "https://samplefile.com/samples/data/cookie/",
+      "manifest_url": "https://samplefile.com/samples/data/cookie/manifest.json"
+    },
+    {
+      "name": "cookie_request_header_sample.cookie",
+      "category": "data",
+      "format": "cookie",
+      "extension": ".cookie",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 91,
+      "size_human": "91 B",
+      "sha256": "89bb23baa029cd8e877f3a66a2206bc87fe9ad16eaeedf2793253a60d89d908a",
+      "download_url": "https://samplefile.com/samples/download/data/cookie/cookie_request_header_sample.cookie/",
+      "format_url": "https://samplefile.com/samples/data/cookie/",
+      "manifest_url": "https://samplefile.com/samples/data/cookie/manifest.json"
+    },
+    {
+      "name": "cookie_set_cookie_response_sample.cookie",
+      "category": "data",
+      "format": "cookie",
+      "extension": ".cookie",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 238,
+      "size_human": "238 B",
+      "sha256": "23f17e9752fc1fec077ba1cede1948a445325203a07e9ef3d40a1fc98fce6f17",
+      "download_url": "https://samplefile.com/samples/download/data/cookie/cookie_set_cookie_response_sample.cookie/",
+      "format_url": "https://samplefile.com/samples/data/cookie/",
+      "manifest_url": "https://samplefile.com/samples/data/cookie/manifest.json"
+    }
+  ]
+}

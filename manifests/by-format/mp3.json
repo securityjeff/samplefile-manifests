@@ -1,0 +1,99 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "mp3",
+  "count": 7,
+  "api_url": "https://samplefile.com/samples/api/random?format=mp3",
+  "files": [
+    {
+      "name": "mp3_15s_sample_file_236KB.mp3",
+      "category": "audio",
+      "format": "mp3",
+      "extension": ".mp3",
+      "mime_type": "audio/mpeg",
+      "size_bytes": 241206,
+      "size_human": "235.6 KB",
+      "sha256": "ebe0fee517435dafab793051d681e7c3f6f33589f36b9f4cc3636e4db4fdfd83",
+      "download_url": "https://samplefile.com/samples/download/audio/mp3/mp3_15s_sample_file_236KB.mp3/",
+      "format_url": "https://samplefile.com/samples/audio/mp3/",
+      "manifest_url": "https://samplefile.com/samples/audio/mp3/manifest.json"
+    },
+    {
+      "name": "mp3_30s_sample_file_470KB.mp3",
+      "category": "audio",
+      "format": "mp3",
+      "extension": ".mp3",
+      "mime_type": "audio/mpeg",
+      "size_bytes": 481115,
+      "size_human": "469.8 KB",
+      "sha256": "6d51c2b6719515b6357d681e09b9411e431d476d2b9cf16ad407352fd0061ccf",
+      "download_url": "https://samplefile.com/samples/download/audio/mp3/mp3_30s_sample_file_470KB.mp3/",
+      "format_url": "https://samplefile.com/samples/audio/mp3/",
+      "manifest_url": "https://samplefile.com/samples/audio/mp3/manifest.json"
+    },
+    {
+      "name": "mp3_5s_sample_file_80KB.mp3",
+      "category": "audio",
+      "format": "mp3",
+      "extension": ".mp3",
+      "mime_type": "audio/mpeg",
+      "size_bytes": 81128,
+      "size_human": "79.2 KB",
+      "sha256": "1a5bc75f38494f5b00676397ec2e85ef35847ccfaca3b21582df364eaae5b4a3",
+      "download_url": "https://samplefile.com/samples/download/audio/mp3/mp3_5s_sample_file_80KB.mp3/",
+      "format_url": "https://samplefile.com/samples/audio/mp3/",
+      "manifest_url": "https://samplefile.com/samples/audio/mp3/manifest.json"
+    },
+    {
+      "name": "mp3_60s_sample_file_939KB.mp3",
+      "category": "audio",
+      "format": "mp3",
+      "extension": ".mp3",
+      "mime_type": "audio/mpeg",
+      "size_bytes": 960932,
+      "size_human": "938.4 KB",
+      "sha256": "ccea0b3a8bef6cb58f5e0226b165fa71cda007f5118e9950172691215dbad308",
+      "download_url": "https://samplefile.com/samples/download/audio/mp3/mp3_60s_sample_file_939KB.mp3/",
+      "format_url": "https://samplefile.com/samples/audio/mp3/",
+      "manifest_url": "https://samplefile.com/samples/audio/mp3/manifest.json"
+    },
+    {
+      "name": "mp3_music_loop_sample.mp3",
+      "category": "audio",
+      "format": "mp3",
+      "extension": ".mp3",
+      "mime_type": "audio/mpeg",
+      "size_bytes": 97009,
+      "size_human": "94.7 KB",
+      "sha256": "b62f7ce2dddc0281306cadb30561b8cbe8d6bddc9dac6eea14a119977f619d48",
+      "download_url": "https://samplefile.com/samples/download/audio/mp3/mp3_music_loop_sample.mp3/",
+      "format_url": "https://samplefile.com/samples/audio/mp3/",
+      "manifest_url": "https://samplefile.com/samples/audio/mp3/manifest.json"
+    },
+    {
+      "name": "mp3_sample_file_10MB.mp3",
+      "category": "audio",
+      "format": "mp3",
+      "extension": ".mp3",
+      "mime_type": "audio/mpeg",
+      "size_bytes": 10561035,
+      "size_human": "10.1 MB",
+      "sha256": "c7bb7bb279300935911d43acfe36216667437b082c07a06bd8e3e14d8e09be76",
+      "download_url": "https://samplefile.com/samples/download/audio/mp3/mp3_sample_file_10MB.mp3/",
+      "format_url": "https://samplefile.com/samples/audio/mp3/",
+      "manifest_url": "https://samplefile.com/samples/audio/mp3/manifest.json"
+    },
+    {
+      "name": "mp3_voice_note_sample.mp3",
+      "category": "audio",
+      "format": "mp3",
+      "extension": ".mp3",
+      "mime_type": "audio/mpeg",
+      "size_bytes": 81127,
+      "size_human": "79.2 KB",
+      "sha256": "9e20a81a907338859595eccc5c2843b74561d4b650d8f5649cb356438403594c",
+      "download_url": "https://samplefile.com/samples/download/audio/mp3/mp3_voice_note_sample.mp3/",
+      "format_url": "https://samplefile.com/samples/audio/mp3/",
+      "manifest_url": "https://samplefile.com/samples/audio/mp3/manifest.json"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "gif",
+  "count": 7,
+  "api_url": "https://samplefile.com/samples/api/random?format=gif",
+  "files": [
+    {
+      "name": "gif_1000x600_sample_file_41KB.gif",
+      "category": "image",
+      "format": "gif",
+      "extension": ".gif",
+      "mime_type": "image/gif",
+      "size_bytes": 41104,
+      "size_human": "40.1 KB",
+      "sha256": "dad4e455b51b48f3320405a8037b9310472b3de0f196bbf7b0db303c03357b9b",
+      "download_url": "https://samplefile.com/samples/download/image/gif/gif_1000x600_sample_file_41KB.gif/",
+      "format_url": "https://samplefile.com/samples/image/gif/",
+      "manifest_url": "https://samplefile.com/samples/image/gif/manifest.json"
+    },
+    {
+      "name": "gif_100x100_sample_file_3KB.gif",
+      "category": "image",
+      "format": "gif",
+      "extension": ".gif",
+      "mime_type": "image/gif",
+      "size_bytes": 3015,
+      "size_human": "2.9 KB",
+      "sha256": "c950626fc626affd50dc9f3116d37524fd2b5f1e7daeeff9613e4ef1160631ba",
+      "download_url": "https://samplefile.com/samples/download/image/gif/gif_100x100_sample_file_3KB.gif/",
+      "format_url": "https://samplefile.com/samples/image/gif/",
+      "manifest_url": "https://samplefile.com/samples/image/gif/manifest.json"
+    },
+    {
+      "name": "gif_1200x800_sample_file.gif",
+      "category": "image",
+      "format": "gif",
+      "extension": ".gif",
+      "mime_type": "image/gif",
+      "size_bytes": 1320162,
+      "size_human": "1.3 MB",
+      "sha256": "af57a047615c25bede410d62b68e87aadbf52031c9e299fdd085b449d05a6f9b",
+      "download_url": "https://samplefile.com/samples/download/image/gif/gif_1200x800_sample_file.gif/",
+      "format_url": "https://samplefile.com/samples/image/gif/",
+      "manifest_url": "https://samplefile.com/samples/image/gif/manifest.json"
+    },
+    {
+      "name": "gif_2000x1200_sample_file_119KB.gif",
+      "category": "image",
+      "format": "gif",
+      "extension": ".gif",
+      "mime_type": "image/gif",
+      "size_bytes": 120965,
+      "size_human": "118.1 KB",
+      "sha256": "5d337d7359960c101758117caca3e298bae98e570754917154438d4645a4a036",
+      "download_url": "https://samplefile.com/samples/download/image/gif/gif_2000x1200_sample_file_119KB.gif/",
+      "format_url": "https://samplefile.com/samples/image/gif/",
+      "manifest_url": "https://samplefile.com/samples/image/gif/manifest.json"
+    },
+    {
+      "name": "gif_200x200_sample_file.gif",
+      "category": "image",
+      "format": "gif",
+      "extension": ".gif",
+      "mime_type": "image/gif",
+      "size_bytes": 55626,
+      "size_human": "54.3 KB",
+      "sha256": "e023cb1e21c5438620906f74635c151fefd755ef33a3cafe6ea3fb7954c36d5e",
+      "download_url": "https://samplefile.com/samples/download/image/gif/gif_200x200_sample_file.gif/",
+      "format_url": "https://samplefile.com/samples/image/gif/",
+      "manifest_url": "https://samplefile.com/samples/image/gif/manifest.json"
+    },
+    {
+      "name": "gif_500x300_sample_file_15KB.gif",
+      "category": "image",
+      "format": "gif",
+      "extension": ".gif",
+      "mime_type": "image/gif",
+      "size_bytes": 15141,
+      "size_human": "14.8 KB",
+      "sha256": "76b0fa77290a3413b9f631cea8128b176f7f6b26629b360bfd9ef8507bd9edf1",
+      "download_url": "https://samplefile.com/samples/download/image/gif/gif_500x300_sample_file_15KB.gif/",
+      "format_url": "https://samplefile.com/samples/image/gif/",
+      "manifest_url": "https://samplefile.com/samples/image/gif/manifest.json"
+    },
+    {
+      "name": "gif_800x600_sample_file.gif",
+      "category": "image",
+      "format": "gif",
+      "extension": ".gif",
+      "mime_type": "image/gif",
+      "size_bytes": 660283,
+      "size_human": "644.8 KB",
+      "sha256": "abf579384c1c86cf92a8d621ea4671eaca32ce244cf8d9ccaca38e4b41c80294",
+      "download_url": "https://samplefile.com/samples/download/image/gif/gif_800x600_sample_file.gif/",
+      "format_url": "https://samplefile.com/samples/image/gif/",
+      "manifest_url": "https://samplefile.com/samples/image/gif/manifest.json"
+    }
+  ]
+}

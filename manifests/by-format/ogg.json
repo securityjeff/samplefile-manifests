@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "ogg",
+  "count": 4,
+  "api_url": "https://samplefile.com/samples/api/random?format=ogg",
+  "files": [
+    {
+      "name": "ogg_15s_sample_file_30KB.ogg",
+      "category": "audio",
+      "format": "ogg",
+      "extension": ".ogg",
+      "mime_type": "audio/ogg",
+      "size_bytes": 30376,
+      "size_human": "29.7 KB",
+      "sha256": "2e6fe3c67e76125b1736480175664e7fac0235508d82015db598a3aad81f4182",
+      "download_url": "https://samplefile.com/samples/download/audio/ogg/ogg_15s_sample_file_30KB.ogg/",
+      "format_url": "https://samplefile.com/samples/audio/ogg/",
+      "manifest_url": "https://samplefile.com/samples/audio/ogg/manifest.json"
+    },
+    {
+      "name": "ogg_30s_sample_file_56KB.ogg",
+      "category": "audio",
+      "format": "ogg",
+      "extension": ".ogg",
+      "mime_type": "audio/ogg",
+      "size_bytes": 56979,
+      "size_human": "55.6 KB",
+      "sha256": "3b3ba179a9ccb407bd79386ee798059acf2c21b08b0bfbf99a9aebf391f7afc6",
+      "download_url": "https://samplefile.com/samples/download/audio/ogg/ogg_30s_sample_file_56KB.ogg/",
+      "format_url": "https://samplefile.com/samples/audio/ogg/",
+      "manifest_url": "https://samplefile.com/samples/audio/ogg/manifest.json"
+    },
+    {
+      "name": "ogg_5s_sample_file_13KB.ogg",
+      "category": "audio",
+      "format": "ogg",
+      "extension": ".ogg",
+      "mime_type": "audio/ogg",
+      "size_bytes": 12626,
+      "size_human": "12.3 KB",
+      "sha256": "838a3ce27697341c0907e08d7c578b62b53a71691c5a2a3ea6d2423ca208f547",
+      "download_url": "https://samplefile.com/samples/download/audio/ogg/ogg_5s_sample_file_13KB.ogg/",
+      "format_url": "https://samplefile.com/samples/audio/ogg/",
+      "manifest_url": "https://samplefile.com/samples/audio/ogg/manifest.json"
+    },
+    {
+      "name": "ogg_60s_sample_file_108KB.ogg",
+      "category": "audio",
+      "format": "ogg",
+      "extension": ".ogg",
+      "mime_type": "audio/ogg",
+      "size_bytes": 110171,
+      "size_human": "107.6 KB",
+      "sha256": "a891dffd8b297f1e0cd2b0c44d6a19fd95b03545b76b0d9fbbfb9f0b1a416822",
+      "download_url": "https://samplefile.com/samples/download/audio/ogg/ogg_60s_sample_file_108KB.ogg/",
+      "format_url": "https://samplefile.com/samples/audio/ogg/",
+      "manifest_url": "https://samplefile.com/samples/audio/ogg/manifest.json"
+    }
+  ]
+}

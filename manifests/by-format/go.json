@@ -1,0 +1,86 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "go",
+  "count": 6,
+  "api_url": "https://samplefile.com/samples/api/random?format=go",
+  "files": [
+    {
+      "name": "go_sample_file_1MB.go",
+      "category": "code",
+      "format": "go",
+      "extension": ".go",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 1048576,
+      "size_human": "1.0 MB",
+      "sha256": "a9d739e17ac0318464cd2f166d5268f08191ea701b27f9e54556e0ee3c2c2d44",
+      "download_url": "https://samplefile.com/samples/download/code/go/go_sample_file_1MB.go/",
+      "format_url": "https://samplefile.com/samples/code/go/",
+      "manifest_url": "https://samplefile.com/samples/code/go/manifest.json"
+    },
+    {
+      "name": "go_sample_file_200KB.go",
+      "category": "code",
+      "format": "go",
+      "extension": ".go",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 204800,
+      "size_human": "200.0 KB",
+      "sha256": "55324d788099afba1cb310685891a2ccc62f43b4bf790b9d4f799a48961c4733",
+      "download_url": "https://samplefile.com/samples/download/code/go/go_sample_file_200KB.go/",
+      "format_url": "https://samplefile.com/samples/code/go/",
+      "manifest_url": "https://samplefile.com/samples/code/go/manifest.json"
+    },
+    {
+      "name": "go_sample_file_2MB.go",
+      "category": "code",
+      "format": "go",
+      "extension": ".go",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 2097228,
+      "size_human": "2.0 MB",
+      "sha256": "6dcadd9b42e63e0f7363f201f7058cb2bb9a0eae39b71630de3e0874b633f8a9",
+      "download_url": "https://samplefile.com/samples/download/code/go/go_sample_file_2MB.go/",
+      "format_url": "https://samplefile.com/samples/code/go/",
+      "manifest_url": "https://samplefile.com/samples/code/go/manifest.json"
+    },
+    {
+      "name": "go_sample_file_500KB.go",
+      "category": "code",
+      "format": "go",
+      "extension": ".go",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 512000,
+      "size_human": "500.0 KB",
+      "sha256": "53367f7ab378e0777778151783ede14df85b328f0ed442b525752671a3696966",
+      "download_url": "https://samplefile.com/samples/download/code/go/go_sample_file_500KB.go/",
+      "format_url": "https://samplefile.com/samples/code/go/",
+      "manifest_url": "https://samplefile.com/samples/code/go/manifest.json"
+    },
+    {
+      "name": "go_sample_file_50KB.go",
+      "category": "code",
+      "format": "go",
+      "extension": ".go",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 51200,
+      "size_human": "50.0 KB",
+      "sha256": "3c31eb68636180439730dbbe7809ba0c9d70b3c2b9ba7b25c9b58918f97457b1",
+      "download_url": "https://samplefile.com/samples/download/code/go/go_sample_file_50KB.go/",
+      "format_url": "https://samplefile.com/samples/code/go/",
+      "manifest_url": "https://samplefile.com/samples/code/go/manifest.json"
+    },
+    {
+      "name": "go_sample_file_5MB.go",
+      "category": "code",
+      "format": "go",
+      "extension": ".go",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 5242944,
+      "size_human": "5.0 MB",
+      "sha256": "796129ab7dcec41d1d169e722be5c9b010a2df63f9839ca6eb43dbe627f47af3",
+      "download_url": "https://samplefile.com/samples/download/code/go/go_sample_file_5MB.go/",
+      "format_url": "https://samplefile.com/samples/code/go/",
+      "manifest_url": "https://samplefile.com/samples/code/go/manifest.json"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "ics",
+  "count": 3,
+  "api_url": "https://samplefile.com/samples/api/random?format=ics",
+  "files": [
+    {
+      "name": "ics_customer_migration_timeline_sample.ics",
+      "category": "document",
+      "format": "ics",
+      "extension": ".ics",
+      "mime_type": "text/calendar",
+      "size_bytes": 532,
+      "size_human": "532 B",
+      "sha256": "4d86feca9b01bdb585a60c0dd626fcdccb12a874469f0a0b6268a0d41558c0bc",
+      "download_url": "https://samplefile.com/samples/download/document/ics/ics_customer_migration_timeline_sample.ics/",
+      "format_url": "https://samplefile.com/samples/document/ics/",
+      "manifest_url": "https://samplefile.com/samples/document/ics/manifest.json"
+    },
+    {
+      "name": "ics_recurring_release_schedule_sample.ics",
+      "category": "document",
+      "format": "ics",
+      "extension": ".ics",
+      "mime_type": "text/calendar",
+      "size_bytes": 362,
+      "size_human": "362 B",
+      "sha256": "16390322cca87fbaadf558631ead455deadd8da389f0e450e6f5a49fd0a9e06b",
+      "download_url": "https://samplefile.com/samples/download/document/ics/ics_recurring_release_schedule_sample.ics/",
+      "format_url": "https://samplefile.com/samples/document/ics/",
+      "manifest_url": "https://samplefile.com/samples/document/ics/manifest.json"
+    },
+    {
+      "name": "ics_team_sync_event_sample.ics",
+      "category": "document",
+      "format": "ics",
+      "extension": ".ics",
+      "mime_type": "text/calendar",
+      "size_bytes": 343,
+      "size_human": "343 B",
+      "sha256": "5abd73f1884e28a6bf0d5d86b49c376d8f78d56126ebd49eb0b93ebb8f7c1316",
+      "download_url": "https://samplefile.com/samples/download/document/ics/ics_team_sync_event_sample.ics/",
+      "format_url": "https://samplefile.com/samples/document/ics/",
+      "manifest_url": "https://samplefile.com/samples/document/ics/manifest.json"
+    }
+  ]
+}

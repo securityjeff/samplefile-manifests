@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "scala",
+  "count": 4,
+  "api_url": "https://samplefile.com/samples/api/random?format=scala",
+  "files": [
+    {
+      "name": "scala_sample_file_1MB.scala",
+      "category": "code",
+      "format": "scala",
+      "extension": ".scala",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 1048576,
+      "size_human": "1.0 MB",
+      "sha256": "f9cb6d2827ae6cd2a151958aa1899eca494de507436441af7e943831053175c0",
+      "download_url": "https://samplefile.com/samples/download/code/scala/scala_sample_file_1MB.scala/",
+      "format_url": "https://samplefile.com/samples/code/scala/",
+      "manifest_url": "https://samplefile.com/samples/code/scala/manifest.json"
+    },
+    {
+      "name": "scala_sample_file_200KB.scala",
+      "category": "code",
+      "format": "scala",
+      "extension": ".scala",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 204800,
+      "size_human": "200.0 KB",
+      "sha256": "ec79ec983fef16fef75a44697b3a4638a9ba1c5ebeb0741d0701c244a0efc7be",
+      "download_url": "https://samplefile.com/samples/download/code/scala/scala_sample_file_200KB.scala/",
+      "format_url": "https://samplefile.com/samples/code/scala/",
+      "manifest_url": "https://samplefile.com/samples/code/scala/manifest.json"
+    },
+    {
+      "name": "scala_sample_file_500KB.scala",
+      "category": "code",
+      "format": "scala",
+      "extension": ".scala",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 512000,
+      "size_human": "500.0 KB",
+      "sha256": "82f58cb11c34346eaa818cb68629200e84893f32793b3fbd3e3c9cd461a8cab2",
+      "download_url": "https://samplefile.com/samples/download/code/scala/scala_sample_file_500KB.scala/",
+      "format_url": "https://samplefile.com/samples/code/scala/",
+      "manifest_url": "https://samplefile.com/samples/code/scala/manifest.json"
+    },
+    {
+      "name": "scala_sample_file_50KB.scala",
+      "category": "code",
+      "format": "scala",
+      "extension": ".scala",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 51200,
+      "size_human": "50.0 KB",
+      "sha256": "43122cc9b76f8b813846626cb2b55156bbee41a8816dc336804205d585db24e3",
+      "download_url": "https://samplefile.com/samples/download/code/scala/scala_sample_file_50KB.scala/",
+      "format_url": "https://samplefile.com/samples/code/scala/",
+      "manifest_url": "https://samplefile.com/samples/code/scala/manifest.json"
+    }
+  ]
+}

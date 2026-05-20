@@ -1,0 +1,47 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "nii",
+  "count": 3,
+  "api_url": "https://samplefile.com/samples/api/random?format=nii",
+  "files": [
+    {
+      "name": "nii_anatomical_volume_sample.nii",
+      "category": "image",
+      "format": "nii",
+      "extension": ".nii",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 68002,
+      "size_human": "66.4 KB",
+      "sha256": "1c089f37b6597a38bb4157a1e1b3f7f13f1bc9d4e7a8cfdfaf91d85cd8f66594",
+      "download_url": "https://samplefile.com/samples/download/image/nii/nii_anatomical_volume_sample.nii/",
+      "format_url": "https://samplefile.com/samples/image/nii/",
+      "manifest_url": "https://samplefile.com/samples/image/nii/manifest.json"
+    },
+    {
+      "name": "nii_functional_volume_sample.nii",
+      "category": "image",
+      "format": "nii",
+      "extension": ".nii",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 43192,
+      "size_human": "42.2 KB",
+      "sha256": "0591d9f8c21f1a0af46567c47f96307ae8faf6b70771a881f4cc477502af7b26",
+      "download_url": "https://samplefile.com/samples/download/image/nii/nii_functional_volume_sample.nii/",
+      "format_url": "https://samplefile.com/samples/image/nii/",
+      "manifest_url": "https://samplefile.com/samples/image/nii/manifest.json"
+    },
+    {
+      "name": "nii_resampled_volume_sample.nii",
+      "category": "image",
+      "format": "nii",
+      "extension": ".nii",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 4636,
+      "size_human": "4.5 KB",
+      "sha256": "1840a0022a316e2acacab3e18e716a15a140f2057ff88b7770a0ab3f9dd31cc3",
+      "download_url": "https://samplefile.com/samples/download/image/nii/nii_resampled_volume_sample.nii/",
+      "format_url": "https://samplefile.com/samples/image/nii/",
+      "manifest_url": "https://samplefile.com/samples/image/nii/manifest.json"
+    }
+  ]
+}

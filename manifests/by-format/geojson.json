@@ -1,0 +1,47 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "geojson",
+  "count": 3,
+  "api_url": "https://samplefile.com/samples/api/random?format=geojson",
+  "files": [
+    {
+      "name": "geojson_country_boundaries_sample.geojson",
+      "category": "data",
+      "format": "geojson",
+      "extension": ".geojson",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 12922,
+      "size_human": "12.6 KB",
+      "sha256": "e1e2f3a5392bfffa21d9ef6bc1501f9b280ce943881a7b7dbdd1f5fc0cf40d91",
+      "download_url": "https://samplefile.com/samples/download/data/geojson/geojson_country_boundaries_sample.geojson/",
+      "format_url": "https://samplefile.com/samples/data/geojson/",
+      "manifest_url": "https://samplefile.com/samples/data/geojson/manifest.json"
+    },
+    {
+      "name": "geojson_point_feature_sample.geojson",
+      "category": "data",
+      "format": "geojson",
+      "extension": ".geojson",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 57,
+      "size_human": "57 B",
+      "sha256": "e3eecfa7a92afdd609e7c6476589ef3ada1591785c9d497f45d5818142fd2298",
+      "download_url": "https://samplefile.com/samples/download/data/geojson/geojson_point_feature_sample.geojson/",
+      "format_url": "https://samplefile.com/samples/data/geojson/",
+      "manifest_url": "https://samplefile.com/samples/data/geojson/manifest.json"
+    },
+    {
+      "name": "geojson_polygon_feature_sample.geojson",
+      "category": "data",
+      "format": "geojson",
+      "extension": ".geojson",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 135,
+      "size_human": "135 B",
+      "sha256": "bf425c787a530c7c978325a8151157bbac24740f6638869d8b92af6d6a0ed633",
+      "download_url": "https://samplefile.com/samples/download/data/geojson/geojson_polygon_feature_sample.geojson/",
+      "format_url": "https://samplefile.com/samples/data/geojson/",
+      "manifest_url": "https://samplefile.com/samples/data/geojson/manifest.json"
+    }
+  ]
+}

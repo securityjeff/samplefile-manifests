@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "aiff",
+  "count": 4,
+  "api_url": "https://samplefile.com/samples/api/random?format=aiff",
+  "files": [
+    {
+      "name": "aiff_15s_sample_file_1.3MB.aiff",
+      "category": "audio",
+      "format": "aiff",
+      "extension": ".3MB.aiff",
+      "mime_type": "audio/x-aiff",
+      "size_bytes": 1323054,
+      "size_human": "1.3 MB",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "download_url": "https://samplefile.com/samples/download/audio/aiff/aiff_15s_sample_file_1.3MB.aiff/",
+      "format_url": "https://samplefile.com/samples/audio/aiff/",
+      "manifest_url": "https://samplefile.com/samples/audio/aiff/manifest.json"
+    },
+    {
+      "name": "aiff_30s_sample_file_2.5MB.aiff",
+      "category": "audio",
+      "format": "aiff",
+      "extension": ".5MB.aiff",
+      "mime_type": "audio/x-aiff",
+      "size_bytes": 2646054,
+      "size_human": "2.5 MB",
+      "sha256": "d9a25efa3af5ff164fe2b8301e0545b697faf1a132a1fb5095e8da949e02827a",
+      "download_url": "https://samplefile.com/samples/download/audio/aiff/aiff_30s_sample_file_2.5MB.aiff/",
+      "format_url": "https://samplefile.com/samples/audio/aiff/",
+      "manifest_url": "https://samplefile.com/samples/audio/aiff/manifest.json"
+    },
+    {
+      "name": "aiff_5s_sample_file_431KB.aiff",
+      "category": "audio",
+      "format": "aiff",
+      "extension": ".aiff",
+      "mime_type": "audio/x-aiff",
+      "size_bytes": 441054,
+      "size_human": "430.7 KB",
+      "sha256": "220ae9908a66b99f51fc69c1350721d8ccf6e8deb26ffc4596fc47e138bd9da4",
+      "download_url": "https://samplefile.com/samples/download/audio/aiff/aiff_5s_sample_file_431KB.aiff/",
+      "format_url": "https://samplefile.com/samples/audio/aiff/",
+      "manifest_url": "https://samplefile.com/samples/audio/aiff/manifest.json"
+    },
+    {
+      "name": "aiff_60s_sample_file_5.0MB.aiff",
+      "category": "audio",
+      "format": "aiff",
+      "extension": ".0MB.aiff",
+      "mime_type": "audio/x-aiff",
+      "size_bytes": 5292054,
+      "size_human": "5.0 MB",
+      "sha256": "60f0030cb5d66941d821f3519b3bb295d39ff43798621f9d525235a003a96e85",
+      "download_url": "https://samplefile.com/samples/download/audio/aiff/aiff_60s_sample_file_5.0MB.aiff/",
+      "format_url": "https://samplefile.com/samples/audio/aiff/",
+      "manifest_url": "https://samplefile.com/samples/audio/aiff/manifest.json"
+    }
+  ]
+}

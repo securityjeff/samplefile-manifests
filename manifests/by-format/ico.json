@@ -1,0 +1,21 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "ico",
+  "count": 1,
+  "api_url": "https://samplefile.com/samples/api/random?format=ico",
+  "files": [
+    {
+      "name": "ico_100x100_sample_file_41KB.ico",
+      "category": "image",
+      "format": "ico",
+      "extension": ".ico",
+      "mime_type": "image/x-icon",
+      "size_bytes": 41662,
+      "size_human": "40.7 KB",
+      "sha256": "511ca0be6de0ed3a7855f1dde2ad5b6dcba4669336d1394848abe247a4e52249",
+      "download_url": "https://samplefile.com/samples/download/image/ico/ico_100x100_sample_file_41KB.ico/",
+      "format_url": "https://samplefile.com/samples/image/ico/",
+      "manifest_url": "https://samplefile.com/samples/image/ico/manifest.json"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "orc",
+  "count": 3,
+  "api_url": "https://samplefile.com/samples/api/random?format=orc",
+  "files": [
+    {
+      "name": "orc_metadata_sample.orc",
+      "category": "data",
+      "format": "orc",
+      "extension": ".orc",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 41935,
+      "size_human": "41.0 KB",
+      "sha256": "0a440fa2da8b29d34aece3e4edfd0b41c4295216316bdfbb0c664e84f53e6223",
+      "download_url": "https://samplefile.com/samples/download/data/orc/orc_metadata_sample.orc/",
+      "format_url": "https://samplefile.com/samples/data/orc/",
+      "manifest_url": "https://samplefile.com/samples/data/orc/manifest.json"
+    },
+    {
+      "name": "orc_predicate_pushdown_sample.orc",
+      "category": "data",
+      "format": "orc",
+      "extension": ".orc",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 15708,
+      "size_human": "15.3 KB",
+      "sha256": "9e0aa4e02e4d1e38ec6bc08499436fe970d25d6e637a29a39d1351cf5034457a",
+      "download_url": "https://samplefile.com/samples/download/data/orc/orc_predicate_pushdown_sample.orc/",
+      "format_url": "https://samplefile.com/samples/data/orc/",
+      "manifest_url": "https://samplefile.com/samples/data/orc/manifest.json"
+    },
+    {
+      "name": "orc_test1_sample.orc",
+      "category": "data",
+      "format": "orc",
+      "extension": ".orc",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 1711,
+      "size_human": "1.7 KB",
+      "sha256": "03827180c09f7d3933f7e5d3d504f5b60d93958651473d60ee220c9aace8bea0",
+      "download_url": "https://samplefile.com/samples/download/data/orc/orc_test1_sample.orc/",
+      "format_url": "https://samplefile.com/samples/data/orc/",
+      "manifest_url": "https://samplefile.com/samples/data/orc/manifest.json"
+    }
+  ]
+}

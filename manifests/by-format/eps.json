@@ -1,0 +1,47 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "eps",
+  "count": 3,
+  "api_url": "https://samplefile.com/samples/api/random?format=eps",
+  "files": [
+    {
+      "name": "eps_label_artwork_sample.eps",
+      "category": "image",
+      "format": "eps",
+      "extension": ".eps",
+      "mime_type": "application/postscript",
+      "size_bytes": 759,
+      "size_human": "759 B",
+      "sha256": "26d9d1577728b781f0903e122f8ecf6253825a68455bdd7010f0bd68738d59d4",
+      "download_url": "https://samplefile.com/samples/download/image/eps/eps_label_artwork_sample.eps/",
+      "format_url": "https://samplefile.com/samples/image/eps/",
+      "manifest_url": "https://samplefile.com/samples/image/eps/manifest.json"
+    },
+    {
+      "name": "eps_print_layout_sample.eps",
+      "category": "image",
+      "format": "eps",
+      "extension": ".eps",
+      "mime_type": "application/postscript",
+      "size_bytes": 963,
+      "size_human": "963 B",
+      "sha256": "e1318ae6d60eb66b9c3e1d0ca3a2bbe9d43e55366c40f636c7e3a2a577782eb1",
+      "download_url": "https://samplefile.com/samples/download/image/eps/eps_print_layout_sample.eps/",
+      "format_url": "https://samplefile.com/samples/image/eps/",
+      "manifest_url": "https://samplefile.com/samples/image/eps/manifest.json"
+    },
+    {
+      "name": "eps_vector_diagram_sample.eps",
+      "category": "image",
+      "format": "eps",
+      "extension": ".eps",
+      "mime_type": "application/postscript",
+      "size_bytes": 960,
+      "size_human": "960 B",
+      "sha256": "10b7209776bb074c63ce614d57f198cd0631e2048764c9459a5158234f3ea860",
+      "download_url": "https://samplefile.com/samples/download/image/eps/eps_vector_diagram_sample.eps/",
+      "format_url": "https://samplefile.com/samples/image/eps/",
+      "manifest_url": "https://samplefile.com/samples/image/eps/manifest.json"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "java",
+  "count": 6,
+  "api_url": "https://samplefile.com/samples/api/random?format=java",
+  "files": [
+    {
+      "name": "java_sample_file_1MB.java",
+      "category": "code",
+      "format": "java",
+      "extension": ".java",
+      "mime_type": "text/x-java-source",
+      "size_bytes": 1048590,
+      "size_human": "1.0 MB",
+      "sha256": "4ae8e9510c22a8a637f1e3bcd2639e7beee47ddd0fa6fae8961003d4aef8592d",
+      "download_url": "https://samplefile.com/samples/download/code/java/java_sample_file_1MB.java/",
+      "format_url": "https://samplefile.com/samples/code/java/",
+      "manifest_url": "https://samplefile.com/samples/code/java/manifest.json"
+    },
+    {
+      "name": "java_sample_file_200KB.java",
+      "category": "code",
+      "format": "java",
+      "extension": ".java",
+      "mime_type": "text/x-java-source",
+      "size_bytes": 204810,
+      "size_human": "200.0 KB",
+      "sha256": "e435917c94c8012b4d501176df7618a193339f93b377b8e81760ba36efba6117",
+      "download_url": "https://samplefile.com/samples/download/code/java/java_sample_file_200KB.java/",
+      "format_url": "https://samplefile.com/samples/code/java/",
+      "manifest_url": "https://samplefile.com/samples/code/java/manifest.json"
+    },
+    {
+      "name": "java_sample_file_2MB.java",
+      "category": "code",
+      "format": "java",
+      "extension": ".java",
+      "mime_type": "text/x-java-source",
+      "size_bytes": 2097174,
+      "size_human": "2.0 MB",
+      "sha256": "f281b7c07b79b2f79a5d88551966c800c32281965ac01eab87965e2fd5f4e0a0",
+      "download_url": "https://samplefile.com/samples/download/code/java/java_sample_file_2MB.java/",
+      "format_url": "https://samplefile.com/samples/code/java/",
+      "manifest_url": "https://samplefile.com/samples/code/java/manifest.json"
+    },
+    {
+      "name": "java_sample_file_500KB.java",
+      "category": "code",
+      "format": "java",
+      "extension": ".java",
+      "mime_type": "text/x-java-source",
+      "size_bytes": 512010,
+      "size_human": "500.0 KB",
+      "sha256": "da4d5706a1d364fd19bbfcc9b6af07a3df0a84d712ffc072a7ccfc5853dec0d3",
+      "download_url": "https://samplefile.com/samples/download/code/java/java_sample_file_500KB.java/",
+      "format_url": "https://samplefile.com/samples/code/java/",
+      "manifest_url": "https://samplefile.com/samples/code/java/manifest.json"
+    },
+    {
+      "name": "java_sample_file_50KB.java",
+      "category": "code",
+      "format": "java",
+      "extension": ".java",
+      "mime_type": "text/x-java-source",
+      "size_bytes": 51210,
+      "size_human": "50.0 KB",
+      "sha256": "9abf9b457a62d2b366cd126116cdc4dbb851c15e4e90dd39d58cba04d2f6ada3",
+      "download_url": "https://samplefile.com/samples/download/code/java/java_sample_file_50KB.java/",
+      "format_url": "https://samplefile.com/samples/code/java/",
+      "manifest_url": "https://samplefile.com/samples/code/java/manifest.json"
+    },
+    {
+      "name": "java_sample_file_5MB.java",
+      "category": "code",
+      "format": "java",
+      "extension": ".java",
+      "mime_type": "text/x-java-source",
+      "size_bytes": 5242914,
+      "size_human": "5.0 MB",
+      "sha256": "ec500da543c53c92b1a7ccfa9d2ea0421190604721e01d6b76421468d674116a",
+      "download_url": "https://samplefile.com/samples/download/code/java/java_sample_file_5MB.java/",
+      "format_url": "https://samplefile.com/samples/code/java/",
+      "manifest_url": "https://samplefile.com/samples/code/java/manifest.json"
+    }
+  ]
+}

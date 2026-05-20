@@ -1,0 +1,47 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "qbo",
+  "count": 3,
+  "api_url": "https://samplefile.com/samples/api/random?format=qbo",
+  "files": [
+    {
+      "name": "qbo_business_checking_download_sample.qbo",
+      "category": "data",
+      "format": "qbo",
+      "extension": ".qbo",
+      "mime_type": "application/vnd.intu.qbo",
+      "size_bytes": 995,
+      "size_human": "995 B",
+      "sha256": "dd493c6258dc7e29c7cf2eda48c9f4c317781d16a41e12c094561033711b7331",
+      "download_url": "https://samplefile.com/samples/download/data/qbo/qbo_business_checking_download_sample.qbo/",
+      "format_url": "https://samplefile.com/samples/data/qbo/",
+      "manifest_url": "https://samplefile.com/samples/data/qbo/manifest.json"
+    },
+    {
+      "name": "qbo_credit_card_download_sample.qbo",
+      "category": "data",
+      "format": "qbo",
+      "extension": ".qbo",
+      "mime_type": "application/vnd.intu.qbo",
+      "size_bytes": 975,
+      "size_human": "975 B",
+      "sha256": "43f8e7e93139506281a77104a47be639e0dbdbe72e13466f5317b874990e4e01",
+      "download_url": "https://samplefile.com/samples/download/data/qbo/qbo_credit_card_download_sample.qbo/",
+      "format_url": "https://samplefile.com/samples/data/qbo/",
+      "manifest_url": "https://samplefile.com/samples/data/qbo/manifest.json"
+    },
+    {
+      "name": "qbo_reconciliation_export_sample.qbo",
+      "category": "data",
+      "format": "qbo",
+      "extension": ".qbo",
+      "mime_type": "application/vnd.intu.qbo",
+      "size_bytes": 997,
+      "size_human": "997 B",
+      "sha256": "d9a9e528927995c1973167539130e38c3920cfb2b7d77fe43f139bc12d24f934",
+      "download_url": "https://samplefile.com/samples/download/data/qbo/qbo_reconciliation_export_sample.qbo/",
+      "format_url": "https://samplefile.com/samples/data/qbo/",
+      "manifest_url": "https://samplefile.com/samples/data/qbo/manifest.json"
+    }
+  ]
+}

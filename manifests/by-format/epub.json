@@ -1,0 +1,112 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "epub",
+  "count": 8,
+  "api_url": "https://samplefile.com/samples/api/random?format=epub",
+  "files": [
+    {
+      "name": "epub_sample_file_1MB.epub",
+      "category": "document",
+      "format": "epub",
+      "extension": ".epub",
+      "mime_type": "application/epub+zip",
+      "size_bytes": 8538,
+      "size_human": "8.3 KB",
+      "sha256": "ef4f272062cdf1a6b79732f715cb665e196a0ef21bd6745fe3636856c8124252",
+      "download_url": "https://samplefile.com/samples/download/document/epub/epub_sample_file_1MB.epub/",
+      "format_url": "https://samplefile.com/samples/document/epub/",
+      "manifest_url": "https://samplefile.com/samples/document/epub/manifest.json"
+    },
+    {
+      "name": "epub_sample_file_200KB.epub",
+      "category": "document",
+      "format": "epub",
+      "extension": ".epub",
+      "mime_type": "application/epub+zip",
+      "size_bytes": 5678,
+      "size_human": "5.5 KB",
+      "sha256": "c6206e51207651ff490e6c2e75512d8d16511b1d151178bed0907fd80a0972a9",
+      "download_url": "https://samplefile.com/samples/download/document/epub/epub_sample_file_200KB.epub/",
+      "format_url": "https://samplefile.com/samples/document/epub/",
+      "manifest_url": "https://samplefile.com/samples/document/epub/manifest.json"
+    },
+    {
+      "name": "epub_sample_file_500KB.epub",
+      "category": "document",
+      "format": "epub",
+      "extension": ".epub",
+      "mime_type": "application/epub+zip",
+      "size_bytes": 6723,
+      "size_human": "6.6 KB",
+      "sha256": "f6a719436861dd7137e062d9baf5bb68f072eaaf58adb4d1bad0f3df051e31a5",
+      "download_url": "https://samplefile.com/samples/download/document/epub/epub_sample_file_500KB.epub/",
+      "format_url": "https://samplefile.com/samples/document/epub/",
+      "manifest_url": "https://samplefile.com/samples/document/epub/manifest.json"
+    },
+    {
+      "name": "epub_sample_file_50KB.epub",
+      "category": "document",
+      "format": "epub",
+      "extension": ".epub",
+      "mime_type": "application/epub+zip",
+      "size_bytes": 5144,
+      "size_human": "5.0 KB",
+      "sha256": "2ce40da8598f344260e19302683cf2447aa6168c82e37484b0ad02cc4c85804c",
+      "download_url": "https://samplefile.com/samples/download/document/epub/epub_sample_file_50KB.epub/",
+      "format_url": "https://samplefile.com/samples/document/epub/",
+      "manifest_url": "https://samplefile.com/samples/document/epub/manifest.json"
+    },
+    {
+      "name": "epub_sample_file_1MB.epub",
+      "category": "ebook",
+      "format": "epub",
+      "extension": ".epub",
+      "mime_type": "application/epub+zip",
+      "size_bytes": 8538,
+      "size_human": "8.3 KB",
+      "sha256": "ef4f272062cdf1a6b79732f715cb665e196a0ef21bd6745fe3636856c8124252",
+      "download_url": "https://samplefile.com/samples/download/ebook/epub/epub_sample_file_1MB.epub/",
+      "format_url": "https://samplefile.com/samples/ebook/epub/",
+      "manifest_url": "https://samplefile.com/samples/ebook/epub/manifest.json"
+    },
+    {
+      "name": "epub_sample_file_200KB.epub",
+      "category": "ebook",
+      "format": "epub",
+      "extension": ".epub",
+      "mime_type": "application/epub+zip",
+      "size_bytes": 5678,
+      "size_human": "5.5 KB",
+      "sha256": "59917b377126a2ec291b2f7be77c35a59bcf3cbd40bd1dc5ade4f4d5530d06ed",
+      "download_url": "https://samplefile.com/samples/download/ebook/epub/epub_sample_file_200KB.epub/",
+      "format_url": "https://samplefile.com/samples/ebook/epub/",
+      "manifest_url": "https://samplefile.com/samples/ebook/epub/manifest.json"
+    },
+    {
+      "name": "epub_sample_file_500KB.epub",
+      "category": "ebook",
+      "format": "epub",
+      "extension": ".epub",
+      "mime_type": "application/epub+zip",
+      "size_bytes": 6723,
+      "size_human": "6.6 KB",
+      "sha256": "f6a719436861dd7137e062d9baf5bb68f072eaaf58adb4d1bad0f3df051e31a5",
+      "download_url": "https://samplefile.com/samples/download/ebook/epub/epub_sample_file_500KB.epub/",
+      "format_url": "https://samplefile.com/samples/ebook/epub/",
+      "manifest_url": "https://samplefile.com/samples/ebook/epub/manifest.json"
+    },
+    {
+      "name": "epub_sample_file_50KB.epub",
+      "category": "ebook",
+      "format": "epub",
+      "extension": ".epub",
+      "mime_type": "application/epub+zip",
+      "size_bytes": 5143,
+      "size_human": "5.0 KB",
+      "sha256": "1139b37fe283312104f89bfe2468c309da687de4962e34e641c57ce35f716b84",
+      "download_url": "https://samplefile.com/samples/download/ebook/epub/epub_sample_file_50KB.epub/",
+      "format_url": "https://samplefile.com/samples/ebook/epub/",
+      "manifest_url": "https://samplefile.com/samples/ebook/epub/manifest.json"
+    }
+  ]
+}

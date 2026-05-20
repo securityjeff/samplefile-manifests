@@ -1,0 +1,86 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "py",
+  "count": 6,
+  "api_url": "https://samplefile.com/samples/api/random?format=py",
+  "files": [
+    {
+      "name": "py_sample_file_1MB.py",
+      "category": "code",
+      "format": "py",
+      "extension": ".py",
+      "mime_type": "text/x-python",
+      "size_bytes": 1048580,
+      "size_human": "1.0 MB",
+      "sha256": "0961bfd90671e8891a0d51ff22e70f9e48233fce787acbdd9d79e2cbd55603e3",
+      "download_url": "https://samplefile.com/samples/download/code/py/py_sample_file_1MB.py/",
+      "format_url": "https://samplefile.com/samples/code/py/",
+      "manifest_url": "https://samplefile.com/samples/code/py/manifest.json"
+    },
+    {
+      "name": "py_sample_file_200KB.py",
+      "category": "code",
+      "format": "py",
+      "extension": ".py",
+      "mime_type": "text/x-python",
+      "size_bytes": 204880,
+      "size_human": "200.1 KB",
+      "sha256": "04e8b9649f1e57f350e882b9dd68e132d43b48c48d2cbd4d07b61f220028a1e1",
+      "download_url": "https://samplefile.com/samples/download/code/py/py_sample_file_200KB.py/",
+      "format_url": "https://samplefile.com/samples/code/py/",
+      "manifest_url": "https://samplefile.com/samples/code/py/manifest.json"
+    },
+    {
+      "name": "py_sample_file_2MB.py",
+      "category": "code",
+      "format": "py",
+      "extension": ".py",
+      "mime_type": "text/x-python",
+      "size_bytes": 2097195,
+      "size_human": "2.0 MB",
+      "sha256": "32b2109f1beb1c1bbf2468644cf683f759e446332959c65d6fc017283e6ddef0",
+      "download_url": "https://samplefile.com/samples/download/code/py/py_sample_file_2MB.py/",
+      "format_url": "https://samplefile.com/samples/code/py/",
+      "manifest_url": "https://samplefile.com/samples/code/py/manifest.json"
+    },
+    {
+      "name": "py_sample_file_500KB.py",
+      "category": "code",
+      "format": "py",
+      "extension": ".py",
+      "mime_type": "text/x-python",
+      "size_bytes": 512070,
+      "size_human": "500.1 KB",
+      "sha256": "3f286a093c630a177296c340a37151d9e69d7df19f55aaa83c014faa82d0fc7c",
+      "download_url": "https://samplefile.com/samples/download/code/py/py_sample_file_500KB.py/",
+      "format_url": "https://samplefile.com/samples/code/py/",
+      "manifest_url": "https://samplefile.com/samples/code/py/manifest.json"
+    },
+    {
+      "name": "py_sample_file_50KB.py",
+      "category": "code",
+      "format": "py",
+      "extension": ".py",
+      "mime_type": "text/x-python",
+      "size_bytes": 51220,
+      "size_human": "50.0 KB",
+      "sha256": "966c08191c8e16c16de4a323f2f694c958f25550cf8fd300ce91d710217121a7",
+      "download_url": "https://samplefile.com/samples/download/code/py/py_sample_file_50KB.py/",
+      "format_url": "https://samplefile.com/samples/code/py/",
+      "manifest_url": "https://samplefile.com/samples/code/py/manifest.json"
+    },
+    {
+      "name": "py_sample_file_5MB.py",
+      "category": "code",
+      "format": "py",
+      "extension": ".py",
+      "mime_type": "text/x-python",
+      "size_bytes": 5242953,
+      "size_human": "5.0 MB",
+      "sha256": "98db380e530ffc904a0ced11b968d46a4292fb28c139585dc146c2733c768452",
+      "download_url": "https://samplefile.com/samples/download/code/py/py_sample_file_5MB.py/",
+      "format_url": "https://samplefile.com/samples/code/py/",
+      "manifest_url": "https://samplefile.com/samples/code/py/manifest.json"
+    }
+  ]
+}

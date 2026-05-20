@@ -1,0 +1,47 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "psd",
+  "count": 3,
+  "api_url": "https://samplefile.com/samples/api/random?format=psd",
+  "files": [
+    {
+      "name": "psd_high_resolution_print_sample.psd",
+      "category": "image",
+      "format": "psd",
+      "extension": ".psd",
+      "mime_type": "image/vnd.adobe.photoshop",
+      "size_bytes": 201944,
+      "size_human": "197.2 KB",
+      "sha256": "613a5c22e0afdaed8fc3e2c11ab0f30267c515cecb27165833b0ed3833d0f51f",
+      "download_url": "https://samplefile.com/samples/download/image/psd/psd_high_resolution_print_sample.psd/",
+      "format_url": "https://samplefile.com/samples/image/psd/",
+      "manifest_url": "https://samplefile.com/samples/image/psd/manifest.json"
+    },
+    {
+      "name": "psd_single_layer_design_sample.psd",
+      "category": "image",
+      "format": "psd",
+      "extension": ".psd",
+      "mime_type": "image/vnd.adobe.photoshop",
+      "size_bytes": 6476,
+      "size_human": "6.3 KB",
+      "sha256": "c2b457581d549f4bea2e5c34a04b68b2917f640bce0e958b6bca9c65be75174b",
+      "download_url": "https://samplefile.com/samples/download/image/psd/psd_single_layer_design_sample.psd/",
+      "format_url": "https://samplefile.com/samples/image/psd/",
+      "manifest_url": "https://samplefile.com/samples/image/psd/manifest.json"
+    },
+    {
+      "name": "psd_two_layer_comp_sample.psd",
+      "category": "image",
+      "format": "psd",
+      "extension": ".psd",
+      "mime_type": "image/vnd.adobe.photoshop",
+      "size_bytes": 14176,
+      "size_human": "13.8 KB",
+      "sha256": "406ddf7cbf5a1065b992b9c0d2a59be6290a371b90f23b9a04c0e6bbc94beb0c",
+      "download_url": "https://samplefile.com/samples/download/image/psd/psd_two_layer_comp_sample.psd/",
+      "format_url": "https://samplefile.com/samples/image/psd/",
+      "manifest_url": "https://samplefile.com/samples/image/psd/manifest.json"
+    }
+  ]
+}

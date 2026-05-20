@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "cpp",
+  "count": 4,
+  "api_url": "https://samplefile.com/samples/api/random?format=cpp",
+  "files": [
+    {
+      "name": "cpp_sample_file_1MB.cpp",
+      "category": "code",
+      "format": "cpp",
+      "extension": ".cpp",
+      "mime_type": "text/x-c",
+      "size_bytes": 1048590,
+      "size_human": "1.0 MB",
+      "sha256": "4ae8e9510c22a8a637f1e3bcd2639e7beee47ddd0fa6fae8961003d4aef8592d",
+      "download_url": "https://samplefile.com/samples/download/code/cpp/cpp_sample_file_1MB.cpp/",
+      "format_url": "https://samplefile.com/samples/code/cpp/",
+      "manifest_url": "https://samplefile.com/samples/code/cpp/manifest.json"
+    },
+    {
+      "name": "cpp_sample_file_200KB.cpp",
+      "category": "code",
+      "format": "cpp",
+      "extension": ".cpp",
+      "mime_type": "text/x-c",
+      "size_bytes": 204810,
+      "size_human": "200.0 KB",
+      "sha256": "e435917c94c8012b4d501176df7618a193339f93b377b8e81760ba36efba6117",
+      "download_url": "https://samplefile.com/samples/download/code/cpp/cpp_sample_file_200KB.cpp/",
+      "format_url": "https://samplefile.com/samples/code/cpp/",
+      "manifest_url": "https://samplefile.com/samples/code/cpp/manifest.json"
+    },
+    {
+      "name": "cpp_sample_file_500KB.cpp",
+      "category": "code",
+      "format": "cpp",
+      "extension": ".cpp",
+      "mime_type": "text/x-c",
+      "size_bytes": 512010,
+      "size_human": "500.0 KB",
+      "sha256": "da4d5706a1d364fd19bbfcc9b6af07a3df0a84d712ffc072a7ccfc5853dec0d3",
+      "download_url": "https://samplefile.com/samples/download/code/cpp/cpp_sample_file_500KB.cpp/",
+      "format_url": "https://samplefile.com/samples/code/cpp/",
+      "manifest_url": "https://samplefile.com/samples/code/cpp/manifest.json"
+    },
+    {
+      "name": "cpp_sample_file_50KB.cpp",
+      "category": "code",
+      "format": "cpp",
+      "extension": ".cpp",
+      "mime_type": "text/x-c",
+      "size_bytes": 51210,
+      "size_human": "50.0 KB",
+      "sha256": "9abf9b457a62d2b366cd126116cdc4dbb851c15e4e90dd39d58cba04d2f6ada3",
+      "download_url": "https://samplefile.com/samples/download/code/cpp/cpp_sample_file_50KB.cpp/",
+      "format_url": "https://samplefile.com/samples/code/cpp/",
+      "manifest_url": "https://samplefile.com/samples/code/cpp/manifest.json"
+    }
+  ]
+}

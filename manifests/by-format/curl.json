@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "curl",
+  "count": 4,
+  "api_url": "https://samplefile.com/samples/api/random?format=curl",
+  "files": [
+    {
+      "name": "curl_api_replay_sample.curl",
+      "category": "code",
+      "format": "curl",
+      "extension": ".curl",
+      "mime_type": "text/vnd.curl",
+      "size_bytes": 331,
+      "size_human": "331 B",
+      "sha256": "be8e93038fe822450442e585bbd84beb95fc19452d9d082181358ce68e38643c",
+      "download_url": "https://samplefile.com/samples/download/code/curl/curl_api_replay_sample.curl/",
+      "format_url": "https://samplefile.com/samples/code/curl/",
+      "manifest_url": "https://samplefile.com/samples/code/curl/manifest.json"
+    },
+    {
+      "name": "curl_cookie_session_replay_sample.curl",
+      "category": "code",
+      "format": "curl",
+      "extension": ".curl",
+      "mime_type": "text/vnd.curl",
+      "size_bytes": 230,
+      "size_human": "230 B",
+      "sha256": "97b801dca2be45b604f2d8b2ee0317b5230bf475b72b867ccac4a450f71bbb5f",
+      "download_url": "https://samplefile.com/samples/download/code/curl/curl_cookie_session_replay_sample.curl/",
+      "format_url": "https://samplefile.com/samples/code/curl/",
+      "manifest_url": "https://samplefile.com/samples/code/curl/manifest.json"
+    },
+    {
+      "name": "curl_retry_idempotency_sample.curl",
+      "category": "code",
+      "format": "curl",
+      "extension": ".curl",
+      "mime_type": "text/vnd.curl",
+      "size_bytes": 272,
+      "size_human": "272 B",
+      "sha256": "ec3daf4143fb32ca1ba1ca9530b3ffa3e4f266b44234fc264499a27a8e2f47d6",
+      "download_url": "https://samplefile.com/samples/download/code/curl/curl_retry_idempotency_sample.curl/",
+      "format_url": "https://samplefile.com/samples/code/curl/",
+      "manifest_url": "https://samplefile.com/samples/code/curl/manifest.json"
+    },
+    {
+      "name": "curl_webhook_debug_sample.curl",
+      "category": "code",
+      "format": "curl",
+      "extension": ".curl",
+      "mime_type": "text/vnd.curl",
+      "size_bytes": 254,
+      "size_human": "254 B",
+      "sha256": "ed25896c0a392334fd0def879729a09d28ada10950ff3519889b3e71a0188a93",
+      "download_url": "https://samplefile.com/samples/download/code/curl/curl_webhook_debug_sample.curl/",
+      "format_url": "https://samplefile.com/samples/code/curl/",
+      "manifest_url": "https://samplefile.com/samples/code/curl/manifest.json"
+    }
+  ]
+}

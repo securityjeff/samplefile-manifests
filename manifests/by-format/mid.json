@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "mid",
+  "count": 4,
+  "api_url": "https://samplefile.com/samples/api/random?format=mid",
+  "files": [
+    {
+      "name": "mid_sample_file_1MB.mid",
+      "category": "audio",
+      "format": "mid",
+      "extension": ".mid",
+      "mime_type": "audio/midi",
+      "size_bytes": 1048576,
+      "size_human": "1.0 MB",
+      "sha256": "5a71d758f8e8c36a0fa4f8c970373897d5647259e8993990f66bf33ca665cf5b",
+      "download_url": "https://samplefile.com/samples/download/audio/mid/mid_sample_file_1MB.mid/",
+      "format_url": "https://samplefile.com/samples/audio/mid/",
+      "manifest_url": "https://samplefile.com/samples/audio/mid/manifest.json"
+    },
+    {
+      "name": "mid_sample_file_200KB.mid",
+      "category": "audio",
+      "format": "mid",
+      "extension": ".mid",
+      "mime_type": "audio/midi",
+      "size_bytes": 204800,
+      "size_human": "200.0 KB",
+      "sha256": "b305dd845bb3ca1b3295e2369b054d1df6623b281cf8f86747e6b3849faed869",
+      "download_url": "https://samplefile.com/samples/download/audio/mid/mid_sample_file_200KB.mid/",
+      "format_url": "https://samplefile.com/samples/audio/mid/",
+      "manifest_url": "https://samplefile.com/samples/audio/mid/manifest.json"
+    },
+    {
+      "name": "mid_sample_file_500KB.mid",
+      "category": "audio",
+      "format": "mid",
+      "extension": ".mid",
+      "mime_type": "audio/midi",
+      "size_bytes": 512000,
+      "size_human": "500.0 KB",
+      "sha256": "4f1de16e47a89c31b3bc135a4575b9e89b25f41f4cc47000dffc0eaa0d6e2e69",
+      "download_url": "https://samplefile.com/samples/download/audio/mid/mid_sample_file_500KB.mid/",
+      "format_url": "https://samplefile.com/samples/audio/mid/",
+      "manifest_url": "https://samplefile.com/samples/audio/mid/manifest.json"
+    },
+    {
+      "name": "mid_sample_file_50KB.mid",
+      "category": "audio",
+      "format": "mid",
+      "extension": ".mid",
+      "mime_type": "audio/midi",
+      "size_bytes": 51200,
+      "size_human": "50.0 KB",
+      "sha256": "0b85323c82a9d09801f5fd9e6b68f383bfbdbdf5351630013a4cccd03c1d3ef8",
+      "download_url": "https://samplefile.com/samples/download/audio/mid/mid_sample_file_50KB.mid/",
+      "format_url": "https://samplefile.com/samples/audio/mid/",
+      "manifest_url": "https://samplefile.com/samples/audio/mid/manifest.json"
+    }
+  ]
+}

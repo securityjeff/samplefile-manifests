@@ -1,0 +1,112 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "md",
+  "count": 8,
+  "api_url": "https://samplefile.com/samples/api/random?format=md",
+  "files": [
+    {
+      "name": "md_api_reference_sample.md",
+      "category": "document",
+      "format": "md",
+      "extension": ".md",
+      "mime_type": "text/markdown",
+      "size_bytes": 243,
+      "size_human": "243 B",
+      "sha256": "120d63348aa6584d37d5d345cf53569e9a725cc17626b3cffbf391f74b09a1fe",
+      "download_url": "https://samplefile.com/samples/download/document/md/md_api_reference_sample.md/",
+      "format_url": "https://samplefile.com/samples/document/md/",
+      "manifest_url": "https://samplefile.com/samples/document/md/manifest.json"
+    },
+    {
+      "name": "md_release_notes_sample.md",
+      "category": "document",
+      "format": "md",
+      "extension": ".md",
+      "mime_type": "text/markdown",
+      "size_bytes": 244,
+      "size_human": "244 B",
+      "sha256": "5b231a0ea3f75c155797e05c58ff9472fbb294ea08d1617e9a0d0114d5720e21",
+      "download_url": "https://samplefile.com/samples/download/document/md/md_release_notes_sample.md/",
+      "format_url": "https://samplefile.com/samples/document/md/",
+      "manifest_url": "https://samplefile.com/samples/document/md/manifest.json"
+    },
+    {
+      "name": "md_sample_file_1MB.md",
+      "category": "document",
+      "format": "md",
+      "extension": ".md",
+      "mime_type": "text/markdown",
+      "size_bytes": 1048668,
+      "size_human": "1.0 MB",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "download_url": "https://samplefile.com/samples/download/document/md/md_sample_file_1MB.md/",
+      "format_url": "https://samplefile.com/samples/document/md/",
+      "manifest_url": "https://samplefile.com/samples/document/md/manifest.json"
+    },
+    {
+      "name": "md_sample_file_200KB.md",
+      "category": "document",
+      "format": "md",
+      "extension": ".md",
+      "mime_type": "text/markdown",
+      "size_bytes": 204848,
+      "size_human": "200.0 KB",
+      "sha256": "ff801cfacfca563612e6f9543ed5d0f258e8a8963a888a5538ab58e493c564b4",
+      "download_url": "https://samplefile.com/samples/download/document/md/md_sample_file_200KB.md/",
+      "format_url": "https://samplefile.com/samples/document/md/",
+      "manifest_url": "https://samplefile.com/samples/document/md/manifest.json"
+    },
+    {
+      "name": "md_sample_file_2MB.md",
+      "category": "document",
+      "format": "md",
+      "extension": ".md",
+      "mime_type": "text/markdown",
+      "size_bytes": 2097204,
+      "size_human": "2.0 MB",
+      "sha256": "c438cf309466bcbc0a3b01b49bae8286b63ddb94758fa127944b82c64adb61c0",
+      "download_url": "https://samplefile.com/samples/download/document/md/md_sample_file_2MB.md/",
+      "format_url": "https://samplefile.com/samples/document/md/",
+      "manifest_url": "https://samplefile.com/samples/document/md/manifest.json"
+    },
+    {
+      "name": "md_sample_file_500KB.md",
+      "category": "document",
+      "format": "md",
+      "extension": ".md",
+      "mime_type": "text/markdown",
+      "size_bytes": 512120,
+      "size_human": "500.1 KB",
+      "sha256": "aa2baef2376ef8a47c48e4cd2160fa8480c7ae07220cde8c090d0bd78521efe4",
+      "download_url": "https://samplefile.com/samples/download/document/md/md_sample_file_500KB.md/",
+      "format_url": "https://samplefile.com/samples/document/md/",
+      "manifest_url": "https://samplefile.com/samples/document/md/manifest.json"
+    },
+    {
+      "name": "md_sample_file_50KB.md",
+      "category": "document",
+      "format": "md",
+      "extension": ".md",
+      "mime_type": "text/markdown",
+      "size_bytes": 51212,
+      "size_human": "50.0 KB",
+      "sha256": "c1bbcaf0b50773a2a0cc7c88e68cc0b417744b33ec459c83f9aae20a68b78da7",
+      "download_url": "https://samplefile.com/samples/download/document/md/md_sample_file_50KB.md/",
+      "format_url": "https://samplefile.com/samples/document/md/",
+      "manifest_url": "https://samplefile.com/samples/document/md/manifest.json"
+    },
+    {
+      "name": "md_sample_file_5MB.md",
+      "category": "document",
+      "format": "md",
+      "extension": ".md",
+      "mime_type": "text/markdown",
+      "size_bytes": 5242929,
+      "size_human": "5.0 MB",
+      "sha256": "dfff5cf440ed641f55e2687f4ca71e58ad2d02859e538b7ebdc6283d9fc61712",
+      "download_url": "https://samplefile.com/samples/download/document/md/md_sample_file_5MB.md/",
+      "format_url": "https://samplefile.com/samples/document/md/",
+      "manifest_url": "https://samplefile.com/samples/document/md/manifest.json"
+    }
+  ]
+}

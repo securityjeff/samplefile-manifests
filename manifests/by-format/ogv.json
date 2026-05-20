@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "ogv",
+  "count": 4,
+  "api_url": "https://samplefile.com/samples/api/random?format=ogv",
+  "files": [
+    {
+      "name": "ogv_15s_sample_file_1.2MB.ogv",
+      "category": "video",
+      "format": "ogv",
+      "extension": ".2MB.ogv",
+      "mime_type": "video/ogg",
+      "size_bytes": 1235347,
+      "size_human": "1.2 MB",
+      "sha256": "ce9c71fe7dbbd0eafc6d240561e2d05c6604294ec0d4d2ccc0d701a28adfbca7",
+      "download_url": "https://samplefile.com/samples/download/video/ogv/ogv_15s_sample_file_1.2MB.ogv/",
+      "format_url": "https://samplefile.com/samples/video/ogv/",
+      "manifest_url": "https://samplefile.com/samples/video/ogv/manifest.json"
+    },
+    {
+      "name": "ogv_30s_sample_file_2.4MB.ogv",
+      "category": "video",
+      "format": "ogv",
+      "extension": ".4MB.ogv",
+      "mime_type": "video/ogg",
+      "size_bytes": 2467166,
+      "size_human": "2.4 MB",
+      "sha256": "f4fb706bfa805c9729c3405acd4849589acce58792d9aef966d1c186d0f73541",
+      "download_url": "https://samplefile.com/samples/download/video/ogv/ogv_30s_sample_file_2.4MB.ogv/",
+      "format_url": "https://samplefile.com/samples/video/ogv/",
+      "manifest_url": "https://samplefile.com/samples/video/ogv/manifest.json"
+    },
+    {
+      "name": "ogv_5s_sample_file_410KB.ogv",
+      "category": "video",
+      "format": "ogv",
+      "extension": ".ogv",
+      "mime_type": "video/ogg",
+      "size_bytes": 419387,
+      "size_human": "409.6 KB",
+      "sha256": "c496357987869a77c114b97eec4b501a42a35795b63a98c91a3e1da15d4037f3",
+      "download_url": "https://samplefile.com/samples/download/video/ogv/ogv_5s_sample_file_410KB.ogv/",
+      "format_url": "https://samplefile.com/samples/video/ogv/",
+      "manifest_url": "https://samplefile.com/samples/video/ogv/manifest.json"
+    },
+    {
+      "name": "ogv_60s_sample_file_4.7MB.ogv",
+      "category": "video",
+      "format": "ogv",
+      "extension": ".7MB.ogv",
+      "mime_type": "video/ogg",
+      "size_bytes": 4940151,
+      "size_human": "4.7 MB",
+      "sha256": "8b94f4e9a291a189d1f8a6417db97f0150c4cf07aba3548fb46944890ccf8a6f",
+      "download_url": "https://samplefile.com/samples/download/video/ogv/ogv_60s_sample_file_4.7MB.ogv/",
+      "format_url": "https://samplefile.com/samples/video/ogv/",
+      "manifest_url": "https://samplefile.com/samples/video/ogv/manifest.json"
+    }
+  ]
+}

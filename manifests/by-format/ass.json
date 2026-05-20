@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "ass",
+  "count": 4,
+  "api_url": "https://samplefile.com/samples/api/random?format=ass",
+  "files": [
+    {
+      "name": "ass_sample_file_1MB.ass",
+      "category": "subtitle",
+      "format": "ass",
+      "extension": ".ass",
+      "mime_type": "audio/aac",
+      "size_bytes": 1048576,
+      "size_human": "1.0 MB",
+      "sha256": "87b575a39ee1bcfcbfc88350c82dcbc1792fb65b54c9dbcec6d73c8e313ea114",
+      "download_url": "https://samplefile.com/samples/download/subtitle/ass/ass_sample_file_1MB.ass/",
+      "format_url": "https://samplefile.com/samples/subtitle/ass/",
+      "manifest_url": "https://samplefile.com/samples/subtitle/ass/manifest.json"
+    },
+    {
+      "name": "ass_sample_file_200KB.ass",
+      "category": "subtitle",
+      "format": "ass",
+      "extension": ".ass",
+      "mime_type": "audio/aac",
+      "size_bytes": 204800,
+      "size_human": "200.0 KB",
+      "sha256": "9bfc6abbbe44e924dd091e94c917f57a5d84540168667538f53410fb3b1de70d",
+      "download_url": "https://samplefile.com/samples/download/subtitle/ass/ass_sample_file_200KB.ass/",
+      "format_url": "https://samplefile.com/samples/subtitle/ass/",
+      "manifest_url": "https://samplefile.com/samples/subtitle/ass/manifest.json"
+    },
+    {
+      "name": "ass_sample_file_500KB.ass",
+      "category": "subtitle",
+      "format": "ass",
+      "extension": ".ass",
+      "mime_type": "audio/aac",
+      "size_bytes": 512000,
+      "size_human": "500.0 KB",
+      "sha256": "5a0d1d3fb92c2c635c07ee50da7a8211f8d9e01f549ee7b82af752c1595a71fa",
+      "download_url": "https://samplefile.com/samples/download/subtitle/ass/ass_sample_file_500KB.ass/",
+      "format_url": "https://samplefile.com/samples/subtitle/ass/",
+      "manifest_url": "https://samplefile.com/samples/subtitle/ass/manifest.json"
+    },
+    {
+      "name": "ass_sample_file_50KB.ass",
+      "category": "subtitle",
+      "format": "ass",
+      "extension": ".ass",
+      "mime_type": "audio/aac",
+      "size_bytes": 51200,
+      "size_human": "50.0 KB",
+      "sha256": "927d1e85a6f60fca3899d8e5e1356444a24227d7c67f8c04eeb7d941d6c618a7",
+      "download_url": "https://samplefile.com/samples/download/subtitle/ass/ass_sample_file_50KB.ass/",
+      "format_url": "https://samplefile.com/samples/subtitle/ass/",
+      "manifest_url": "https://samplefile.com/samples/subtitle/ass/manifest.json"
+    }
+  ]
+}

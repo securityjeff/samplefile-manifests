@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "kt",
+  "count": 4,
+  "api_url": "https://samplefile.com/samples/api/random?format=kt",
+  "files": [
+    {
+      "name": "kt_sample_file_1MB.kt",
+      "category": "code",
+      "format": "kt",
+      "extension": ".kt",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 1050544,
+      "size_human": "1.0 MB",
+      "sha256": "78302673fce83ad95b30a17229b6516f19e6d2449654f0c20127c2c7bcb2e816",
+      "download_url": "https://samplefile.com/samples/download/code/kt/kt_sample_file_1MB.kt/",
+      "format_url": "https://samplefile.com/samples/code/kt/",
+      "manifest_url": "https://samplefile.com/samples/code/kt/manifest.json"
+    },
+    {
+      "name": "kt_sample_file_200KB.kt",
+      "category": "code",
+      "format": "kt",
+      "extension": ".kt",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 204800,
+      "size_human": "200.0 KB",
+      "sha256": "ee8e904989e8a5a37d9feb7a2e76b454551e7e662ffe070228c3b543ccf48253",
+      "download_url": "https://samplefile.com/samples/download/code/kt/kt_sample_file_200KB.kt/",
+      "format_url": "https://samplefile.com/samples/code/kt/",
+      "manifest_url": "https://samplefile.com/samples/code/kt/manifest.json"
+    },
+    {
+      "name": "kt_sample_file_500KB.kt",
+      "category": "code",
+      "format": "kt",
+      "extension": ".kt",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 512068,
+      "size_human": "500.1 KB",
+      "sha256": "74b3019fda190b51c309b6a93acac0f28f3e123431d59b6bb507cd43cea2955a",
+      "download_url": "https://samplefile.com/samples/download/code/kt/kt_sample_file_500KB.kt/",
+      "format_url": "https://samplefile.com/samples/code/kt/",
+      "manifest_url": "https://samplefile.com/samples/code/kt/manifest.json"
+    },
+    {
+      "name": "kt_sample_file_50KB.kt",
+      "category": "code",
+      "format": "kt",
+      "extension": ".kt",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 51200,
+      "size_human": "50.0 KB",
+      "sha256": "ddc146e858d07208dc1695f6ed91121a77edb54aa9957bf620c7b176d555b02d",
+      "download_url": "https://samplefile.com/samples/download/code/kt/kt_sample_file_50KB.kt/",
+      "format_url": "https://samplefile.com/samples/code/kt/",
+      "manifest_url": "https://samplefile.com/samples/code/kt/manifest.json"
+    }
+  ]
+}

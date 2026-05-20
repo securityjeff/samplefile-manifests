@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "http",
+  "count": 4,
+  "api_url": "https://samplefile.com/samples/api/random?format=http",
+  "files": [
+    {
+      "name": "http_api_replay_request_sample.http",
+      "category": "code",
+      "format": "http",
+      "extension": ".http",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 271,
+      "size_human": "271 B",
+      "sha256": "500be13edc6d636e3e6f840af102081e7fc26af26098699d51944dfc4af45727",
+      "download_url": "https://samplefile.com/samples/download/code/http/http_api_replay_request_sample.http/",
+      "format_url": "https://samplefile.com/samples/code/http/",
+      "manifest_url": "https://samplefile.com/samples/code/http/manifest.json"
+    },
+    {
+      "name": "http_graphql_mutation_sample.http",
+      "category": "code",
+      "format": "http",
+      "extension": ".http",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 271,
+      "size_human": "271 B",
+      "sha256": "28dcb8359626c3df408a14faaba0cb4936aa291aa2501186e0c4d3898c7eca08",
+      "download_url": "https://samplefile.com/samples/download/code/http/http_graphql_mutation_sample.http/",
+      "format_url": "https://samplefile.com/samples/code/http/",
+      "manifest_url": "https://samplefile.com/samples/code/http/manifest.json"
+    },
+    {
+      "name": "http_signed_request_verification_sample.http",
+      "category": "code",
+      "format": "http",
+      "extension": ".http",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 572,
+      "size_human": "572 B",
+      "sha256": "b064e1f85acf88ce74f020351694d08b291aad1b69dab44efac26df7d229888d",
+      "download_url": "https://samplefile.com/samples/download/code/http/http_signed_request_verification_sample.http/",
+      "format_url": "https://samplefile.com/samples/code/http/",
+      "manifest_url": "https://samplefile.com/samples/code/http/manifest.json"
+    },
+    {
+      "name": "http_webhook_signature_validation_sample.http",
+      "category": "code",
+      "format": "http",
+      "extension": ".http",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 295,
+      "size_human": "295 B",
+      "sha256": "a3c57e06daf5e38e89804028f3fef6d36b054627ac9436066a3c248ca63ef131",
+      "download_url": "https://samplefile.com/samples/download/code/http/http_webhook_signature_validation_sample.http/",
+      "format_url": "https://samplefile.com/samples/code/http/",
+      "manifest_url": "https://samplefile.com/samples/code/http/manifest.json"
+    }
+  ]
+}

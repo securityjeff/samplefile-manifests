@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "session",
+  "count": 4,
+  "api_url": "https://samplefile.com/samples/api/random?format=session",
+  "files": [
+    {
+      "name": "session_cart_recovery_sample.session",
+      "category": "data",
+      "format": "session",
+      "extension": ".session",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 382,
+      "size_human": "382 B",
+      "sha256": "bcb7910c92ea6c276ed08b999ade37be5c2a5f83633a2d2b78cf52d555b742e6",
+      "download_url": "https://samplefile.com/samples/download/data/session/session_cart_recovery_sample.session/",
+      "format_url": "https://samplefile.com/samples/data/session/",
+      "manifest_url": "https://samplefile.com/samples/data/session/manifest.json"
+    },
+    {
+      "name": "session_device_rotation_sample.session",
+      "category": "data",
+      "format": "session",
+      "extension": ".session",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 273,
+      "size_human": "273 B",
+      "sha256": "1f558600e2fbba3cfee6fdf0975b61181c72be3f1bb4221da006e20f3ce50566",
+      "download_url": "https://samplefile.com/samples/download/data/session/session_device_rotation_sample.session/",
+      "format_url": "https://samplefile.com/samples/data/session/",
+      "manifest_url": "https://samplefile.com/samples/data/session/manifest.json"
+    },
+    {
+      "name": "session_missing_csrf_sample.session",
+      "category": "data",
+      "format": "session",
+      "extension": ".session",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 281,
+      "size_human": "281 B",
+      "sha256": "2efe7766bef15913199863047e1434403b500c965015cd10014e01a98ae603cb",
+      "download_url": "https://samplefile.com/samples/download/data/session/session_missing_csrf_sample.session/",
+      "format_url": "https://samplefile.com/samples/data/session/",
+      "manifest_url": "https://samplefile.com/samples/data/session/manifest.json"
+    },
+    {
+      "name": "session_user_context_sample.session",
+      "category": "data",
+      "format": "session",
+      "extension": ".session",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 304,
+      "size_human": "304 B",
+      "sha256": "a416e6e237195e5b0df227e80ae0f32d1ec1be411138306bf3dbe85ce99ccf02",
+      "download_url": "https://samplefile.com/samples/download/data/session/session_user_context_sample.session/",
+      "format_url": "https://samplefile.com/samples/data/session/",
+      "manifest_url": "https://samplefile.com/samples/data/session/manifest.json"
+    }
+  ]
+}

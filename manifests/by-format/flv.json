@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "flv",
+  "count": 4,
+  "api_url": "https://samplefile.com/samples/api/random?format=flv",
+  "files": [
+    {
+      "name": "flv_15s_sample_file_872KB.flv",
+      "category": "video",
+      "format": "flv",
+      "extension": ".flv",
+      "mime_type": "video/x-flv",
+      "size_bytes": 892908,
+      "size_human": "872.0 KB",
+      "sha256": "bfbc78c9a567371668766371df74275f862af71cc2f2e6268a6272bcc0c5c632",
+      "download_url": "https://samplefile.com/samples/download/video/flv/flv_15s_sample_file_872KB.flv/",
+      "format_url": "https://samplefile.com/samples/video/flv/",
+      "manifest_url": "https://samplefile.com/samples/video/flv/manifest.json"
+    },
+    {
+      "name": "flv_30s_sample_file_1.7MB.flv",
+      "category": "video",
+      "format": "flv",
+      "extension": ".7MB.flv",
+      "mime_type": "video/x-flv",
+      "size_bytes": 1802996,
+      "size_human": "1.7 MB",
+      "sha256": "eccae38427e41ae7ce8e43e6632c816ff56b8fb11b2241927bc71b5882e0187a",
+      "download_url": "https://samplefile.com/samples/download/video/flv/flv_30s_sample_file_1.7MB.flv/",
+      "format_url": "https://samplefile.com/samples/video/flv/",
+      "manifest_url": "https://samplefile.com/samples/video/flv/manifest.json"
+    },
+    {
+      "name": "flv_5s_sample_file_280KB.flv",
+      "category": "video",
+      "format": "flv",
+      "extension": ".flv",
+      "mime_type": "video/x-flv",
+      "size_bytes": 285966,
+      "size_human": "279.3 KB",
+      "sha256": "3cec5133dc4135a3f4a654706e38fcf3ef0747a3470d390fcf812c900c043121",
+      "download_url": "https://samplefile.com/samples/download/video/flv/flv_5s_sample_file_280KB.flv/",
+      "format_url": "https://samplefile.com/samples/video/flv/",
+      "manifest_url": "https://samplefile.com/samples/video/flv/manifest.json"
+    },
+    {
+      "name": "flv_60s_sample_file_3.5MB.flv",
+      "category": "video",
+      "format": "flv",
+      "extension": ".5MB.flv",
+      "mime_type": "video/x-flv",
+      "size_bytes": 3632288,
+      "size_human": "3.5 MB",
+      "sha256": "b03c6fa9c55c34f9ca6b69e26aa4834c2808110dd3ba9ea48d3147f03f489c6a",
+      "download_url": "https://samplefile.com/samples/download/video/flv/flv_60s_sample_file_3.5MB.flv/",
+      "format_url": "https://samplefile.com/samples/video/flv/",
+      "manifest_url": "https://samplefile.com/samples/video/flv/manifest.json"
+    }
+  ]
+}

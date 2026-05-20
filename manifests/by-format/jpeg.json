@@ -1,0 +1,86 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "jpeg",
+  "count": 6,
+  "api_url": "https://samplefile.com/samples/api/random?format=jpeg",
+  "files": [
+    {
+      "name": "jpeg_1000x600_sample_file_36KB.jpeg",
+      "category": "image",
+      "format": "jpeg",
+      "extension": ".jpeg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 36518,
+      "size_human": "35.7 KB",
+      "sha256": "b5d92987e86fa00434c3ef1b623471c01e84c8a28e541ca6c38d14b8368361b9",
+      "download_url": "https://samplefile.com/samples/download/image/jpeg/jpeg_1000x600_sample_file_36KB.jpeg/",
+      "format_url": "https://samplefile.com/samples/image/jpeg/",
+      "manifest_url": "https://samplefile.com/samples/image/jpeg/manifest.json"
+    },
+    {
+      "name": "jpeg_100x100_sample_file_3KB.jpeg",
+      "category": "image",
+      "format": "jpeg",
+      "extension": ".jpeg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 2802,
+      "size_human": "2.7 KB",
+      "sha256": "e2d8c6605aace1fb0b9cc613da6810c75f4de09bb0c14d0e3e91b8eb268c6b20",
+      "download_url": "https://samplefile.com/samples/download/image/jpeg/jpeg_100x100_sample_file_3KB.jpeg/",
+      "format_url": "https://samplefile.com/samples/image/jpeg/",
+      "manifest_url": "https://samplefile.com/samples/image/jpeg/manifest.json"
+    },
+    {
+      "name": "jpeg_2000x1200_sample_file_72KB.jpeg",
+      "category": "image",
+      "format": "jpeg",
+      "extension": ".jpeg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 72883,
+      "size_human": "71.2 KB",
+      "sha256": "83fe08e770e2abf4e3b482df5278cf29d436f72b95778b87c9e0d1a4be7e20db",
+      "download_url": "https://samplefile.com/samples/download/image/jpeg/jpeg_2000x1200_sample_file_72KB.jpeg/",
+      "format_url": "https://samplefile.com/samples/image/jpeg/",
+      "manifest_url": "https://samplefile.com/samples/image/jpeg/manifest.json"
+    },
+    {
+      "name": "jpeg_500x300_sample_file_15KB.jpeg",
+      "category": "image",
+      "format": "jpeg",
+      "extension": ".jpeg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 15161,
+      "size_human": "14.8 KB",
+      "sha256": "9a988831c52848bb18168e70ad376d5c257863aeb20f61fa03df0b00a1326540",
+      "download_url": "https://samplefile.com/samples/download/image/jpeg/jpeg_500x300_sample_file_15KB.jpeg/",
+      "format_url": "https://samplefile.com/samples/image/jpeg/",
+      "manifest_url": "https://samplefile.com/samples/image/jpeg/manifest.json"
+    },
+    {
+      "name": "jpeg_mobile_document_capture_sample.jpeg",
+      "category": "image",
+      "format": "jpeg",
+      "extension": ".jpeg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 37796,
+      "size_human": "36.9 KB",
+      "sha256": "a2c4917d1717b390ec39e83322a983d64b209e023f6d8f873837255612dfb290",
+      "download_url": "https://samplefile.com/samples/download/image/jpeg/jpeg_mobile_document_capture_sample.jpeg/",
+      "format_url": "https://samplefile.com/samples/image/jpeg/",
+      "manifest_url": "https://samplefile.com/samples/image/jpeg/manifest.json"
+    },
+    {
+      "name": "jpeg_receipt_photo_sample.jpeg",
+      "category": "image",
+      "format": "jpeg",
+      "extension": ".jpeg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 289501,
+      "size_human": "282.7 KB",
+      "sha256": "7305507ef6447a3df3af5fe80d30d3bbaf43172638dcc80dba931231313d110f",
+      "download_url": "https://samplefile.com/samples/download/image/jpeg/jpeg_receipt_photo_sample.jpeg/",
+      "format_url": "https://samplefile.com/samples/image/jpeg/",
+      "manifest_url": "https://samplefile.com/samples/image/jpeg/manifest.json"
+    }
+  ]
+}

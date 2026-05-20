@@ -1,0 +1,47 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "dcm",
+  "count": 3,
+  "api_url": "https://samplefile.com/samples/api/random?format=dcm",
+  "files": [
+    {
+      "name": "dcm_ct_slice_sample.dcm",
+      "category": "image",
+      "format": "dcm",
+      "extension": ".dcm",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 39206,
+      "size_human": "38.3 KB",
+      "sha256": "3dd31e5cc835b3f2cdd46c9da1982f59251e78518fefa8163d914631c66437d6",
+      "download_url": "https://samplefile.com/samples/download/image/dcm/dcm_ct_slice_sample.dcm/",
+      "format_url": "https://samplefile.com/samples/image/dcm/",
+      "manifest_url": "https://samplefile.com/samples/image/dcm/manifest.json"
+    },
+    {
+      "name": "dcm_mr_slice_sample.dcm",
+      "category": "image",
+      "format": "dcm",
+      "extension": ".dcm",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 9830,
+      "size_human": "9.6 KB",
+      "sha256": "3f27d1c22f1a66e80d7bb7c911e8610fd0bb70325a76746a7adb1c0ddefcf2bb",
+      "download_url": "https://samplefile.com/samples/download/image/dcm/dcm_mr_slice_sample.dcm/",
+      "format_url": "https://samplefile.com/samples/image/dcm/",
+      "manifest_url": "https://samplefile.com/samples/image/dcm/manifest.json"
+    },
+    {
+      "name": "dcm_secondary_capture_rgb_sample.dcm",
+      "category": "image",
+      "format": "dcm",
+      "extension": ".dcm",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 1444,
+      "size_human": "1.4 KB",
+      "sha256": "fd4b944846665e82ff27ee9f9bec91a21a2de26005f532e82dffc8e848c3c7a0",
+      "download_url": "https://samplefile.com/samples/download/image/dcm/dcm_secondary_capture_rgb_sample.dcm/",
+      "format_url": "https://samplefile.com/samples/image/dcm/",
+      "manifest_url": "https://samplefile.com/samples/image/dcm/manifest.json"
+    }
+  ]
+}

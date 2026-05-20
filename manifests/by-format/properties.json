@@ -1,0 +1,86 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "properties",
+  "count": 6,
+  "api_url": "https://samplefile.com/samples/api/random?format=properties",
+  "files": [
+    {
+      "name": "properties_sample_file_1MB.properties",
+      "category": "data",
+      "format": "properties",
+      "extension": ".properties",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 1048576,
+      "size_human": "1.0 MB",
+      "sha256": "35d60ce4dbb7dc2c8410e3e1a1844321fd59aa0b5683c1209876515d9c55f887",
+      "download_url": "https://samplefile.com/samples/download/data/properties/properties_sample_file_1MB.properties/",
+      "format_url": "https://samplefile.com/samples/data/properties/",
+      "manifest_url": "https://samplefile.com/samples/data/properties/manifest.json"
+    },
+    {
+      "name": "properties_sample_file_200KB.properties",
+      "category": "data",
+      "format": "properties",
+      "extension": ".properties",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 204800,
+      "size_human": "200.0 KB",
+      "sha256": "8638f360f5734b0cace754417ff4b534c4c5df2227ba0d517b2783c236c7efb4",
+      "download_url": "https://samplefile.com/samples/download/data/properties/properties_sample_file_200KB.properties/",
+      "format_url": "https://samplefile.com/samples/data/properties/",
+      "manifest_url": "https://samplefile.com/samples/data/properties/manifest.json"
+    },
+    {
+      "name": "properties_sample_file_2MB.properties",
+      "category": "data",
+      "format": "properties",
+      "extension": ".properties",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 2097187,
+      "size_human": "2.0 MB",
+      "sha256": "abd6e257535cefe12ae90c919b7474bb4f9d44e4471a55c113e2c8f30a09f9cd",
+      "download_url": "https://samplefile.com/samples/download/data/properties/properties_sample_file_2MB.properties/",
+      "format_url": "https://samplefile.com/samples/data/properties/",
+      "manifest_url": "https://samplefile.com/samples/data/properties/manifest.json"
+    },
+    {
+      "name": "properties_sample_file_500KB.properties",
+      "category": "data",
+      "format": "properties",
+      "extension": ".properties",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 512000,
+      "size_human": "500.0 KB",
+      "sha256": "8c13308b49831d75e0f9d92642aa782f7ac6a6c58e36ab026d4423c8d23ed28d",
+      "download_url": "https://samplefile.com/samples/download/data/properties/properties_sample_file_500KB.properties/",
+      "format_url": "https://samplefile.com/samples/data/properties/",
+      "manifest_url": "https://samplefile.com/samples/data/properties/manifest.json"
+    },
+    {
+      "name": "properties_sample_file_50KB.properties",
+      "category": "data",
+      "format": "properties",
+      "extension": ".properties",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 51200,
+      "size_human": "50.0 KB",
+      "sha256": "b21110c881b1a61867ef82581518e99db1626b9dfe3c50fd77a3ccf7a4d0c3ae",
+      "download_url": "https://samplefile.com/samples/download/data/properties/properties_sample_file_50KB.properties/",
+      "format_url": "https://samplefile.com/samples/data/properties/",
+      "manifest_url": "https://samplefile.com/samples/data/properties/manifest.json"
+    },
+    {
+      "name": "properties_sample_file_5MB.properties",
+      "category": "data",
+      "format": "properties",
+      "extension": ".properties",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 5242927,
+      "size_human": "5.0 MB",
+      "sha256": "06f8e0f5716965811623f3bdd447abc4739f013e33b3e10f9a40cebba556bae6",
+      "download_url": "https://samplefile.com/samples/download/data/properties/properties_sample_file_5MB.properties/",
+      "format_url": "https://samplefile.com/samples/data/properties/",
+      "manifest_url": "https://samplefile.com/samples/data/properties/manifest.json"
+    }
+  ]
+}

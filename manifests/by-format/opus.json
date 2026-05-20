@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "opus",
+  "count": 4,
+  "api_url": "https://samplefile.com/samples/api/random?format=opus",
+  "files": [
+    {
+      "name": "opus_15s_sample_file_281KB.opus",
+      "category": "audio",
+      "format": "opus",
+      "extension": ".opus",
+      "mime_type": "audio/ogg",
+      "size_bytes": 286820,
+      "size_human": "280.1 KB",
+      "sha256": "1183d9830a9a1d34c3f27e69908f419bbd9ee76fc61a606526bad1a6672577d7",
+      "download_url": "https://samplefile.com/samples/download/audio/opus/opus_15s_sample_file_281KB.opus/",
+      "format_url": "https://samplefile.com/samples/audio/opus/",
+      "manifest_url": "https://samplefile.com/samples/audio/opus/manifest.json"
+    },
+    {
+      "name": "opus_30s_sample_file_560KB.opus",
+      "category": "audio",
+      "format": "opus",
+      "extension": ".opus",
+      "mime_type": "audio/ogg",
+      "size_bytes": 573275,
+      "size_human": "559.8 KB",
+      "sha256": "682b231709b449cce94bc01abca1b17a0bda230f5fe0c97138d34916132483f6",
+      "download_url": "https://samplefile.com/samples/download/audio/opus/opus_30s_sample_file_560KB.opus/",
+      "format_url": "https://samplefile.com/samples/audio/opus/",
+      "manifest_url": "https://samplefile.com/samples/audio/opus/manifest.json"
+    },
+    {
+      "name": "opus_5s_sample_file_94KB.opus",
+      "category": "audio",
+      "format": "opus",
+      "extension": ".opus",
+      "mime_type": "audio/ogg",
+      "size_bytes": 95850,
+      "size_human": "93.6 KB",
+      "sha256": "7b0bc484aee7b457008773cabb1e78ff3adfbd75f52ff75cc179f9487f75b5e8",
+      "download_url": "https://samplefile.com/samples/download/audio/opus/opus_5s_sample_file_94KB.opus/",
+      "format_url": "https://samplefile.com/samples/audio/opus/",
+      "manifest_url": "https://samplefile.com/samples/audio/opus/manifest.json"
+    },
+    {
+      "name": "opus_60s_sample_file_1.1MB.opus",
+      "category": "audio",
+      "format": "opus",
+      "extension": ".1MB.opus",
+      "mime_type": "audio/ogg",
+      "size_bytes": 1146185,
+      "size_human": "1.1 MB",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "download_url": "https://samplefile.com/samples/download/audio/opus/opus_60s_sample_file_1.1MB.opus/",
+      "format_url": "https://samplefile.com/samples/audio/opus/",
+      "manifest_url": "https://samplefile.com/samples/audio/opus/manifest.json"
+    }
+  ]
+}

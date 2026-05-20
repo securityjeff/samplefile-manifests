@@ -1,0 +1,47 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "edifact",
+  "count": 3,
+  "api_url": "https://samplefile.com/samples/api/random?format=edifact",
+  "files": [
+    {
+      "name": "edifact_invoice_invoic_sample.edifact",
+      "category": "data",
+      "format": "edifact",
+      "extension": ".edifact",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 285,
+      "size_human": "285 B",
+      "sha256": "fce0e3ead58854841923a4d65a267122b7816f11c64555b1a958a9f2de7d0bac",
+      "download_url": "https://samplefile.com/samples/download/data/edifact/edifact_invoice_invoic_sample.edifact/",
+      "format_url": "https://samplefile.com/samples/data/edifact/",
+      "manifest_url": "https://samplefile.com/samples/data/edifact/manifest.json"
+    },
+    {
+      "name": "edifact_order_response_sample.edifact",
+      "category": "data",
+      "format": "edifact",
+      "extension": ".edifact",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 264,
+      "size_human": "264 B",
+      "sha256": "4e39fce388520607b06ba68ffc64adc760de53889c02f0313c1c0a96801d4251",
+      "download_url": "https://samplefile.com/samples/download/data/edifact/edifact_order_response_sample.edifact/",
+      "format_url": "https://samplefile.com/samples/data/edifact/",
+      "manifest_url": "https://samplefile.com/samples/data/edifact/manifest.json"
+    },
+    {
+      "name": "edifact_payment_remittance_sample.edifact",
+      "category": "data",
+      "format": "edifact",
+      "extension": ".edifact",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 262,
+      "size_human": "262 B",
+      "sha256": "25a684d4ffe2f87e424c18c3a1b1aaacc9e4223e8fd319e7e0d3d73e3d49b8ee",
+      "download_url": "https://samplefile.com/samples/download/data/edifact/edifact_payment_remittance_sample.edifact/",
+      "format_url": "https://samplefile.com/samples/data/edifact/",
+      "manifest_url": "https://samplefile.com/samples/data/edifact/manifest.json"
+    }
+  ]
+}

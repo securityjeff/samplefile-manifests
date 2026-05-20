@@ -1,0 +1,86 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "php",
+  "count": 6,
+  "api_url": "https://samplefile.com/samples/api/random?format=php",
+  "files": [
+    {
+      "name": "php_sample_file_1MB.php",
+      "category": "code",
+      "format": "php",
+      "extension": ".php",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 1048576,
+      "size_human": "1.0 MB",
+      "sha256": "cd36afa942cd689fdf45e929506d4d128507e7f8d1b3894400cce3277b05e97c",
+      "download_url": "https://samplefile.com/samples/download/code/php/php_sample_file_1MB.php/",
+      "format_url": "https://samplefile.com/samples/code/php/",
+      "manifest_url": "https://samplefile.com/samples/code/php/manifest.json"
+    },
+    {
+      "name": "php_sample_file_200KB.php",
+      "category": "code",
+      "format": "php",
+      "extension": ".php",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 204800,
+      "size_human": "200.0 KB",
+      "sha256": "6f1c56b0815c89e873df50ec11fb46fdbb58f361478646291f79847d9b11b18b",
+      "download_url": "https://samplefile.com/samples/download/code/php/php_sample_file_200KB.php/",
+      "format_url": "https://samplefile.com/samples/code/php/",
+      "manifest_url": "https://samplefile.com/samples/code/php/manifest.json"
+    },
+    {
+      "name": "php_sample_file_2MB.php",
+      "category": "code",
+      "format": "php",
+      "extension": ".php",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 2097207,
+      "size_human": "2.0 MB",
+      "sha256": "0c6d53ddce0e102e70b704d4755d34d60c045093bec7d500fec13e5d378f72aa",
+      "download_url": "https://samplefile.com/samples/download/code/php/php_sample_file_2MB.php/",
+      "format_url": "https://samplefile.com/samples/code/php/",
+      "manifest_url": "https://samplefile.com/samples/code/php/manifest.json"
+    },
+    {
+      "name": "php_sample_file_500KB.php",
+      "category": "code",
+      "format": "php",
+      "extension": ".php",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 512000,
+      "size_human": "500.0 KB",
+      "sha256": "0b5f5f41662f86231aaa102689e91651eaf74034cf6ed917c93f23d2e47d27f0",
+      "download_url": "https://samplefile.com/samples/download/code/php/php_sample_file_500KB.php/",
+      "format_url": "https://samplefile.com/samples/code/php/",
+      "manifest_url": "https://samplefile.com/samples/code/php/manifest.json"
+    },
+    {
+      "name": "php_sample_file_50KB.php",
+      "category": "code",
+      "format": "php",
+      "extension": ".php",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 51200,
+      "size_human": "50.0 KB",
+      "sha256": "6f3655968087df2ef4bb45347203c2731368eb647e0582753d7440c226f3d52b",
+      "download_url": "https://samplefile.com/samples/download/code/php/php_sample_file_50KB.php/",
+      "format_url": "https://samplefile.com/samples/code/php/",
+      "manifest_url": "https://samplefile.com/samples/code/php/manifest.json"
+    },
+    {
+      "name": "php_sample_file_5MB.php",
+      "category": "code",
+      "format": "php",
+      "extension": ".php",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 5242887,
+      "size_human": "5.0 MB",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "download_url": "https://samplefile.com/samples/download/code/php/php_sample_file_5MB.php/",
+      "format_url": "https://samplefile.com/samples/code/php/",
+      "manifest_url": "https://samplefile.com/samples/code/php/manifest.json"
+    }
+  ]
+}

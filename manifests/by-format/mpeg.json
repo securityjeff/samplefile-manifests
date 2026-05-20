@@ -1,0 +1,73 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "mpeg",
+  "count": 5,
+  "api_url": "https://samplefile.com/samples/api/random?format=mpeg",
+  "files": [
+    {
+      "name": "mpeg_15s_sample_file_1.5MB.mpeg",
+      "category": "video",
+      "format": "mpeg",
+      "extension": ".5MB.mpeg",
+      "mime_type": "video/mpeg",
+      "size_bytes": 1611776,
+      "size_human": "1.5 MB",
+      "sha256": "a29f73a953022625fe00cb0c3e5a3b7b0bff99f1def265bb0d4f7eafacddba88",
+      "download_url": "https://samplefile.com/samples/download/video/mpeg/mpeg_15s_sample_file_1.5MB.mpeg/",
+      "format_url": "https://samplefile.com/samples/video/mpeg/",
+      "manifest_url": "https://samplefile.com/samples/video/mpeg/manifest.json"
+    },
+    {
+      "name": "mpeg_30s_sample_file_3.1MB.mpeg",
+      "category": "video",
+      "format": "mpeg",
+      "extension": ".1MB.mpeg",
+      "mime_type": "video/mpeg",
+      "size_bytes": 3213312,
+      "size_human": "3.1 MB",
+      "sha256": "edf5a3681bd5f208166fea0001f275e01d8ed6609779de115f4f73addcd7ce32",
+      "download_url": "https://samplefile.com/samples/download/video/mpeg/mpeg_30s_sample_file_3.1MB.mpeg/",
+      "format_url": "https://samplefile.com/samples/video/mpeg/",
+      "manifest_url": "https://samplefile.com/samples/video/mpeg/manifest.json"
+    },
+    {
+      "name": "mpeg_5s_sample_file_532KB.mpeg",
+      "category": "video",
+      "format": "mpeg",
+      "extension": ".mpeg",
+      "mime_type": "video/mpeg",
+      "size_bytes": 544768,
+      "size_human": "532.0 KB",
+      "sha256": "ad3a76f9dc0dc06caead5aa0aad18152b41b16fa81b06c013c1fa5c590b14f0d",
+      "download_url": "https://samplefile.com/samples/download/video/mpeg/mpeg_5s_sample_file_532KB.mpeg/",
+      "format_url": "https://samplefile.com/samples/video/mpeg/",
+      "manifest_url": "https://samplefile.com/samples/video/mpeg/manifest.json"
+    },
+    {
+      "name": "mpeg_60s_sample_file_6.1MB.mpeg",
+      "category": "video",
+      "format": "mpeg",
+      "extension": ".1MB.mpeg",
+      "mime_type": "video/mpeg",
+      "size_bytes": 6418432,
+      "size_human": "6.1 MB",
+      "sha256": "58a7bf6704251f6200baa3833a8beec5327490b45b825df3fc56856fb945d474",
+      "download_url": "https://samplefile.com/samples/download/video/mpeg/mpeg_60s_sample_file_6.1MB.mpeg/",
+      "format_url": "https://samplefile.com/samples/video/mpeg/",
+      "manifest_url": "https://samplefile.com/samples/video/mpeg/manifest.json"
+    },
+    {
+      "name": "mpeg_mpeg2_mp2_broadcast_sample.mpeg",
+      "category": "video",
+      "format": "mpeg",
+      "extension": ".mpeg",
+      "mime_type": "video/mpeg",
+      "size_bytes": 528384,
+      "size_human": "516.0 KB",
+      "sha256": "89c11b75d2f191648ef7da951e9939c3e02d293a71ed779bda5da82e47c8232a",
+      "download_url": "https://samplefile.com/samples/download/video/mpeg/mpeg_mpeg2_mp2_broadcast_sample.mpeg/",
+      "format_url": "https://samplefile.com/samples/video/mpeg/",
+      "manifest_url": "https://samplefile.com/samples/video/mpeg/manifest.json"
+    }
+  ]
+}

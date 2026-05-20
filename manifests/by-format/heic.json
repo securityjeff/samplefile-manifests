@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "heic",
+  "count": 4,
+  "api_url": "https://samplefile.com/samples/api/random?format=heic",
+  "files": [
+    {
+      "name": "heic_sample_file_1MB.heic",
+      "category": "image",
+      "format": "heic",
+      "extension": ".heic",
+      "mime_type": "image/heic",
+      "size_bytes": 1084990,
+      "size_human": "1.0 MB",
+      "sha256": "90bdd8d29ad41b2cdc6b8460400b7b42f5f0a1188c8080e216e3ff1e422729df",
+      "download_url": "https://samplefile.com/samples/download/image/heic/heic_sample_file_1MB.heic/",
+      "format_url": "https://samplefile.com/samples/image/heic/",
+      "manifest_url": "https://samplefile.com/samples/image/heic/manifest.json"
+    },
+    {
+      "name": "heic_sample_file_200KB.heic",
+      "category": "image",
+      "format": "heic",
+      "extension": ".heic",
+      "mime_type": "image/heic",
+      "size_bytes": 206020,
+      "size_human": "201.2 KB",
+      "sha256": "baea1af008868760b4da5822aad939cdd245c6f0f57b538c596852433c4d1cb3",
+      "download_url": "https://samplefile.com/samples/download/image/heic/heic_sample_file_200KB.heic/",
+      "format_url": "https://samplefile.com/samples/image/heic/",
+      "manifest_url": "https://samplefile.com/samples/image/heic/manifest.json"
+    },
+    {
+      "name": "heic_sample_file_500KB.heic",
+      "category": "image",
+      "format": "heic",
+      "extension": ".heic",
+      "mime_type": "image/heic",
+      "size_bytes": 515724,
+      "size_human": "503.6 KB",
+      "sha256": "f7a899ad03ebcc380428bbf86c98d39cc02baa1abcd992ca5bfff6a6ceea7894",
+      "download_url": "https://samplefile.com/samples/download/image/heic/heic_sample_file_500KB.heic/",
+      "format_url": "https://samplefile.com/samples/image/heic/",
+      "manifest_url": "https://samplefile.com/samples/image/heic/manifest.json"
+    },
+    {
+      "name": "heic_sample_file_50KB.heic",
+      "category": "image",
+      "format": "heic",
+      "extension": ".heic",
+      "mime_type": "image/heic",
+      "size_bytes": 51959,
+      "size_human": "50.7 KB",
+      "sha256": "ad2c4e7f2dd06de153b8820ca9ae3ec080b66461b4041e6a7010aedb6fd337c1",
+      "download_url": "https://samplefile.com/samples/download/image/heic/heic_sample_file_50KB.heic/",
+      "format_url": "https://samplefile.com/samples/image/heic/",
+      "manifest_url": "https://samplefile.com/samples/image/heic/manifest.json"
+    }
+  ]
+}

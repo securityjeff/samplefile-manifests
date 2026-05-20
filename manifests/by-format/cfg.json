@@ -1,0 +1,86 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "cfg",
+  "count": 6,
+  "api_url": "https://samplefile.com/samples/api/random?format=cfg",
+  "files": [
+    {
+      "name": "cfg_sample_file_1MB.cfg",
+      "category": "data",
+      "format": "cfg",
+      "extension": ".cfg",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 1048576,
+      "size_human": "1.0 MB",
+      "sha256": "8b1d6721ca92913151d3f3a12384786de2e6fb48750a55ca5ebe6438c9faa023",
+      "download_url": "https://samplefile.com/samples/download/data/cfg/cfg_sample_file_1MB.cfg/",
+      "format_url": "https://samplefile.com/samples/data/cfg/",
+      "manifest_url": "https://samplefile.com/samples/data/cfg/manifest.json"
+    },
+    {
+      "name": "cfg_sample_file_200KB.cfg",
+      "category": "data",
+      "format": "cfg",
+      "extension": ".cfg",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 204800,
+      "size_human": "200.0 KB",
+      "sha256": "17b9bea25f7c903e580040d773e7bcfb4d8ae88e0f4c4e7728e174b563646af5",
+      "download_url": "https://samplefile.com/samples/download/data/cfg/cfg_sample_file_200KB.cfg/",
+      "format_url": "https://samplefile.com/samples/data/cfg/",
+      "manifest_url": "https://samplefile.com/samples/data/cfg/manifest.json"
+    },
+    {
+      "name": "cfg_sample_file_2MB.cfg",
+      "category": "data",
+      "format": "cfg",
+      "extension": ".cfg",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 2097162,
+      "size_human": "2.0 MB",
+      "sha256": "e5cd176d9ec6f77eb31bac685d14b7c46db8898f46767bc8635314a0b5dbc2fd",
+      "download_url": "https://samplefile.com/samples/download/data/cfg/cfg_sample_file_2MB.cfg/",
+      "format_url": "https://samplefile.com/samples/data/cfg/",
+      "manifest_url": "https://samplefile.com/samples/data/cfg/manifest.json"
+    },
+    {
+      "name": "cfg_sample_file_500KB.cfg",
+      "category": "data",
+      "format": "cfg",
+      "extension": ".cfg",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 512000,
+      "size_human": "500.0 KB",
+      "sha256": "288764726648ee4aea63a85aeffecf69710ad63170e1ac17968a2b8d3f38d0db",
+      "download_url": "https://samplefile.com/samples/download/data/cfg/cfg_sample_file_500KB.cfg/",
+      "format_url": "https://samplefile.com/samples/data/cfg/",
+      "manifest_url": "https://samplefile.com/samples/data/cfg/manifest.json"
+    },
+    {
+      "name": "cfg_sample_file_50KB.cfg",
+      "category": "data",
+      "format": "cfg",
+      "extension": ".cfg",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 51200,
+      "size_human": "50.0 KB",
+      "sha256": "7c2f8a69f341e811c46fd180c9a0f26a38508b69845db4627133afd40a526962",
+      "download_url": "https://samplefile.com/samples/download/data/cfg/cfg_sample_file_50KB.cfg/",
+      "format_url": "https://samplefile.com/samples/data/cfg/",
+      "manifest_url": "https://samplefile.com/samples/data/cfg/manifest.json"
+    },
+    {
+      "name": "cfg_sample_file_5MB.cfg",
+      "category": "data",
+      "format": "cfg",
+      "extension": ".cfg",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 5242920,
+      "size_human": "5.0 MB",
+      "sha256": "5102141d3610c948765696371911d71f686ad95b6b28f1a4fe51a3fd5d11c36b",
+      "download_url": "https://samplefile.com/samples/download/data/cfg/cfg_sample_file_5MB.cfg/",
+      "format_url": "https://samplefile.com/samples/data/cfg/",
+      "manifest_url": "https://samplefile.com/samples/data/cfg/manifest.json"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "webm",
+  "count": 7,
+  "api_url": "https://samplefile.com/samples/api/random?format=webm",
+  "files": [
+    {
+      "name": "webm_15s_sample_file_455KB.webm",
+      "category": "video",
+      "format": "webm",
+      "extension": ".webm",
+      "mime_type": "video/webm",
+      "size_bytes": 465660,
+      "size_human": "454.7 KB",
+      "sha256": "47d922e6b86ebe1384657e411c2459c1fcd2b50469830e6035c68201acf2b2f6",
+      "download_url": "https://samplefile.com/samples/download/video/webm/webm_15s_sample_file_455KB.webm/",
+      "format_url": "https://samplefile.com/samples/video/webm/",
+      "manifest_url": "https://samplefile.com/samples/video/webm/manifest.json"
+    },
+    {
+      "name": "webm_30s_sample_file_911KB.webm",
+      "category": "video",
+      "format": "webm",
+      "extension": ".webm",
+      "mime_type": "video/webm",
+      "size_bytes": 932619,
+      "size_human": "910.8 KB",
+      "sha256": "0a57868a74c363d2b6ae05b8c3a5e17d281b4e72acbd3c799f8eb7b92ddf8560",
+      "download_url": "https://samplefile.com/samples/download/video/webm/webm_30s_sample_file_911KB.webm/",
+      "format_url": "https://samplefile.com/samples/video/webm/",
+      "manifest_url": "https://samplefile.com/samples/video/webm/manifest.json"
+    },
+    {
+      "name": "webm_5s_sample_file_152KB.webm",
+      "category": "video",
+      "format": "webm",
+      "extension": ".webm",
+      "mime_type": "video/webm",
+      "size_bytes": 155531,
+      "size_human": "151.9 KB",
+      "sha256": "5b6351c88cf8f5b73e47e5fbc88cf0c14f64d6895f8bf702355dceb5305d361f",
+      "download_url": "https://samplefile.com/samples/download/video/webm/webm_5s_sample_file_152KB.webm/",
+      "format_url": "https://samplefile.com/samples/video/webm/",
+      "manifest_url": "https://samplefile.com/samples/video/webm/manifest.json"
+    },
+    {
+      "name": "webm_60s_sample_file_1.8MB.webm",
+      "category": "video",
+      "format": "webm",
+      "extension": ".8MB.webm",
+      "mime_type": "video/webm",
+      "size_bytes": 1881477,
+      "size_human": "1.8 MB",
+      "sha256": "69197cd02015fcc9eed45220a6c413281bf4c8a35469fb0fb27ffb42a1286c9c",
+      "download_url": "https://samplefile.com/samples/download/video/webm/webm_60s_sample_file_1.8MB.webm/",
+      "format_url": "https://samplefile.com/samples/video/webm/",
+      "manifest_url": "https://samplefile.com/samples/video/webm/manifest.json"
+    },
+    {
+      "name": "webm_portrait_vp9_opus_sample.webm",
+      "category": "video",
+      "format": "webm",
+      "extension": ".webm",
+      "mime_type": "video/webm",
+      "size_bytes": 86362,
+      "size_human": "84.3 KB",
+      "sha256": "847f389a70fefed86cf295b3600af1459f0b4201e3f1c90dbbb262a93d31e38d",
+      "download_url": "https://samplefile.com/samples/download/video/webm/webm_portrait_vp9_opus_sample.webm/",
+      "format_url": "https://samplefile.com/samples/video/webm/",
+      "manifest_url": "https://samplefile.com/samples/video/webm/manifest.json"
+    },
+    {
+      "name": "webm_vp9_no_audio_240p_sample.webm",
+      "category": "video",
+      "format": "webm",
+      "extension": ".webm",
+      "mime_type": "video/webm",
+      "size_bytes": 17068,
+      "size_human": "16.7 KB",
+      "sha256": "7ba54d9a47dc310080e396b96d1f7b4a54d1a08c4e88a9e3652f28d9d48caa5e",
+      "download_url": "https://samplefile.com/samples/download/video/webm/webm_vp9_no_audio_240p_sample.webm/",
+      "format_url": "https://samplefile.com/samples/video/webm/",
+      "manifest_url": "https://samplefile.com/samples/video/webm/manifest.json"
+    },
+    {
+      "name": "webm_vp9_opus_360p_sample.webm",
+      "category": "video",
+      "format": "webm",
+      "extension": ".webm",
+      "mime_type": "video/webm",
+      "size_bytes": 91911,
+      "size_human": "89.8 KB",
+      "sha256": "8cb3cf5fa08bc5027742b56bf756c21442deb20295343ede1d57ca66705ea96d",
+      "download_url": "https://samplefile.com/samples/download/video/webm/webm_vp9_opus_360p_sample.webm/",
+      "format_url": "https://samplefile.com/samples/video/webm/",
+      "manifest_url": "https://samplefile.com/samples/video/webm/manifest.json"
+    }
+  ]
+}

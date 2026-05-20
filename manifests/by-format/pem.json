@@ -1,0 +1,99 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "pem",
+  "count": 7,
+  "api_url": "https://samplefile.com/samples/api/random?format=pem",
+  "files": [
+    {
+      "name": "pem_ca_chain_bundle_sample.pem",
+      "category": "certificate",
+      "format": "pem",
+      "extension": ".pem",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 2815,
+      "size_human": "2.7 KB",
+      "sha256": "c5ea8207b7bf9f1bd6008a7a68e4d80786954d673ccfed607502b31374bc27ff",
+      "download_url": "https://samplefile.com/samples/download/certificate/pem/pem_ca_chain_bundle_sample.pem/",
+      "format_url": "https://samplefile.com/samples/certificate/pem/",
+      "manifest_url": "https://samplefile.com/samples/certificate/pem/manifest.json"
+    },
+    {
+      "name": "pem_client_identity_bundle_sample.pem",
+      "category": "certificate",
+      "format": "pem",
+      "extension": ".pem",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 3230,
+      "size_human": "3.2 KB",
+      "sha256": "fac5be54309b00f03f45c7e1697f514bcf1493e1aa981c8966e950bad270d530",
+      "download_url": "https://samplefile.com/samples/download/certificate/pem/pem_client_identity_bundle_sample.pem/",
+      "format_url": "https://samplefile.com/samples/certificate/pem/",
+      "manifest_url": "https://samplefile.com/samples/certificate/pem/manifest.json"
+    },
+    {
+      "name": "pem_fullchain_server_bundle_sample.pem",
+      "category": "certificate",
+      "format": "pem",
+      "extension": ".pem",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 4337,
+      "size_human": "4.2 KB",
+      "sha256": "6227dbc67782de69d70879ee45936330f6e4bc3a4271143cb698e9d460590e50",
+      "download_url": "https://samplefile.com/samples/download/certificate/pem/pem_fullchain_server_bundle_sample.pem/",
+      "format_url": "https://samplefile.com/samples/certificate/pem/",
+      "manifest_url": "https://samplefile.com/samples/certificate/pem/manifest.json"
+    },
+    {
+      "name": "pem_sample_file_1MB.pem",
+      "category": "certificate",
+      "format": "pem",
+      "extension": ".pem",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 1048694,
+      "size_human": "1.0 MB",
+      "sha256": "a4e55525d7829e7be641c0f8a03b5d7cc62cab03284f60a1335b8d3300d71a15",
+      "download_url": "https://samplefile.com/samples/download/certificate/pem/pem_sample_file_1MB.pem/",
+      "format_url": "https://samplefile.com/samples/certificate/pem/",
+      "manifest_url": "https://samplefile.com/samples/certificate/pem/manifest.json"
+    },
+    {
+      "name": "pem_sample_file_200KB.pem",
+      "category": "certificate",
+      "format": "pem",
+      "extension": ".pem",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 204800,
+      "size_human": "200.0 KB",
+      "sha256": "60f65cb938b67f38256c652ba33fa4c5a01e69729b6602ec256172f980620274",
+      "download_url": "https://samplefile.com/samples/download/certificate/pem/pem_sample_file_200KB.pem/",
+      "format_url": "https://samplefile.com/samples/certificate/pem/",
+      "manifest_url": "https://samplefile.com/samples/certificate/pem/manifest.json"
+    },
+    {
+      "name": "pem_sample_file_500KB.pem",
+      "category": "certificate",
+      "format": "pem",
+      "extension": ".pem",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 512000,
+      "size_human": "500.0 KB",
+      "sha256": "59774141e85eceed9cc9bd646751918a001901c2de5de0f851433b241a23e7ee",
+      "download_url": "https://samplefile.com/samples/download/certificate/pem/pem_sample_file_500KB.pem/",
+      "format_url": "https://samplefile.com/samples/certificate/pem/",
+      "manifest_url": "https://samplefile.com/samples/certificate/pem/manifest.json"
+    },
+    {
+      "name": "pem_sample_file_50KB.pem",
+      "category": "certificate",
+      "format": "pem",
+      "extension": ".pem",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 51200,
+      "size_human": "50.0 KB",
+      "sha256": "d34ab335f7a676956d418670409ca89ebf10b2081dbbc7d56e59c2e45e7da6a2",
+      "download_url": "https://samplefile.com/samples/download/certificate/pem/pem_sample_file_50KB.pem/",
+      "format_url": "https://samplefile.com/samples/certificate/pem/",
+      "manifest_url": "https://samplefile.com/samples/certificate/pem/manifest.json"
+    }
+  ]
+}

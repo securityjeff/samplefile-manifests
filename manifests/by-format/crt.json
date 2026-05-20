@@ -1,0 +1,86 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "crt",
+  "count": 6,
+  "api_url": "https://samplefile.com/samples/api/random?format=crt",
+  "files": [
+    {
+      "name": "crt_intermediate_ca_sample.crt",
+      "category": "certificate",
+      "format": "crt",
+      "extension": ".crt",
+      "mime_type": "application/x-x509-ca-cert",
+      "size_bytes": 1415,
+      "size_human": "1.4 KB",
+      "sha256": "c4e7249b2e09c3513751a89a92d4f853ca65ecda0f79739cd8299dd46436d5b2",
+      "download_url": "https://samplefile.com/samples/download/certificate/crt/crt_intermediate_ca_sample.crt/",
+      "format_url": "https://samplefile.com/samples/certificate/crt/",
+      "manifest_url": "https://samplefile.com/samples/certificate/crt/manifest.json"
+    },
+    {
+      "name": "crt_sample_file_1MB.crt",
+      "category": "certificate",
+      "format": "crt",
+      "extension": ".crt",
+      "mime_type": "application/x-x509-ca-cert",
+      "size_bytes": 1048576,
+      "size_human": "1.0 MB",
+      "sha256": "4eada001ee6036ced2481dcd6a3ba1797c0ed2584e962100581b6cc0c2049263",
+      "download_url": "https://samplefile.com/samples/download/certificate/crt/crt_sample_file_1MB.crt/",
+      "format_url": "https://samplefile.com/samples/certificate/crt/",
+      "manifest_url": "https://samplefile.com/samples/certificate/crt/manifest.json"
+    },
+    {
+      "name": "crt_sample_file_200KB.crt",
+      "category": "certificate",
+      "format": "crt",
+      "extension": ".crt",
+      "mime_type": "application/x-x509-ca-cert",
+      "size_bytes": 204800,
+      "size_human": "200.0 KB",
+      "sha256": "f2e2a6503752866cc9d30b61d526d6d86a69e4cfaf02b45f5e3c6462f1959480",
+      "download_url": "https://samplefile.com/samples/download/certificate/crt/crt_sample_file_200KB.crt/",
+      "format_url": "https://samplefile.com/samples/certificate/crt/",
+      "manifest_url": "https://samplefile.com/samples/certificate/crt/manifest.json"
+    },
+    {
+      "name": "crt_sample_file_500KB.crt",
+      "category": "certificate",
+      "format": "crt",
+      "extension": ".crt",
+      "mime_type": "application/x-x509-ca-cert",
+      "size_bytes": 512000,
+      "size_human": "500.0 KB",
+      "sha256": "68d86a80affb2c34acb2d691524353d233c65b742013888642d60a9435a53eb4",
+      "download_url": "https://samplefile.com/samples/download/certificate/crt/crt_sample_file_500KB.crt/",
+      "format_url": "https://samplefile.com/samples/certificate/crt/",
+      "manifest_url": "https://samplefile.com/samples/certificate/crt/manifest.json"
+    },
+    {
+      "name": "crt_sample_file_50KB.crt",
+      "category": "certificate",
+      "format": "crt",
+      "extension": ".crt",
+      "mime_type": "application/x-x509-ca-cert",
+      "size_bytes": 51200,
+      "size_human": "50.0 KB",
+      "sha256": "c3d6283c66d59dc46df5978c1ae48e17a30ecb3cf83764af8f3769c8cbf8c338",
+      "download_url": "https://samplefile.com/samples/download/certificate/crt/crt_sample_file_50KB.crt/",
+      "format_url": "https://samplefile.com/samples/certificate/crt/",
+      "manifest_url": "https://samplefile.com/samples/certificate/crt/manifest.json"
+    },
+    {
+      "name": "crt_server_leaf_certificate_sample.crt",
+      "category": "certificate",
+      "format": "crt",
+      "extension": ".crt",
+      "mime_type": "application/x-x509-ca-cert",
+      "size_bytes": 1521,
+      "size_human": "1.5 KB",
+      "sha256": "d6b3a40dc848eac4b86e4fe6702534dc1abb00092811e477f38820474ee337f8",
+      "download_url": "https://samplefile.com/samples/download/certificate/crt/crt_server_leaf_certificate_sample.crt/",
+      "format_url": "https://samplefile.com/samples/certificate/crt/",
+      "manifest_url": "https://samplefile.com/samples/certificate/crt/manifest.json"
+    }
+  ]
+}

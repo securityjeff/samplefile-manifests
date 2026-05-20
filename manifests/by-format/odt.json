@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "odt",
+  "count": 4,
+  "api_url": "https://samplefile.com/samples/api/random?format=odt",
+  "files": [
+    {
+      "name": "odt_sample_file_1MB.odt",
+      "category": "document",
+      "format": "odt",
+      "extension": ".odt",
+      "mime_type": "application/vnd.oasis.opendocument.text",
+      "size_bytes": 10572,
+      "size_human": "10.3 KB",
+      "sha256": "b290f27fc1d4d1bdfc4d88115006c7b49caa6befaabb338678bb64ebd7dce974",
+      "download_url": "https://samplefile.com/samples/download/document/odt/odt_sample_file_1MB.odt/",
+      "format_url": "https://samplefile.com/samples/document/odt/",
+      "manifest_url": "https://samplefile.com/samples/document/odt/manifest.json"
+    },
+    {
+      "name": "odt_sample_file_200KB.odt",
+      "category": "document",
+      "format": "odt",
+      "extension": ".odt",
+      "mime_type": "application/vnd.oasis.opendocument.text",
+      "size_bytes": 7711,
+      "size_human": "7.5 KB",
+      "sha256": "5f27bfb74b2068c486eabf3f3e150eb29a48d34d767e2d8ad97583076c7375a4",
+      "download_url": "https://samplefile.com/samples/download/document/odt/odt_sample_file_200KB.odt/",
+      "format_url": "https://samplefile.com/samples/document/odt/",
+      "manifest_url": "https://samplefile.com/samples/document/odt/manifest.json"
+    },
+    {
+      "name": "odt_sample_file_500KB.odt",
+      "category": "document",
+      "format": "odt",
+      "extension": ".odt",
+      "mime_type": "application/vnd.oasis.opendocument.text",
+      "size_bytes": 8753,
+      "size_human": "8.5 KB",
+      "sha256": "8296cca2241e1d3121d02f33107967d0af2e54df5da6c055bf920e55e7b7be6b",
+      "download_url": "https://samplefile.com/samples/download/document/odt/odt_sample_file_500KB.odt/",
+      "format_url": "https://samplefile.com/samples/document/odt/",
+      "manifest_url": "https://samplefile.com/samples/document/odt/manifest.json"
+    },
+    {
+      "name": "odt_sample_file_50KB.odt",
+      "category": "document",
+      "format": "odt",
+      "extension": ".odt",
+      "mime_type": "application/vnd.oasis.opendocument.text",
+      "size_bytes": 7163,
+      "size_human": "7.0 KB",
+      "sha256": "c90b7ca3c345952011a3226a3d53d564031998ebd5c1ea573c029afbac534ff7",
+      "download_url": "https://samplefile.com/samples/download/document/odt/odt_sample_file_50KB.odt/",
+      "format_url": "https://samplefile.com/samples/document/odt/",
+      "manifest_url": "https://samplefile.com/samples/document/odt/manifest.json"
+    }
+  ]
+}

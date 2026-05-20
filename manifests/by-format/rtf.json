@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "rtf",
+  "count": 4,
+  "api_url": "https://samplefile.com/samples/api/random?format=rtf",
+  "files": [
+    {
+      "name": "rtf_sample_file_1MB.rtf",
+      "category": "document",
+      "format": "rtf",
+      "extension": ".rtf",
+      "mime_type": "application/rtf",
+      "size_bytes": 1048705,
+      "size_human": "1.0 MB",
+      "sha256": "093cf3c52226b8541034c086bc3a8a7619a6f2cec942ea05b1f10c47f0fe3d56",
+      "download_url": "https://samplefile.com/samples/download/document/rtf/rtf_sample_file_1MB.rtf/",
+      "format_url": "https://samplefile.com/samples/document/rtf/",
+      "manifest_url": "https://samplefile.com/samples/document/rtf/manifest.json"
+    },
+    {
+      "name": "rtf_sample_file_200KB.rtf",
+      "category": "document",
+      "format": "rtf",
+      "extension": ".rtf",
+      "mime_type": "application/rtf",
+      "size_bytes": 204885,
+      "size_human": "200.1 KB",
+      "sha256": "8ce4b60cac3cc922a905b3fde94c3388c543768f7afd2e3b282ce516fae11ede",
+      "download_url": "https://samplefile.com/samples/download/document/rtf/rtf_sample_file_200KB.rtf/",
+      "format_url": "https://samplefile.com/samples/document/rtf/",
+      "manifest_url": "https://samplefile.com/samples/document/rtf/manifest.json"
+    },
+    {
+      "name": "rtf_sample_file_500KB.rtf",
+      "category": "document",
+      "format": "rtf",
+      "extension": ".rtf",
+      "mime_type": "application/rtf",
+      "size_bytes": 512157,
+      "size_human": "500.2 KB",
+      "sha256": "c8ff042c2ed2760a557569f80b364cf02a748ef8b87b958d0b7b31324338de0a",
+      "download_url": "https://samplefile.com/samples/download/document/rtf/rtf_sample_file_500KB.rtf/",
+      "format_url": "https://samplefile.com/samples/document/rtf/",
+      "manifest_url": "https://samplefile.com/samples/document/rtf/manifest.json"
+    },
+    {
+      "name": "rtf_sample_file_50KB.rtf",
+      "category": "document",
+      "format": "rtf",
+      "extension": ".rtf",
+      "mime_type": "application/rtf",
+      "size_bytes": 51249,
+      "size_human": "50.0 KB",
+      "sha256": "e3f8382e5227f481d4354d86fef8fd93b56862492287fc3836ea7c0e3c1c2ec6",
+      "download_url": "https://samplefile.com/samples/download/document/rtf/rtf_sample_file_50KB.rtf/",
+      "format_url": "https://samplefile.com/samples/document/rtf/",
+      "manifest_url": "https://samplefile.com/samples/document/rtf/manifest.json"
+    }
+  ]
+}

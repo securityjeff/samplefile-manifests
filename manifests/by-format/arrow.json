@@ -1,0 +1,47 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "arrow",
+  "count": 3,
+  "api_url": "https://samplefile.com/samples/api/random?format=arrow",
+  "files": [
+    {
+      "name": "arrow_decimal_ipc_sample.arrow",
+      "category": "data",
+      "format": "arrow",
+      "extension": ".arrow",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 256634,
+      "size_human": "250.6 KB",
+      "sha256": "f379d35152ec12e4764da9bb11d7cb38902ae0e9f89aabb7f2d69baf00b4b75e",
+      "download_url": "https://samplefile.com/samples/download/data/arrow/arrow_decimal_ipc_sample.arrow/",
+      "format_url": "https://samplefile.com/samples/data/arrow/",
+      "manifest_url": "https://samplefile.com/samples/data/arrow/manifest.json"
+    },
+    {
+      "name": "arrow_nested_ipc_sample.arrow",
+      "category": "data",
+      "format": "arrow",
+      "extension": ".arrow",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 2706,
+      "size_human": "2.6 KB",
+      "sha256": "06d494c58537a9909a7a1ea53a48a8e018d713d937a5d70a660bd1419839f829",
+      "download_url": "https://samplefile.com/samples/download/data/arrow/arrow_nested_ipc_sample.arrow/",
+      "format_url": "https://samplefile.com/samples/data/arrow/",
+      "manifest_url": "https://samplefile.com/samples/data/arrow/manifest.json"
+    },
+    {
+      "name": "arrow_primitive_ipc_sample.arrow",
+      "category": "data",
+      "format": "arrow",
+      "extension": ".arrow",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 22298,
+      "size_human": "21.8 KB",
+      "sha256": "7aab19247177ea959506d7b192e8e21235f082267c72f394bb788c615ce03f54",
+      "download_url": "https://samplefile.com/samples/download/data/arrow/arrow_primitive_ipc_sample.arrow/",
+      "format_url": "https://samplefile.com/samples/data/arrow/",
+      "manifest_url": "https://samplefile.com/samples/data/arrow/manifest.json"
+    }
+  ]
+}

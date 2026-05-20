@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "r",
+  "count": 4,
+  "api_url": "https://samplefile.com/samples/api/random?format=r",
+  "files": [
+    {
+      "name": "r_sample_file_1MB.r",
+      "category": "code",
+      "format": "r",
+      "extension": ".r",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 1048576,
+      "size_human": "1.0 MB",
+      "sha256": "120d4a62801ceaae1ad2e77d928a2cef143133e3ddb438d1f76d82b7e632947b",
+      "download_url": "https://samplefile.com/samples/download/code/r/r_sample_file_1MB.r/",
+      "format_url": "https://samplefile.com/samples/code/r/",
+      "manifest_url": "https://samplefile.com/samples/code/r/manifest.json"
+    },
+    {
+      "name": "r_sample_file_200KB.r",
+      "category": "code",
+      "format": "r",
+      "extension": ".r",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 204800,
+      "size_human": "200.0 KB",
+      "sha256": "a70ec9e63d4736403333b3077bf9698ddc7365885c10a12e93bb4a0d5b0eef73",
+      "download_url": "https://samplefile.com/samples/download/code/r/r_sample_file_200KB.r/",
+      "format_url": "https://samplefile.com/samples/code/r/",
+      "manifest_url": "https://samplefile.com/samples/code/r/manifest.json"
+    },
+    {
+      "name": "r_sample_file_500KB.r",
+      "category": "code",
+      "format": "r",
+      "extension": ".r",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 512000,
+      "size_human": "500.0 KB",
+      "sha256": "88f68bff7d8027cac98ace3683bb859a6dc53ac24003db72fd043ea24c7230c6",
+      "download_url": "https://samplefile.com/samples/download/code/r/r_sample_file_500KB.r/",
+      "format_url": "https://samplefile.com/samples/code/r/",
+      "manifest_url": "https://samplefile.com/samples/code/r/manifest.json"
+    },
+    {
+      "name": "r_sample_file_50KB.r",
+      "category": "code",
+      "format": "r",
+      "extension": ".r",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 51200,
+      "size_human": "50.0 KB",
+      "sha256": "28347297b84be9d573efd2a1bd9f242c1c2575be272e58f696109b1c3f3efecf",
+      "download_url": "https://samplefile.com/samples/download/code/r/r_sample_file_50KB.r/",
+      "format_url": "https://samplefile.com/samples/code/r/",
+      "manifest_url": "https://samplefile.com/samples/code/r/manifest.json"
+    }
+  ]
+}

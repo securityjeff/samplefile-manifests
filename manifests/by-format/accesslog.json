@@ -1,0 +1,73 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "accesslog",
+  "count": 5,
+  "api_url": "https://samplefile.com/samples/api/random?format=accesslog",
+  "files": [
+    {
+      "name": "accesslog_nginx_combined_sample.accesslog",
+      "category": "log",
+      "format": "accesslog",
+      "extension": ".accesslog",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 326,
+      "size_human": "326 B",
+      "sha256": "f5d60246173c50ede1fe164ed794fcc6866ffd1ac43e57d672237fd60015c02d",
+      "download_url": "https://samplefile.com/samples/download/log/accesslog/accesslog_nginx_combined_sample.accesslog/",
+      "format_url": "https://samplefile.com/samples/log/accesslog/",
+      "manifest_url": "https://samplefile.com/samples/log/accesslog/manifest.json"
+    },
+    {
+      "name": "accesslog_sample_file_1MB.accesslog",
+      "category": "log",
+      "format": "accesslog",
+      "extension": ".accesslog",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 1048576,
+      "size_human": "1.0 MB",
+      "sha256": "d1fe1786464cd7564d0596770a893f0d910bbeab0ea39566d8dab69b23d99090",
+      "download_url": "https://samplefile.com/samples/download/log/accesslog/accesslog_sample_file_1MB.accesslog/",
+      "format_url": "https://samplefile.com/samples/log/accesslog/",
+      "manifest_url": "https://samplefile.com/samples/log/accesslog/manifest.json"
+    },
+    {
+      "name": "accesslog_sample_file_200KB.accesslog",
+      "category": "log",
+      "format": "accesslog",
+      "extension": ".accesslog",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 204800,
+      "size_human": "200.0 KB",
+      "sha256": "a1352a80b0a5859da0bff9465ad4b2b5a3b8fd02b2521dcb58a9d2e8d0960cad",
+      "download_url": "https://samplefile.com/samples/download/log/accesslog/accesslog_sample_file_200KB.accesslog/",
+      "format_url": "https://samplefile.com/samples/log/accesslog/",
+      "manifest_url": "https://samplefile.com/samples/log/accesslog/manifest.json"
+    },
+    {
+      "name": "accesslog_sample_file_500KB.accesslog",
+      "category": "log",
+      "format": "accesslog",
+      "extension": ".accesslog",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 512000,
+      "size_human": "500.0 KB",
+      "sha256": "a5611c3d9b730a594e59a4106b75cd35eada6c24c97d21f51127c8d495f5795c",
+      "download_url": "https://samplefile.com/samples/download/log/accesslog/accesslog_sample_file_500KB.accesslog/",
+      "format_url": "https://samplefile.com/samples/log/accesslog/",
+      "manifest_url": "https://samplefile.com/samples/log/accesslog/manifest.json"
+    },
+    {
+      "name": "accesslog_sample_file_50KB.accesslog",
+      "category": "log",
+      "format": "accesslog",
+      "extension": ".accesslog",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 51200,
+      "size_human": "50.0 KB",
+      "sha256": "094e5c403e5b6dc6ab551a918adafd20f40ed3cf2631343041718c22e40cf0fb",
+      "download_url": "https://samplefile.com/samples/download/log/accesslog/accesslog_sample_file_50KB.accesslog/",
+      "format_url": "https://samplefile.com/samples/log/accesslog/",
+      "manifest_url": "https://samplefile.com/samples/log/accesslog/manifest.json"
+    }
+  ]
+}

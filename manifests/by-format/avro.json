@@ -1,0 +1,47 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "avro",
+  "count": 3,
+  "api_url": "https://samplefile.com/samples/api/random?format=avro",
+  "files": [
+    {
+      "name": "avro_nullable_profile_sample.avro",
+      "category": "data",
+      "format": "avro",
+      "extension": ".avro",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 495,
+      "size_human": "495 B",
+      "sha256": "04bf310c9662d63e0fa819554388be4c97beaad81827dc75147ba6852706dab9",
+      "download_url": "https://samplefile.com/samples/download/data/avro/avro_nullable_profile_sample.avro/",
+      "format_url": "https://samplefile.com/samples/data/avro/",
+      "manifest_url": "https://samplefile.com/samples/data/avro/manifest.json"
+    },
+    {
+      "name": "avro_schema_evolution_sample.avro",
+      "category": "data",
+      "format": "avro",
+      "extension": ".avro",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 483,
+      "size_human": "483 B",
+      "sha256": "00c98e0a7cc70cc81607cec8aa4b9a29f79178f5298b70479f81820ddfc6fcdb",
+      "download_url": "https://samplefile.com/samples/download/data/avro/avro_schema_evolution_sample.avro/",
+      "format_url": "https://samplefile.com/samples/data/avro/",
+      "manifest_url": "https://samplefile.com/samples/data/avro/manifest.json"
+    },
+    {
+      "name": "avro_user_events_sample.avro",
+      "category": "data",
+      "format": "avro",
+      "extension": ".avro",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 501,
+      "size_human": "501 B",
+      "sha256": "2c968f7322b25a0d78671458ec2f0eb68913260d3b3d807a5e3104bed70e36b8",
+      "download_url": "https://samplefile.com/samples/download/data/avro/avro_user_events_sample.avro/",
+      "format_url": "https://samplefile.com/samples/data/avro/",
+      "manifest_url": "https://samplefile.com/samples/data/avro/manifest.json"
+    }
+  ]
+}

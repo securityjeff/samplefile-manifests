@@ -1,0 +1,47 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "sqlite",
+  "count": 3,
+  "api_url": "https://samplefile.com/samples/api/random?format=sqlite",
+  "files": [
+    {
+      "name": "sqlite_batch_ingestion_sample.sqlite",
+      "category": "data",
+      "format": "sqlite",
+      "extension": ".sqlite",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 12288,
+      "size_human": "12.0 KB",
+      "sha256": "77f8629e18f94554d8f320676a6d48583ace721987589a3703c6e3f699d43744",
+      "download_url": "https://samplefile.com/samples/download/data/sqlite/sqlite_batch_ingestion_sample.sqlite/",
+      "format_url": "https://samplefile.com/samples/data/sqlite/",
+      "manifest_url": "https://samplefile.com/samples/data/sqlite/manifest.json"
+    },
+    {
+      "name": "sqlite_local_replay_sample.sqlite",
+      "category": "data",
+      "format": "sqlite",
+      "extension": ".sqlite",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 16384,
+      "size_human": "16.0 KB",
+      "sha256": "02e3bb90c4e2ddf1d261c7704378a225aaed834bd1f065369d5bc88e0babf8ec",
+      "download_url": "https://samplefile.com/samples/download/data/sqlite/sqlite_local_replay_sample.sqlite/",
+      "format_url": "https://samplefile.com/samples/data/sqlite/",
+      "manifest_url": "https://samplefile.com/samples/data/sqlite/manifest.json"
+    },
+    {
+      "name": "sqlite_schema_evolution_sample.sqlite",
+      "category": "data",
+      "format": "sqlite",
+      "extension": ".sqlite",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 20480,
+      "size_human": "20.0 KB",
+      "sha256": "51467586147e9061e7e6a339dffc4e9be34d923f132e5444027b73e6ce5973be",
+      "download_url": "https://samplefile.com/samples/download/data/sqlite/sqlite_schema_evolution_sample.sqlite/",
+      "format_url": "https://samplefile.com/samples/data/sqlite/",
+      "manifest_url": "https://samplefile.com/samples/data/sqlite/manifest.json"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "key",
+  "count": 6,
+  "api_url": "https://samplefile.com/samples/api/random?format=key",
+  "files": [
+    {
+      "name": "key_encrypted_private_key_sample.key",
+      "category": "certificate",
+      "format": "key",
+      "extension": ".key",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 1886,
+      "size_human": "1.8 KB",
+      "sha256": "3393e2f9dd60d5682c994aff4633e7fb638ee733a19a77d66f83cc90a67489db",
+      "download_url": "https://samplefile.com/samples/download/certificate/key/key_encrypted_private_key_sample.key/",
+      "format_url": "https://samplefile.com/samples/certificate/key/",
+      "manifest_url": "https://samplefile.com/samples/certificate/key/manifest.json"
+    },
+    {
+      "name": "key_rsa_private_key_sample.key",
+      "category": "certificate",
+      "format": "key",
+      "extension": ".key",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 1704,
+      "size_human": "1.7 KB",
+      "sha256": "2357e54a834c7d85fc24f5e6d009a31cd20f4750b8e2169d9ad73e6bec32c0e1",
+      "download_url": "https://samplefile.com/samples/download/certificate/key/key_rsa_private_key_sample.key/",
+      "format_url": "https://samplefile.com/samples/certificate/key/",
+      "manifest_url": "https://samplefile.com/samples/certificate/key/manifest.json"
+    },
+    {
+      "name": "key_sample_file_1MB.key",
+      "category": "certificate",
+      "format": "key",
+      "extension": ".key",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 1048576,
+      "size_human": "1.0 MB",
+      "sha256": "3a51e40d85dd56756626f4ccd47c7f8662236ff6beb0e632ad51d53490d9ec2d",
+      "download_url": "https://samplefile.com/samples/download/certificate/key/key_sample_file_1MB.key/",
+      "format_url": "https://samplefile.com/samples/certificate/key/",
+      "manifest_url": "https://samplefile.com/samples/certificate/key/manifest.json"
+    },
+    {
+      "name": "key_sample_file_200KB.key",
+      "category": "certificate",
+      "format": "key",
+      "extension": ".key",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 204800,
+      "size_human": "200.0 KB",
+      "sha256": "f8a697ec6a31cd847e634e151433127f41b2661967db55e2a9221651d250a4b3",
+      "download_url": "https://samplefile.com/samples/download/certificate/key/key_sample_file_200KB.key/",
+      "format_url": "https://samplefile.com/samples/certificate/key/",
+      "manifest_url": "https://samplefile.com/samples/certificate/key/manifest.json"
+    },
+    {
+      "name": "key_sample_file_500KB.key",
+      "category": "certificate",
+      "format": "key",
+      "extension": ".key",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 512000,
+      "size_human": "500.0 KB",
+      "sha256": "36b87a69e420233b2406e87a03e28d534848e8aefd4962ded93709067066a616",
+      "download_url": "https://samplefile.com/samples/download/certificate/key/key_sample_file_500KB.key/",
+      "format_url": "https://samplefile.com/samples/certificate/key/",
+      "manifest_url": "https://samplefile.com/samples/certificate/key/manifest.json"
+    },
+    {
+      "name": "key_sample_file_50KB.key",
+      "category": "certificate",
+      "format": "key",
+      "extension": ".key",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 51200,
+      "size_human": "50.0 KB",
+      "sha256": "2dc32f9c9030e9994d92e8ec6d3ef4086c1c50ef10135f8fc1e739ecbb8c03ac",
+      "download_url": "https://samplefile.com/samples/download/certificate/key/key_sample_file_50KB.key/",
+      "format_url": "https://samplefile.com/samples/certificate/key/",
+      "manifest_url": "https://samplefile.com/samples/certificate/key/manifest.json"
+    }
+  ]
+}

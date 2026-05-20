@@ -1,0 +1,99 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "stl",
+  "count": 7,
+  "api_url": "https://samplefile.com/samples/api/random?format=stl",
+  "files": [
+    {
+      "name": "stl_enclosure_ascii_sample.stl",
+      "category": "three-d",
+      "format": "stl",
+      "extension": ".stl",
+      "mime_type": "application/vnd.ms-pki.stl",
+      "size_bytes": 525,
+      "size_human": "525 B",
+      "sha256": "e6fb9c7814727592fd02763b8eae5f2617373bf7a83b321b94ab9257b47cd0b0",
+      "download_url": "https://samplefile.com/samples/download/three-d/stl/stl_enclosure_ascii_sample.stl/",
+      "format_url": "https://samplefile.com/samples/three-d/stl/",
+      "manifest_url": "https://samplefile.com/samples/three-d/stl/manifest.json"
+    },
+    {
+      "name": "stl_fixture_plate_binary_sample.stl",
+      "category": "three-d",
+      "format": "stl",
+      "extension": ".stl",
+      "mime_type": "application/vnd.ms-pki.stl",
+      "size_bytes": 234,
+      "size_human": "234 B",
+      "sha256": "fc3fc2d145978e22aa41f67fbd2daeea8b56e611270b4b8789e9b3d1a47cd6fe",
+      "download_url": "https://samplefile.com/samples/download/three-d/stl/stl_fixture_plate_binary_sample.stl/",
+      "format_url": "https://samplefile.com/samples/three-d/stl/",
+      "manifest_url": "https://samplefile.com/samples/three-d/stl/manifest.json"
+    },
+    {
+      "name": "stl_mount_bracket_binary_sample.stl",
+      "category": "three-d",
+      "format": "stl",
+      "extension": ".stl",
+      "mime_type": "application/vnd.ms-pki.stl",
+      "size_bytes": 284,
+      "size_human": "284 B",
+      "sha256": "524e586c87c9e69f41ffe07e489f2cafb6af962a14809e273d678ea654e4cd76",
+      "download_url": "https://samplefile.com/samples/download/three-d/stl/stl_mount_bracket_binary_sample.stl/",
+      "format_url": "https://samplefile.com/samples/three-d/stl/",
+      "manifest_url": "https://samplefile.com/samples/three-d/stl/manifest.json"
+    },
+    {
+      "name": "stl_sample_file_1MB.stl",
+      "category": "three-d",
+      "format": "stl",
+      "extension": ".stl",
+      "mime_type": "application/vnd.ms-pki.stl",
+      "size_bytes": 1048576,
+      "size_human": "1.0 MB",
+      "sha256": "41eae61ae5c2c884d346813f2bd079151b22fbe5dfa27cb5b1b051cad188d8f4",
+      "download_url": "https://samplefile.com/samples/download/three-d/stl/stl_sample_file_1MB.stl/",
+      "format_url": "https://samplefile.com/samples/three-d/stl/",
+      "manifest_url": "https://samplefile.com/samples/three-d/stl/manifest.json"
+    },
+    {
+      "name": "stl_sample_file_200KB.stl",
+      "category": "three-d",
+      "format": "stl",
+      "extension": ".stl",
+      "mime_type": "application/vnd.ms-pki.stl",
+      "size_bytes": 204800,
+      "size_human": "200.0 KB",
+      "sha256": "c45f61c04a6d8f6b46dc2839d81465d375b7073ac2924e1f7d627634d982f865",
+      "download_url": "https://samplefile.com/samples/download/three-d/stl/stl_sample_file_200KB.stl/",
+      "format_url": "https://samplefile.com/samples/three-d/stl/",
+      "manifest_url": "https://samplefile.com/samples/three-d/stl/manifest.json"
+    },
+    {
+      "name": "stl_sample_file_500KB.stl",
+      "category": "three-d",
+      "format": "stl",
+      "extension": ".stl",
+      "mime_type": "application/vnd.ms-pki.stl",
+      "size_bytes": 512000,
+      "size_human": "500.0 KB",
+      "sha256": "f07e36cddce94ff53655668b0752cf832dde090fca5962c3958ee03d0fa4094a",
+      "download_url": "https://samplefile.com/samples/download/three-d/stl/stl_sample_file_500KB.stl/",
+      "format_url": "https://samplefile.com/samples/three-d/stl/",
+      "manifest_url": "https://samplefile.com/samples/three-d/stl/manifest.json"
+    },
+    {
+      "name": "stl_sample_file_50KB.stl",
+      "category": "three-d",
+      "format": "stl",
+      "extension": ".stl",
+      "mime_type": "application/vnd.ms-pki.stl",
+      "size_bytes": 51200,
+      "size_human": "50.0 KB",
+      "sha256": "ed0bc41b21114d126892e7c49f0df3ead87056c747a8b4b8676c8b5f2c915e2e",
+      "download_url": "https://samplefile.com/samples/download/three-d/stl/stl_sample_file_50KB.stl/",
+      "format_url": "https://samplefile.com/samples/three-d/stl/",
+      "manifest_url": "https://samplefile.com/samples/three-d/stl/manifest.json"
+    }
+  ]
+}

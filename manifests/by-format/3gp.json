@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "3gp",
+  "count": 4,
+  "api_url": "https://samplefile.com/samples/api/random?format=3gp",
+  "files": [
+    {
+      "name": "3gp_sample_file_1MB.3gp",
+      "category": "video",
+      "format": "3gp",
+      "extension": ".3gp",
+      "mime_type": "video/3gpp",
+      "size_bytes": 1003349,
+      "size_human": "979.8 KB",
+      "sha256": "c414fce92f4c8f51632bb99cc36ac39668286379d760ac11e3be48fee010bb5f",
+      "download_url": "https://samplefile.com/samples/download/video/3gp/3gp_sample_file_1MB.3gp/",
+      "format_url": "https://samplefile.com/samples/video/3gp/",
+      "manifest_url": "https://samplefile.com/samples/video/3gp/manifest.json"
+    },
+    {
+      "name": "3gp_sample_file_200KB.3gp",
+      "category": "video",
+      "format": "3gp",
+      "extension": ".3gp",
+      "mime_type": "video/3gpp",
+      "size_bytes": 195895,
+      "size_human": "191.3 KB",
+      "sha256": "71f970536fc2b968bec26e6595c13eb0cefad06550dc0811d8c572486a318c98",
+      "download_url": "https://samplefile.com/samples/download/video/3gp/3gp_sample_file_200KB.3gp/",
+      "format_url": "https://samplefile.com/samples/video/3gp/",
+      "manifest_url": "https://samplefile.com/samples/video/3gp/manifest.json"
+    },
+    {
+      "name": "3gp_sample_file_500KB.3gp",
+      "category": "video",
+      "format": "3gp",
+      "extension": ".3gp",
+      "mime_type": "video/3gpp",
+      "size_bytes": 495444,
+      "size_human": "483.8 KB",
+      "sha256": "c5aa4ff0e450053a6e5b0790aeb910f2db538de5fc2e7324e1d7d3dc1eac22df",
+      "download_url": "https://samplefile.com/samples/download/video/3gp/3gp_sample_file_500KB.3gp/",
+      "format_url": "https://samplefile.com/samples/video/3gp/",
+      "manifest_url": "https://samplefile.com/samples/video/3gp/manifest.json"
+    },
+    {
+      "name": "3gp_sample_file_50KB.3gp",
+      "category": "video",
+      "format": "3gp",
+      "extension": ".3gp",
+      "mime_type": "video/3gpp",
+      "size_bytes": 52759,
+      "size_human": "51.5 KB",
+      "sha256": "34a7c3e476c3b0ae0a55e84749200a168e3d6749f607b131322d54294ac992ce",
+      "download_url": "https://samplefile.com/samples/download/video/3gp/3gp_sample_file_50KB.3gp/",
+      "format_url": "https://samplefile.com/samples/video/3gp/",
+      "manifest_url": "https://samplefile.com/samples/video/3gp/manifest.json"
+    }
+  ]
+}

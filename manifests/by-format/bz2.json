@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "bz2",
+  "count": 4,
+  "api_url": "https://samplefile.com/samples/api/random?format=bz2",
+  "files": [
+    {
+      "name": "bz2_sample_file_1MB.bz2",
+      "category": "archive",
+      "format": "bz2",
+      "extension": ".bz2",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 1053725,
+      "size_human": "1.0 MB",
+      "sha256": "4103eec9ff1f750eb492a420e112387ba4fb415dc560a1ea4edd9aaad8a7d8d6",
+      "download_url": "https://samplefile.com/samples/download/archive/bz2/bz2_sample_file_1MB.bz2/",
+      "format_url": "https://samplefile.com/samples/archive/bz2/",
+      "manifest_url": "https://samplefile.com/samples/archive/bz2/manifest.json"
+    },
+    {
+      "name": "bz2_sample_file_200KB.bz2",
+      "category": "archive",
+      "format": "bz2",
+      "extension": ".bz2",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 206123,
+      "size_human": "201.3 KB",
+      "sha256": "f3c2b227960e3222b2d7d5099f4345be92516c4a039b71706f58213d9a3731d4",
+      "download_url": "https://samplefile.com/samples/download/archive/bz2/bz2_sample_file_200KB.bz2/",
+      "format_url": "https://samplefile.com/samples/archive/bz2/",
+      "manifest_url": "https://samplefile.com/samples/archive/bz2/manifest.json"
+    },
+    {
+      "name": "bz2_sample_file_500KB.bz2",
+      "category": "archive",
+      "format": "bz2",
+      "extension": ".bz2",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 514677,
+      "size_human": "502.6 KB",
+      "sha256": "5b89ee859cc89666ee36843cb4804d2a8755235a191910d5e44a219e594afd22",
+      "download_url": "https://samplefile.com/samples/download/archive/bz2/bz2_sample_file_500KB.bz2/",
+      "format_url": "https://samplefile.com/samples/archive/bz2/",
+      "manifest_url": "https://samplefile.com/samples/archive/bz2/manifest.json"
+    },
+    {
+      "name": "bz2_sample_file_50KB.bz2",
+      "category": "archive",
+      "format": "bz2",
+      "extension": ".bz2",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 51779,
+      "size_human": "50.6 KB",
+      "sha256": "cf5d3d6fc08979b8b002bf766368e5d124480739137acc3cfcc17644bc215d15",
+      "download_url": "https://samplefile.com/samples/download/archive/bz2/bz2_sample_file_50KB.bz2/",
+      "format_url": "https://samplefile.com/samples/archive/bz2/",
+      "manifest_url": "https://samplefile.com/samples/archive/bz2/manifest.json"
+    }
+  ]
+}

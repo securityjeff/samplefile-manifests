@@ -1,0 +1,86 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "conf",
+  "count": 6,
+  "api_url": "https://samplefile.com/samples/api/random?format=conf",
+  "files": [
+    {
+      "name": "conf_sample_file_1MB.conf",
+      "category": "data",
+      "format": "conf",
+      "extension": ".conf",
+      "mime_type": "text/plain",
+      "size_bytes": 1048576,
+      "size_human": "1.0 MB",
+      "sha256": "c211ffae82db27864dae4d60bafe4ba647d914b89cdb535f9ba467a2313f475e",
+      "download_url": "https://samplefile.com/samples/download/data/conf/conf_sample_file_1MB.conf/",
+      "format_url": "https://samplefile.com/samples/data/conf/",
+      "manifest_url": "https://samplefile.com/samples/data/conf/manifest.json"
+    },
+    {
+      "name": "conf_sample_file_200KB.conf",
+      "category": "data",
+      "format": "conf",
+      "extension": ".conf",
+      "mime_type": "text/plain",
+      "size_bytes": 204800,
+      "size_human": "200.0 KB",
+      "sha256": "65c26c5c87722c365e02dfe07bfaa211b2cd0d93c07d2bdad7610bdb8c2767c7",
+      "download_url": "https://samplefile.com/samples/download/data/conf/conf_sample_file_200KB.conf/",
+      "format_url": "https://samplefile.com/samples/data/conf/",
+      "manifest_url": "https://samplefile.com/samples/data/conf/manifest.json"
+    },
+    {
+      "name": "conf_sample_file_2MB.conf",
+      "category": "data",
+      "format": "conf",
+      "extension": ".conf",
+      "mime_type": "text/plain",
+      "size_bytes": 2097216,
+      "size_human": "2.0 MB",
+      "sha256": "a39512f3980ad96d4fbb074b148702b7c2ca752298d68c2b811dec6fbfc3ec1b",
+      "download_url": "https://samplefile.com/samples/download/data/conf/conf_sample_file_2MB.conf/",
+      "format_url": "https://samplefile.com/samples/data/conf/",
+      "manifest_url": "https://samplefile.com/samples/data/conf/manifest.json"
+    },
+    {
+      "name": "conf_sample_file_500KB.conf",
+      "category": "data",
+      "format": "conf",
+      "extension": ".conf",
+      "mime_type": "text/plain",
+      "size_bytes": 512000,
+      "size_human": "500.0 KB",
+      "sha256": "a5403675a814f895411c655a2970b9dff0553d500e52878a4c0842816da1ff24",
+      "download_url": "https://samplefile.com/samples/download/data/conf/conf_sample_file_500KB.conf/",
+      "format_url": "https://samplefile.com/samples/data/conf/",
+      "manifest_url": "https://samplefile.com/samples/data/conf/manifest.json"
+    },
+    {
+      "name": "conf_sample_file_50KB.conf",
+      "category": "data",
+      "format": "conf",
+      "extension": ".conf",
+      "mime_type": "text/plain",
+      "size_bytes": 51200,
+      "size_human": "50.0 KB",
+      "sha256": "4b4d732a9e1b0781039bda7acb51c24355c37f5ef73f5a593205908cc4eb34f0",
+      "download_url": "https://samplefile.com/samples/download/data/conf/conf_sample_file_50KB.conf/",
+      "format_url": "https://samplefile.com/samples/data/conf/",
+      "manifest_url": "https://samplefile.com/samples/data/conf/manifest.json"
+    },
+    {
+      "name": "conf_sample_file_5MB.conf",
+      "category": "data",
+      "format": "conf",
+      "extension": ".conf",
+      "mime_type": "text/plain",
+      "size_bytes": 5242882,
+      "size_human": "5.0 MB",
+      "sha256": "e49761142541fa4c9e25e243172e03a33146e76f86d976df84ab8768f1de8fdc",
+      "download_url": "https://samplefile.com/samples/download/data/conf/conf_sample_file_5MB.conf/",
+      "format_url": "https://samplefile.com/samples/data/conf/",
+      "manifest_url": "https://samplefile.com/samples/data/conf/manifest.json"
+    }
+  ]
+}

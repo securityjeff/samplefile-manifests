@@ -1,0 +1,112 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "docx",
+  "count": 8,
+  "api_url": "https://samplefile.com/samples/api/random?format=docx",
+  "files": [
+    {
+      "name": "docx_meeting_notes_sample.docx",
+      "category": "document",
+      "format": "docx",
+      "extension": ".docx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size_bytes": 2722,
+      "size_human": "2.7 KB",
+      "sha256": "59c39f303e95c4d1fadba345b45f98bd96d82f7c93bd0d7be1bfc662b7bff3d7",
+      "download_url": "https://samplefile.com/samples/download/document/docx/docx_meeting_notes_sample.docx/",
+      "format_url": "https://samplefile.com/samples/document/docx/",
+      "manifest_url": "https://samplefile.com/samples/document/docx/manifest.json"
+    },
+    {
+      "name": "docx_policy_manual_sample.docx",
+      "category": "document",
+      "format": "docx",
+      "extension": ".docx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size_bytes": 2698,
+      "size_human": "2.6 KB",
+      "sha256": "2692021da6d4fc9452559c70d9a24c4cad4b563dc617ac4268ad5f50d8231974",
+      "download_url": "https://samplefile.com/samples/download/document/docx/docx_policy_manual_sample.docx/",
+      "format_url": "https://samplefile.com/samples/document/docx/",
+      "manifest_url": "https://samplefile.com/samples/document/docx/manifest.json"
+    },
+    {
+      "name": "docx_project_brief_sample.docx",
+      "category": "document",
+      "format": "docx",
+      "extension": ".docx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size_bytes": 2713,
+      "size_human": "2.6 KB",
+      "sha256": "aa1dec3b5191835cbce1470572f4791bfdc18310ae9b8570162197d90dbdcbd4",
+      "download_url": "https://samplefile.com/samples/download/document/docx/docx_project_brief_sample.docx/",
+      "format_url": "https://samplefile.com/samples/document/docx/",
+      "manifest_url": "https://samplefile.com/samples/document/docx/manifest.json"
+    },
+    {
+      "name": "docx_sample_file_1MB.docx",
+      "category": "document",
+      "format": "docx",
+      "extension": ".docx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size_bytes": 16785,
+      "size_human": "16.4 KB",
+      "sha256": "6154fc022b2ac450d19583bf82a3e6a55e8bcfc64271e09ca62ae562fe98d10c",
+      "download_url": "https://samplefile.com/samples/download/document/docx/docx_sample_file_1MB.docx/",
+      "format_url": "https://samplefile.com/samples/document/docx/",
+      "manifest_url": "https://samplefile.com/samples/document/docx/manifest.json"
+    },
+    {
+      "name": "docx_sample_file_200KB.docx",
+      "category": "document",
+      "format": "docx",
+      "extension": ".docx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size_bytes": 11248,
+      "size_human": "11.0 KB",
+      "sha256": "2d724fe45af2e9081c3fb2c227672c85dc50fc56fe24c4d95b8e46104e0c9da0",
+      "download_url": "https://samplefile.com/samples/download/document/docx/docx_sample_file_200KB.docx/",
+      "format_url": "https://samplefile.com/samples/document/docx/",
+      "manifest_url": "https://samplefile.com/samples/document/docx/manifest.json"
+    },
+    {
+      "name": "docx_sample_file_500KB.docx",
+      "category": "document",
+      "format": "docx",
+      "extension": ".docx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size_bytes": 13265,
+      "size_human": "13.0 KB",
+      "sha256": "77e82f300348fefaa6d890f45cd14b37fa1a998f4c53e00f805ccce59e286c9f",
+      "download_url": "https://samplefile.com/samples/download/document/docx/docx_sample_file_500KB.docx/",
+      "format_url": "https://samplefile.com/samples/document/docx/",
+      "manifest_url": "https://samplefile.com/samples/document/docx/manifest.json"
+    },
+    {
+      "name": "docx_sample_file_50KB.docx",
+      "category": "document",
+      "format": "docx",
+      "extension": ".docx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size_bytes": 10238,
+      "size_human": "10.0 KB",
+      "sha256": "9c00b43e259fbe22011f6733b19cc8d84aa686bf4f14d29f9c582da8efd55676",
+      "download_url": "https://samplefile.com/samples/download/document/docx/docx_sample_file_50KB.docx/",
+      "format_url": "https://samplefile.com/samples/document/docx/",
+      "manifest_url": "https://samplefile.com/samples/document/docx/manifest.json"
+    },
+    {
+      "name": "docx_table_report_sample.docx",
+      "category": "document",
+      "format": "docx",
+      "extension": ".docx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size_bytes": 2767,
+      "size_human": "2.7 KB",
+      "sha256": "36a0ee650f4cfe38c12675022a48fb9e94174057410eee4a4f748638e54d117e",
+      "download_url": "https://samplefile.com/samples/download/document/docx/docx_table_report_sample.docx/",
+      "format_url": "https://samplefile.com/samples/document/docx/",
+      "manifest_url": "https://samplefile.com/samples/document/docx/manifest.json"
+    }
+  ]
+}

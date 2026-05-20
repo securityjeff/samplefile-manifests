@@ -1,0 +1,47 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "parquet",
+  "count": 3,
+  "api_url": "https://samplefile.com/samples/api/random?format=parquet",
+  "files": [
+    {
+      "name": "parquet_alltypes_plain_sample.parquet",
+      "category": "data",
+      "format": "parquet",
+      "extension": ".parquet",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 1851,
+      "size_human": "1.8 KB",
+      "sha256": "12a618d20a59ee0967fef45e7ec1ff6d451e724838edc1bbeac780ca15e8fcc4",
+      "download_url": "https://samplefile.com/samples/download/data/parquet/parquet_alltypes_plain_sample.parquet/",
+      "format_url": "https://samplefile.com/samples/data/parquet/",
+      "manifest_url": "https://samplefile.com/samples/data/parquet/manifest.json"
+    },
+    {
+      "name": "parquet_binary_records_sample.parquet",
+      "category": "data",
+      "format": "parquet",
+      "extension": ".parquet",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 478,
+      "size_human": "478 B",
+      "sha256": "b48b756e48a13f58e1234a8588c507a06a7a9bcdfb63994c86fe19d22864be8b",
+      "download_url": "https://samplefile.com/samples/download/data/parquet/parquet_binary_records_sample.parquet/",
+      "format_url": "https://samplefile.com/samples/data/parquet/",
+      "manifest_url": "https://samplefile.com/samples/data/parquet/manifest.json"
+    },
+    {
+      "name": "parquet_list_columns_sample.parquet",
+      "category": "data",
+      "format": "parquet",
+      "extension": ".parquet",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 2526,
+      "size_human": "2.5 KB",
+      "sha256": "5988ab91b6cb7efa7bf6a77f789b40929212280519be6c9daad56e01d5ceb218",
+      "download_url": "https://samplefile.com/samples/download/data/parquet/parquet_list_columns_sample.parquet/",
+      "format_url": "https://samplefile.com/samples/data/parquet/",
+      "manifest_url": "https://samplefile.com/samples/data/parquet/manifest.json"
+    }
+  ]
+}

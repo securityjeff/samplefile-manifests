@@ -1,0 +1,47 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "netcdf",
+  "count": 3,
+  "api_url": "https://samplefile.com/samples/api/random?format=netcdf",
+  "files": [
+    {
+      "name": "netcdf_hdf5_compat_sample.nc",
+      "category": "data",
+      "format": "netcdf",
+      "extension": ".nc",
+      "mime_type": "application/x-netcdf",
+      "size_bytes": 859591,
+      "size_human": "839.4 KB",
+      "sha256": "8322085eea5ef628532050d90954fba0504c17a6454cc92e294e2aa97822854a",
+      "download_url": "https://samplefile.com/samples/download/data/netcdf/netcdf_hdf5_compat_sample.nc/",
+      "format_url": "https://samplefile.com/samples/data/netcdf/",
+      "manifest_url": "https://samplefile.com/samples/data/netcdf/manifest.json"
+    },
+    {
+      "name": "netcdf_small_grid_alt_sample.nc",
+      "category": "data",
+      "format": "netcdf",
+      "extension": ".nc",
+      "mime_type": "application/x-netcdf",
+      "size_bytes": 6256,
+      "size_human": "6.1 KB",
+      "sha256": "7dc0b6939bb6c1aff159fd524fd17c1bf91b8db3ac7b71912f1fcca9475da853",
+      "download_url": "https://samplefile.com/samples/download/data/netcdf/netcdf_small_grid_alt_sample.nc/",
+      "format_url": "https://samplefile.com/samples/data/netcdf/",
+      "manifest_url": "https://samplefile.com/samples/data/netcdf/manifest.json"
+    },
+    {
+      "name": "netcdf_small_grid_sample.nc",
+      "category": "data",
+      "format": "netcdf",
+      "extension": ".nc",
+      "mime_type": "application/x-netcdf",
+      "size_bytes": 6240,
+      "size_human": "6.1 KB",
+      "sha256": "7379cd2dce205f9de29217db646d7afc5c5008f79070baa48e13e2fd796c127f",
+      "download_url": "https://samplefile.com/samples/download/data/netcdf/netcdf_small_grid_sample.nc/",
+      "format_url": "https://samplefile.com/samples/data/netcdf/",
+      "manifest_url": "https://samplefile.com/samples/data/netcdf/manifest.json"
+    }
+  ]
+}

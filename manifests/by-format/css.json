@@ -1,0 +1,86 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "css",
+  "count": 6,
+  "api_url": "https://samplefile.com/samples/api/random?format=css",
+  "files": [
+    {
+      "name": "css_sample_file_1MB.css",
+      "category": "code",
+      "format": "css",
+      "extension": ".css",
+      "mime_type": "text/css",
+      "size_bytes": 1048616,
+      "size_human": "1.0 MB",
+      "sha256": "6248713110f2be49ce2ecf4a525ac00600efcaa6683b9ce00f8ce194aae4e3e3",
+      "download_url": "https://samplefile.com/samples/download/code/css/css_sample_file_1MB.css/",
+      "format_url": "https://samplefile.com/samples/code/css/",
+      "manifest_url": "https://samplefile.com/samples/code/css/manifest.json"
+    },
+    {
+      "name": "css_sample_file_200KB.css",
+      "category": "code",
+      "format": "css",
+      "extension": ".css",
+      "mime_type": "text/css",
+      "size_bytes": 204836,
+      "size_human": "200.0 KB",
+      "sha256": "4d5e44a6fb445511a4b032ae737ae1469d8ee4a1d7e936c0be60de19d419ab9d",
+      "download_url": "https://samplefile.com/samples/download/code/css/css_sample_file_200KB.css/",
+      "format_url": "https://samplefile.com/samples/code/css/",
+      "manifest_url": "https://samplefile.com/samples/code/css/manifest.json"
+    },
+    {
+      "name": "css_sample_file_2MB.css",
+      "category": "code",
+      "format": "css",
+      "extension": ".css",
+      "mime_type": "text/css",
+      "size_bytes": 2097154,
+      "size_human": "2.0 MB",
+      "sha256": "857983fb2524fad273f27f3b10687a03a427326067d735ee7a618cdbf5750338",
+      "download_url": "https://samplefile.com/samples/download/code/css/css_sample_file_2MB.css/",
+      "format_url": "https://samplefile.com/samples/code/css/",
+      "manifest_url": "https://samplefile.com/samples/code/css/manifest.json"
+    },
+    {
+      "name": "css_sample_file_500KB.css",
+      "category": "code",
+      "format": "css",
+      "extension": ".css",
+      "mime_type": "text/css",
+      "size_bytes": 512008,
+      "size_human": "500.0 KB",
+      "sha256": "af278025d61d62ffcef813ff35ccc40a2bc2992c3c4236fdaca6d75dcdccdc7a",
+      "download_url": "https://samplefile.com/samples/download/code/css/css_sample_file_500KB.css/",
+      "format_url": "https://samplefile.com/samples/code/css/",
+      "manifest_url": "https://samplefile.com/samples/code/css/manifest.json"
+    },
+    {
+      "name": "css_sample_file_50KB.css",
+      "category": "code",
+      "format": "css",
+      "extension": ".css",
+      "mime_type": "text/css",
+      "size_bytes": 51250,
+      "size_human": "50.0 KB",
+      "sha256": "937e89965ac249e8996a47f91c0340f00629055e1a89200d6e66b9680f168b4c",
+      "download_url": "https://samplefile.com/samples/download/code/css/css_sample_file_50KB.css/",
+      "format_url": "https://samplefile.com/samples/code/css/",
+      "manifest_url": "https://samplefile.com/samples/code/css/manifest.json"
+    },
+    {
+      "name": "css_sample_file_5MB.css",
+      "category": "code",
+      "format": "css",
+      "extension": ".css",
+      "mime_type": "text/css",
+      "size_bytes": 5242894,
+      "size_human": "5.0 MB",
+      "sha256": "1870bcf76ae92e38f4b4aeb078b69594e105ada02b89a23ac4ee44fef2ddcb2f",
+      "download_url": "https://samplefile.com/samples/download/code/css/css_sample_file_5MB.css/",
+      "format_url": "https://samplefile.com/samples/code/css/",
+      "manifest_url": "https://samplefile.com/samples/code/css/manifest.json"
+    }
+  ]
+}

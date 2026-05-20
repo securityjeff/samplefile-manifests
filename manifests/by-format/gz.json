@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "gz",
+  "count": 4,
+  "api_url": "https://samplefile.com/samples/api/random?format=gz",
+  "files": [
+    {
+      "name": "gz_sample_file_1MB.gz",
+      "category": "archive",
+      "format": "gz",
+      "extension": ".gz",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 1048754,
+      "size_human": "1.0 MB",
+      "sha256": "e7f43f1dbb2ce4cd1489d52861c776e5c24fc53e18e9025657f63dd3905b84b8",
+      "download_url": "https://samplefile.com/samples/download/archive/gz/gz_sample_file_1MB.gz/",
+      "format_url": "https://samplefile.com/samples/archive/gz/",
+      "manifest_url": "https://samplefile.com/samples/archive/gz/manifest.json"
+    },
+    {
+      "name": "gz_sample_file_200KB.gz",
+      "category": "archive",
+      "format": "gz",
+      "extension": ".gz",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 204853,
+      "size_human": "200.1 KB",
+      "sha256": "3acbaef5420d13ee3e0196abd8e8b1faf61eccb962cc888ba2f0fdcafc635ced",
+      "download_url": "https://samplefile.com/samples/download/archive/gz/gz_sample_file_200KB.gz/",
+      "format_url": "https://samplefile.com/samples/archive/gz/",
+      "manifest_url": "https://samplefile.com/samples/archive/gz/manifest.json"
+    },
+    {
+      "name": "gz_sample_file_500KB.gz",
+      "category": "archive",
+      "format": "gz",
+      "extension": ".gz",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 512098,
+      "size_human": "500.1 KB",
+      "sha256": "68757725fbadb99e7085b5ca05095459ccd63576c9577bf82fdc842322378562",
+      "download_url": "https://samplefile.com/samples/download/archive/gz/gz_sample_file_500KB.gz/",
+      "format_url": "https://samplefile.com/samples/archive/gz/",
+      "manifest_url": "https://samplefile.com/samples/archive/gz/manifest.json"
+    },
+    {
+      "name": "gz_sample_file_50KB.gz",
+      "category": "archive",
+      "format": "gz",
+      "extension": ".gz",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 51228,
+      "size_human": "50.0 KB",
+      "sha256": "699317c1c5fa1a811cadd7f34e465957d10e3381278597986158ba75e673fdd5",
+      "download_url": "https://samplefile.com/samples/download/archive/gz/gz_sample_file_50KB.gz/",
+      "format_url": "https://samplefile.com/samples/archive/gz/",
+      "manifest_url": "https://samplefile.com/samples/archive/gz/manifest.json"
+    }
+  ]
+}

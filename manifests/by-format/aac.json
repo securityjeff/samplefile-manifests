@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "aac",
+  "count": 4,
+  "api_url": "https://samplefile.com/samples/api/random?format=aac",
+  "files": [
+    {
+      "name": "aac_15s_sample_file_142KB.aac",
+      "category": "audio",
+      "format": "aac",
+      "extension": ".aac",
+      "mime_type": "audio/x-aac",
+      "size_bytes": 144628,
+      "size_human": "141.2 KB",
+      "sha256": "0dc2191764d772f4f4d2f549fa4437a7aaad731e06ddf8060f3bd1ef34e6c00a",
+      "download_url": "https://samplefile.com/samples/download/audio/aac/aac_15s_sample_file_142KB.aac/",
+      "format_url": "https://samplefile.com/samples/audio/aac/",
+      "manifest_url": "https://samplefile.com/samples/audio/aac/manifest.json"
+    },
+    {
+      "name": "aac_30s_sample_file_288KB.aac",
+      "category": "audio",
+      "format": "aac",
+      "extension": ".aac",
+      "mime_type": "audio/x-aac",
+      "size_bytes": 294725,
+      "size_human": "287.8 KB",
+      "sha256": "6b09838037ebdb8c8ec214b72c1299c050c9a7e7036fe60dcf3703bcede1fd7a",
+      "download_url": "https://samplefile.com/samples/download/audio/aac/aac_30s_sample_file_288KB.aac/",
+      "format_url": "https://samplefile.com/samples/audio/aac/",
+      "manifest_url": "https://samplefile.com/samples/audio/aac/manifest.json"
+    },
+    {
+      "name": "aac_5s_sample_file_44KB.aac",
+      "category": "audio",
+      "format": "aac",
+      "extension": ".aac",
+      "mime_type": "audio/x-aac",
+      "size_bytes": 44734,
+      "size_human": "43.7 KB",
+      "sha256": "7cbacc42c6e76e2ef7135db7ef7a66cbd065d4f446f0cd65d418899c2237e116",
+      "download_url": "https://samplefile.com/samples/download/audio/aac/aac_5s_sample_file_44KB.aac/",
+      "format_url": "https://samplefile.com/samples/audio/aac/",
+      "manifest_url": "https://samplefile.com/samples/audio/aac/manifest.json"
+    },
+    {
+      "name": "aac_60s_sample_file_581KB.aac",
+      "category": "audio",
+      "format": "aac",
+      "extension": ".aac",
+      "mime_type": "audio/x-aac",
+      "size_bytes": 594437,
+      "size_human": "580.5 KB",
+      "sha256": "a8b1b95fcde10509dbf5a6ede0bddb98cffb143cd1afff49fda90d3ee3f878ae",
+      "download_url": "https://samplefile.com/samples/download/audio/aac/aac_60s_sample_file_581KB.aac/",
+      "format_url": "https://samplefile.com/samples/audio/aac/",
+      "manifest_url": "https://samplefile.com/samples/audio/aac/manifest.json"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "eml",
+  "count": 3,
+  "api_url": "https://samplefile.com/samples/api/random?format=eml",
+  "files": [
+    {
+      "name": "eml_calendar_invite_sample.eml",
+      "category": "document",
+      "format": "eml",
+      "extension": ".eml",
+      "mime_type": "message/rfc822",
+      "size_bytes": 1063,
+      "size_human": "1.0 KB",
+      "sha256": "0096f8913522486cd0deabab5660130498e66056310f7dfba8e2da5fa08e744f",
+      "download_url": "https://samplefile.com/samples/download/document/eml/eml_calendar_invite_sample.eml/",
+      "format_url": "https://samplefile.com/samples/document/eml/",
+      "manifest_url": "https://samplefile.com/samples/document/eml/manifest.json"
+    },
+    {
+      "name": "eml_invoice_export_notification_sample.eml",
+      "category": "document",
+      "format": "eml",
+      "extension": ".eml",
+      "mime_type": "message/rfc822",
+      "size_bytes": 1408,
+      "size_human": "1.4 KB",
+      "sha256": "3279ea81f1a22665deb47e82e7c7c38e06ef4a7f5a19a4b55d616f3457481310",
+      "download_url": "https://samplefile.com/samples/download/document/eml/eml_invoice_export_notification_sample.eml/",
+      "format_url": "https://samplefile.com/samples/document/eml/",
+      "manifest_url": "https://samplefile.com/samples/document/eml/manifest.json"
+    },
+    {
+      "name": "eml_support_thread_sample.eml",
+      "category": "document",
+      "format": "eml",
+      "extension": ".eml",
+      "mime_type": "message/rfc822",
+      "size_bytes": 950,
+      "size_human": "950 B",
+      "sha256": "36f7824cdebe52a7b24e751ab46ea5f763419437de6ad7a3f15be23820e24d37",
+      "download_url": "https://samplefile.com/samples/download/document/eml/eml_support_thread_sample.eml/",
+      "format_url": "https://samplefile.com/samples/document/eml/",
+      "manifest_url": "https://samplefile.com/samples/document/eml/manifest.json"
+    }
+  ]
+}

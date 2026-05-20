@@ -1,0 +1,21 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "woff2",
+  "count": 1,
+  "api_url": "https://samplefile.com/samples/api/random?format=woff2",
+  "files": [
+    {
+      "name": "font.woff2",
+      "category": "font",
+      "format": "woff2",
+      "extension": ".woff2",
+      "mime_type": "font/woff2",
+      "size_bytes": 258536,
+      "size_human": "252.5 KB",
+      "sha256": "25532375aa3b70a98a7b8a6331947fc8d131e1b3cb05f7f99d34041e6c60acb1",
+      "download_url": "https://samplefile.com/samples/download/font/woff2/font.woff2/",
+      "format_url": "https://samplefile.com/samples/font/woff2/",
+      "manifest_url": "https://samplefile.com/samples/font/woff2/manifest.json"
+    }
+  ]
+}

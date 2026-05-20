@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "wma",
+  "count": 4,
+  "api_url": "https://samplefile.com/samples/api/random?format=wma",
+  "files": [
+    {
+      "name": "wma_15s_sample_file_254KB.wma",
+      "category": "audio",
+      "format": "wma",
+      "extension": ".wma",
+      "mime_type": "audio/x-ms-wma",
+      "size_bytes": 259744,
+      "size_human": "253.7 KB",
+      "sha256": "67af4fd06df32fb0b951b61368de69bf2c339127cae7e7685d7cd5e4e9804c62",
+      "download_url": "https://samplefile.com/samples/download/audio/wma/wma_15s_sample_file_254KB.wma/",
+      "format_url": "https://samplefile.com/samples/audio/wma/",
+      "manifest_url": "https://samplefile.com/samples/audio/wma/manifest.json"
+    },
+    {
+      "name": "wma_30s_sample_file_507KB.wma",
+      "category": "audio",
+      "format": "wma",
+      "extension": ".wma",
+      "mime_type": "audio/x-ms-wma",
+      "size_bytes": 518944,
+      "size_human": "506.8 KB",
+      "sha256": "02fdfa69915b94deef25de36e1491fa7315702c77384ebd10378a053064127b0",
+      "download_url": "https://samplefile.com/samples/download/audio/wma/wma_30s_sample_file_507KB.wma/",
+      "format_url": "https://samplefile.com/samples/audio/wma/",
+      "manifest_url": "https://samplefile.com/samples/audio/wma/manifest.json"
+    },
+    {
+      "name": "wma_5s_sample_file_85KB.wma",
+      "category": "audio",
+      "format": "wma",
+      "extension": ".wma",
+      "mime_type": "audio/x-ms-wma",
+      "size_bytes": 86944,
+      "size_human": "84.9 KB",
+      "sha256": "ea6d6d35f528626080a637dc5a52b0d46b6eba4577b059b9a51da7d466b01ba6",
+      "download_url": "https://samplefile.com/samples/download/audio/wma/wma_5s_sample_file_85KB.wma/",
+      "format_url": "https://samplefile.com/samples/audio/wma/",
+      "manifest_url": "https://samplefile.com/samples/audio/wma/manifest.json"
+    },
+    {
+      "name": "wma_60s_sample_file_1010KB.wma",
+      "category": "audio",
+      "format": "wma",
+      "extension": ".wma",
+      "mime_type": "audio/x-ms-wma",
+      "size_bytes": 1034144,
+      "size_human": "1009.9 KB",
+      "sha256": "dcbbc2b07b16c27954fe13c9f9e98863bcda3df8e138a6b6207df8c45f36274c",
+      "download_url": "https://samplefile.com/samples/download/audio/wma/wma_60s_sample_file_1010KB.wma/",
+      "format_url": "https://samplefile.com/samples/audio/wma/",
+      "manifest_url": "https://samplefile.com/samples/audio/wma/manifest.json"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "webp",
+  "count": 4,
+  "api_url": "https://samplefile.com/samples/api/random?format=webp",
+  "files": [
+    {
+      "name": "webp_1000x600_sample_file_8KB.webp",
+      "category": "image",
+      "format": "webp",
+      "extension": ".webp",
+      "mime_type": "image/webp",
+      "size_bytes": 8044,
+      "size_human": "7.9 KB",
+      "sha256": "197a158d85e4ada03fc2a7e552470f81a48cc8b37c2ab778506a2b6d27111008",
+      "download_url": "https://samplefile.com/samples/download/image/webp/webp_1000x600_sample_file_8KB.webp/",
+      "format_url": "https://samplefile.com/samples/image/webp/",
+      "manifest_url": "https://samplefile.com/samples/image/webp/manifest.json"
+    },
+    {
+      "name": "webp_100x100_sample_file_1KB.webp",
+      "category": "image",
+      "format": "webp",
+      "extension": ".webp",
+      "mime_type": "image/webp",
+      "size_bytes": 886,
+      "size_human": "886 B",
+      "sha256": "609b554a49403d6a135ffbd60aa5e9464b3b1ad125b789bf152922c99a12dc00",
+      "download_url": "https://samplefile.com/samples/download/image/webp/webp_100x100_sample_file_1KB.webp/",
+      "format_url": "https://samplefile.com/samples/image/webp/",
+      "manifest_url": "https://samplefile.com/samples/image/webp/manifest.json"
+    },
+    {
+      "name": "webp_2000x1200_sample_file_14KB.webp",
+      "category": "image",
+      "format": "webp",
+      "extension": ".webp",
+      "mime_type": "image/webp",
+      "size_bytes": 13464,
+      "size_human": "13.1 KB",
+      "sha256": "8d53ee0906c1c65ea54a3cd122756c224a30c359488606df079aab58186fce16",
+      "download_url": "https://samplefile.com/samples/download/image/webp/webp_2000x1200_sample_file_14KB.webp/",
+      "format_url": "https://samplefile.com/samples/image/webp/",
+      "manifest_url": "https://samplefile.com/samples/image/webp/manifest.json"
+    },
+    {
+      "name": "webp_500x300_sample_file_4KB.webp",
+      "category": "image",
+      "format": "webp",
+      "extension": ".webp",
+      "mime_type": "image/webp",
+      "size_bytes": 4080,
+      "size_human": "4.0 KB",
+      "sha256": "d65875120ede797a6858530228a57aed6f7525986397d48d1f2a202752808fb8",
+      "download_url": "https://samplefile.com/samples/download/image/webp/webp_500x300_sample_file_4KB.webp/",
+      "format_url": "https://samplefile.com/samples/image/webp/",
+      "manifest_url": "https://samplefile.com/samples/image/webp/manifest.json"
+    }
+  ]
+}

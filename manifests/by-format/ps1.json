@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "ps1",
+  "count": 4,
+  "api_url": "https://samplefile.com/samples/api/random?format=ps1",
+  "files": [
+    {
+      "name": "ps1_sample_file_1MB.ps1",
+      "category": "code",
+      "format": "ps1",
+      "extension": ".ps1",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 1048576,
+      "size_human": "1.0 MB",
+      "sha256": "db9881885ee3882adf751aa0a5fa3dc812b316ea7a96b40514433c584d87e7f8",
+      "download_url": "https://samplefile.com/samples/download/code/ps1/ps1_sample_file_1MB.ps1/",
+      "format_url": "https://samplefile.com/samples/code/ps1/",
+      "manifest_url": "https://samplefile.com/samples/code/ps1/manifest.json"
+    },
+    {
+      "name": "ps1_sample_file_200KB.ps1",
+      "category": "code",
+      "format": "ps1",
+      "extension": ".ps1",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 204800,
+      "size_human": "200.0 KB",
+      "sha256": "faef9280ba499ced8ccbc2cbf522473a6e3a8ffaac6a9c89e58cc18da4a5be8d",
+      "download_url": "https://samplefile.com/samples/download/code/ps1/ps1_sample_file_200KB.ps1/",
+      "format_url": "https://samplefile.com/samples/code/ps1/",
+      "manifest_url": "https://samplefile.com/samples/code/ps1/manifest.json"
+    },
+    {
+      "name": "ps1_sample_file_500KB.ps1",
+      "category": "code",
+      "format": "ps1",
+      "extension": ".ps1",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 512000,
+      "size_human": "500.0 KB",
+      "sha256": "e5e527d9b5276db63df0ac2ec52e69d3076e7b30646623f5587de900bff8d345",
+      "download_url": "https://samplefile.com/samples/download/code/ps1/ps1_sample_file_500KB.ps1/",
+      "format_url": "https://samplefile.com/samples/code/ps1/",
+      "manifest_url": "https://samplefile.com/samples/code/ps1/manifest.json"
+    },
+    {
+      "name": "ps1_sample_file_50KB.ps1",
+      "category": "code",
+      "format": "ps1",
+      "extension": ".ps1",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 51200,
+      "size_human": "50.0 KB",
+      "sha256": "a6560026a6ffbc5f482c643ef5630388cab3f2a63c5fc240ace1edb82e030901",
+      "download_url": "https://samplefile.com/samples/download/code/ps1/ps1_sample_file_50KB.ps1/",
+      "format_url": "https://samplefile.com/samples/code/ps1/",
+      "manifest_url": "https://samplefile.com/samples/code/ps1/manifest.json"
+    }
+  ]
+}

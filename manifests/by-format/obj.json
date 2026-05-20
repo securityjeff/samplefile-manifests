@@ -1,0 +1,99 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "obj",
+  "count": 7,
+  "api_url": "https://samplefile.com/samples/api/random?format=obj",
+  "files": [
+    {
+      "name": "obj_archviz_room_sample.obj",
+      "category": "three-d",
+      "format": "obj",
+      "extension": ".obj",
+      "mime_type": "application/x-tgif",
+      "size_bytes": 289,
+      "size_human": "289 B",
+      "sha256": "9b668379836003d96b017db333cb3add85492bbcfbec810b445fe0fda9c7ccc2",
+      "download_url": "https://samplefile.com/samples/download/three-d/obj/obj_archviz_room_sample.obj/",
+      "format_url": "https://samplefile.com/samples/three-d/obj/",
+      "manifest_url": "https://samplefile.com/samples/three-d/obj/manifest.json"
+    },
+    {
+      "name": "obj_low_poly_bracket_sample.obj",
+      "category": "three-d",
+      "format": "obj",
+      "extension": ".obj",
+      "mime_type": "application/x-tgif",
+      "size_bytes": 206,
+      "size_human": "206 B",
+      "sha256": "387e543fb5c78cdc1b07284309ba11d782d924c57df01c04565d15782e08ad4a",
+      "download_url": "https://samplefile.com/samples/download/three-d/obj/obj_low_poly_bracket_sample.obj/",
+      "format_url": "https://samplefile.com/samples/three-d/obj/",
+      "manifest_url": "https://samplefile.com/samples/three-d/obj/manifest.json"
+    },
+    {
+      "name": "obj_product_mockup_sample.obj",
+      "category": "three-d",
+      "format": "obj",
+      "extension": ".obj",
+      "mime_type": "application/x-tgif",
+      "size_bytes": 427,
+      "size_human": "427 B",
+      "sha256": "78709e57d8cbcfaedf4ae8818c7be719b871e6fe2f0e1ada4bade2f05bd5c15a",
+      "download_url": "https://samplefile.com/samples/download/three-d/obj/obj_product_mockup_sample.obj/",
+      "format_url": "https://samplefile.com/samples/three-d/obj/",
+      "manifest_url": "https://samplefile.com/samples/three-d/obj/manifest.json"
+    },
+    {
+      "name": "obj_sample_file_1MB.obj",
+      "category": "three-d",
+      "format": "obj",
+      "extension": ".obj",
+      "mime_type": "application/x-tgif",
+      "size_bytes": 1048430,
+      "size_human": "1023.9 KB",
+      "sha256": "b5c69c99cf14780a145e60f73f34aa1f51667d66c12822ab5cd75a8a47f48775",
+      "download_url": "https://samplefile.com/samples/download/three-d/obj/obj_sample_file_1MB.obj/",
+      "format_url": "https://samplefile.com/samples/three-d/obj/",
+      "manifest_url": "https://samplefile.com/samples/three-d/obj/manifest.json"
+    },
+    {
+      "name": "obj_sample_file_200KB.obj",
+      "category": "three-d",
+      "format": "obj",
+      "extension": ".obj",
+      "mime_type": "application/x-tgif",
+      "size_bytes": 204800,
+      "size_human": "200.0 KB",
+      "sha256": "b77fcc3aa65c6ed08edbc663250280eaf8b55b821acc97116884bf95de104928",
+      "download_url": "https://samplefile.com/samples/download/three-d/obj/obj_sample_file_200KB.obj/",
+      "format_url": "https://samplefile.com/samples/three-d/obj/",
+      "manifest_url": "https://samplefile.com/samples/three-d/obj/manifest.json"
+    },
+    {
+      "name": "obj_sample_file_500KB.obj",
+      "category": "three-d",
+      "format": "obj",
+      "extension": ".obj",
+      "mime_type": "application/x-tgif",
+      "size_bytes": 512000,
+      "size_human": "500.0 KB",
+      "sha256": "8cbb8a01ec85a831ed2532340c1ba2065d6f51c2f50df42a45761a5f31b94d61",
+      "download_url": "https://samplefile.com/samples/download/three-d/obj/obj_sample_file_500KB.obj/",
+      "format_url": "https://samplefile.com/samples/three-d/obj/",
+      "manifest_url": "https://samplefile.com/samples/three-d/obj/manifest.json"
+    },
+    {
+      "name": "obj_sample_file_50KB.obj",
+      "category": "three-d",
+      "format": "obj",
+      "extension": ".obj",
+      "mime_type": "application/x-tgif",
+      "size_bytes": 51039,
+      "size_human": "49.8 KB",
+      "sha256": "0cdcf57d33cad14578a4198ffa78e6f5f104d968d546343b01f2533217f95cf2",
+      "download_url": "https://samplefile.com/samples/download/three-d/obj/obj_sample_file_50KB.obj/",
+      "format_url": "https://samplefile.com/samples/three-d/obj/",
+      "manifest_url": "https://samplefile.com/samples/three-d/obj/manifest.json"
+    }
+  ]
+}

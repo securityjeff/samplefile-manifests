@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "dart",
+  "count": 4,
+  "api_url": "https://samplefile.com/samples/api/random?format=dart",
+  "files": [
+    {
+      "name": "dart_sample_file_1MB.dart",
+      "category": "code",
+      "format": "dart",
+      "extension": ".dart",
+      "mime_type": "application/vnd.dart",
+      "size_bytes": 1048576,
+      "size_human": "1.0 MB",
+      "sha256": "6962895da3624dbabf1b8eb5a567b71d52f166efa6d898e9efef49900438de9c",
+      "download_url": "https://samplefile.com/samples/download/code/dart/dart_sample_file_1MB.dart/",
+      "format_url": "https://samplefile.com/samples/code/dart/",
+      "manifest_url": "https://samplefile.com/samples/code/dart/manifest.json"
+    },
+    {
+      "name": "dart_sample_file_200KB.dart",
+      "category": "code",
+      "format": "dart",
+      "extension": ".dart",
+      "mime_type": "application/vnd.dart",
+      "size_bytes": 204800,
+      "size_human": "200.0 KB",
+      "sha256": "4d32fbdee91f03a94c0a4a1ddf2e8ac4e7cff4540c82a583d1c8f5f34f24de8f",
+      "download_url": "https://samplefile.com/samples/download/code/dart/dart_sample_file_200KB.dart/",
+      "format_url": "https://samplefile.com/samples/code/dart/",
+      "manifest_url": "https://samplefile.com/samples/code/dart/manifest.json"
+    },
+    {
+      "name": "dart_sample_file_500KB.dart",
+      "category": "code",
+      "format": "dart",
+      "extension": ".dart",
+      "mime_type": "application/vnd.dart",
+      "size_bytes": 512000,
+      "size_human": "500.0 KB",
+      "sha256": "9afddf2d75fb00629848041bd4a8dbf6ab665a6d2e126185a022d8f963c4d57b",
+      "download_url": "https://samplefile.com/samples/download/code/dart/dart_sample_file_500KB.dart/",
+      "format_url": "https://samplefile.com/samples/code/dart/",
+      "manifest_url": "https://samplefile.com/samples/code/dart/manifest.json"
+    },
+    {
+      "name": "dart_sample_file_50KB.dart",
+      "category": "code",
+      "format": "dart",
+      "extension": ".dart",
+      "mime_type": "application/vnd.dart",
+      "size_bytes": 51200,
+      "size_human": "50.0 KB",
+      "sha256": "c0a89bcc6241e230f6400768da86fdcc1492ad68192bbfd0b486f22673c5e1cc",
+      "download_url": "https://samplefile.com/samples/download/code/dart/dart_sample_file_50KB.dart/",
+      "format_url": "https://samplefile.com/samples/code/dart/",
+      "manifest_url": "https://samplefile.com/samples/code/dart/manifest.json"
+    }
+  ]
+}

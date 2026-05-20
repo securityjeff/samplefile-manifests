@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "rar",
+  "count": 4,
+  "api_url": "https://samplefile.com/samples/api/random?format=rar",
+  "files": [
+    {
+      "name": "rar_sample_file_1MB.rar",
+      "category": "archive",
+      "format": "rar",
+      "extension": ".rar",
+      "mime_type": "application/x-rar-compressed",
+      "size_bytes": 1048576,
+      "size_human": "1.0 MB",
+      "sha256": "504f88870be77b3331cc7beb730344c28db0914a398620ccd1840921b4410cfd",
+      "download_url": "https://samplefile.com/samples/download/archive/rar/rar_sample_file_1MB.rar/",
+      "format_url": "https://samplefile.com/samples/archive/rar/",
+      "manifest_url": "https://samplefile.com/samples/archive/rar/manifest.json"
+    },
+    {
+      "name": "rar_sample_file_200KB.rar",
+      "category": "archive",
+      "format": "rar",
+      "extension": ".rar",
+      "mime_type": "application/x-rar-compressed",
+      "size_bytes": 204800,
+      "size_human": "200.0 KB",
+      "sha256": "855f97a90334df3307b8f7b2ece5e8b85815eb64c6835351081fb7d4bf569cd9",
+      "download_url": "https://samplefile.com/samples/download/archive/rar/rar_sample_file_200KB.rar/",
+      "format_url": "https://samplefile.com/samples/archive/rar/",
+      "manifest_url": "https://samplefile.com/samples/archive/rar/manifest.json"
+    },
+    {
+      "name": "rar_sample_file_500KB.rar",
+      "category": "archive",
+      "format": "rar",
+      "extension": ".rar",
+      "mime_type": "application/x-rar-compressed",
+      "size_bytes": 512000,
+      "size_human": "500.0 KB",
+      "sha256": "91a2e20692eaa2df9afbf2fc9fd5ff4d4fc736db6bf210aca3d3c3701eff8a8b",
+      "download_url": "https://samplefile.com/samples/download/archive/rar/rar_sample_file_500KB.rar/",
+      "format_url": "https://samplefile.com/samples/archive/rar/",
+      "manifest_url": "https://samplefile.com/samples/archive/rar/manifest.json"
+    },
+    {
+      "name": "rar_sample_file_50KB.rar",
+      "category": "archive",
+      "format": "rar",
+      "extension": ".rar",
+      "mime_type": "application/x-rar-compressed",
+      "size_bytes": 51200,
+      "size_human": "50.0 KB",
+      "sha256": "64a9acb82bb2cebbebfb913d827f331294982ae33d0d27ccf85e14259d1d41fa",
+      "download_url": "https://samplefile.com/samples/download/archive/rar/rar_sample_file_50KB.rar/",
+      "format_url": "https://samplefile.com/samples/archive/rar/",
+      "manifest_url": "https://samplefile.com/samples/archive/rar/manifest.json"
+    }
+  ]
+}

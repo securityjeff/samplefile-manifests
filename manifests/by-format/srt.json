@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "srt",
+  "count": 4,
+  "api_url": "https://samplefile.com/samples/api/random?format=srt",
+  "files": [
+    {
+      "name": "srt_sample_file_1MB.srt",
+      "category": "subtitle",
+      "format": "srt",
+      "extension": ".srt",
+      "mime_type": "application/x-subrip",
+      "size_bytes": 1048576,
+      "size_human": "1.0 MB",
+      "sha256": "91277daee8d6801d1ded01222f5e546bacca8a6695d166a0bb447784290a7ec3",
+      "download_url": "https://samplefile.com/samples/download/subtitle/srt/srt_sample_file_1MB.srt/",
+      "format_url": "https://samplefile.com/samples/subtitle/srt/",
+      "manifest_url": "https://samplefile.com/samples/subtitle/srt/manifest.json"
+    },
+    {
+      "name": "srt_sample_file_200KB.srt",
+      "category": "subtitle",
+      "format": "srt",
+      "extension": ".srt",
+      "mime_type": "application/x-subrip",
+      "size_bytes": 204800,
+      "size_human": "200.0 KB",
+      "sha256": "46c04be306337f62c51746a020548cf7d7494a632bbb6182a55874c5ce6b2372",
+      "download_url": "https://samplefile.com/samples/download/subtitle/srt/srt_sample_file_200KB.srt/",
+      "format_url": "https://samplefile.com/samples/subtitle/srt/",
+      "manifest_url": "https://samplefile.com/samples/subtitle/srt/manifest.json"
+    },
+    {
+      "name": "srt_sample_file_500KB.srt",
+      "category": "subtitle",
+      "format": "srt",
+      "extension": ".srt",
+      "mime_type": "application/x-subrip",
+      "size_bytes": 512000,
+      "size_human": "500.0 KB",
+      "sha256": "454adfc013082cf95919bf56d9be360d5cafad72c7af8ba1915fe508cb7404d6",
+      "download_url": "https://samplefile.com/samples/download/subtitle/srt/srt_sample_file_500KB.srt/",
+      "format_url": "https://samplefile.com/samples/subtitle/srt/",
+      "manifest_url": "https://samplefile.com/samples/subtitle/srt/manifest.json"
+    },
+    {
+      "name": "srt_sample_file_50KB.srt",
+      "category": "subtitle",
+      "format": "srt",
+      "extension": ".srt",
+      "mime_type": "application/x-subrip",
+      "size_bytes": 51200,
+      "size_human": "50.0 KB",
+      "sha256": "a9bf26c8280d09dda09c1abaa850cf6d4c85ca70f79564333026ef3f91b4ca3d",
+      "download_url": "https://samplefile.com/samples/download/subtitle/srt/srt_sample_file_50KB.srt/",
+      "format_url": "https://samplefile.com/samples/subtitle/srt/",
+      "manifest_url": "https://samplefile.com/samples/subtitle/srt/manifest.json"
+    }
+  ]
+}

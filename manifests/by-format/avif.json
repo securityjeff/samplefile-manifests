@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "avif",
+  "count": 4,
+  "api_url": "https://samplefile.com/samples/api/random?format=avif",
+  "files": [
+    {
+      "name": "avif_sample_file_1MB.avif",
+      "category": "image",
+      "format": "avif",
+      "extension": ".avif",
+      "mime_type": "image/avif",
+      "size_bytes": 1048576,
+      "size_human": "1.0 MB",
+      "sha256": "c6048b6a74bb2b8d08c678c8b32e9f4e4e75db9d1cab293ea1e93a616c501dda",
+      "download_url": "https://samplefile.com/samples/download/image/avif/avif_sample_file_1MB.avif/",
+      "format_url": "https://samplefile.com/samples/image/avif/",
+      "manifest_url": "https://samplefile.com/samples/image/avif/manifest.json"
+    },
+    {
+      "name": "avif_sample_file_200KB.avif",
+      "category": "image",
+      "format": "avif",
+      "extension": ".avif",
+      "mime_type": "image/avif",
+      "size_bytes": 204800,
+      "size_human": "200.0 KB",
+      "sha256": "9496a7557c7a6b72c02787604fa3d286bca5de23a08f1b7cc47051fb400ed492",
+      "download_url": "https://samplefile.com/samples/download/image/avif/avif_sample_file_200KB.avif/",
+      "format_url": "https://samplefile.com/samples/image/avif/",
+      "manifest_url": "https://samplefile.com/samples/image/avif/manifest.json"
+    },
+    {
+      "name": "avif_sample_file_500KB.avif",
+      "category": "image",
+      "format": "avif",
+      "extension": ".avif",
+      "mime_type": "image/avif",
+      "size_bytes": 512000,
+      "size_human": "500.0 KB",
+      "sha256": "13a42913ab5ddf4002f76d3959f14549df7f5785b046277ac18466869df78a10",
+      "download_url": "https://samplefile.com/samples/download/image/avif/avif_sample_file_500KB.avif/",
+      "format_url": "https://samplefile.com/samples/image/avif/",
+      "manifest_url": "https://samplefile.com/samples/image/avif/manifest.json"
+    },
+    {
+      "name": "avif_sample_file_50KB.avif",
+      "category": "image",
+      "format": "avif",
+      "extension": ".avif",
+      "mime_type": "image/avif",
+      "size_bytes": 51200,
+      "size_human": "50.0 KB",
+      "sha256": "ee4cd4cc5b809a07ba8369c465a23f9bf49041d3eb87cedd740e3036c805da55",
+      "download_url": "https://samplefile.com/samples/download/image/avif/avif_sample_file_50KB.avif/",
+      "format_url": "https://samplefile.com/samples/image/avif/",
+      "manifest_url": "https://samplefile.com/samples/image/avif/manifest.json"
+    }
+  ]
+}

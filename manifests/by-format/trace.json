@@ -1,0 +1,73 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "trace",
+  "count": 5,
+  "api_url": "https://samplefile.com/samples/api/random?format=trace",
+  "files": [
+    {
+      "name": "trace_distributed_request_sample.trace",
+      "category": "log",
+      "format": "trace",
+      "extension": ".trace",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 354,
+      "size_human": "354 B",
+      "sha256": "daf42c39f9b9a0241f9c327a2e79e9001fb0955d3402524efadf4d63fb855a54",
+      "download_url": "https://samplefile.com/samples/download/log/trace/trace_distributed_request_sample.trace/",
+      "format_url": "https://samplefile.com/samples/log/trace/",
+      "manifest_url": "https://samplefile.com/samples/log/trace/manifest.json"
+    },
+    {
+      "name": "trace_sample_file_1MB.trace",
+      "category": "log",
+      "format": "trace",
+      "extension": ".trace",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 1048576,
+      "size_human": "1.0 MB",
+      "sha256": "dc2095c3d141a56bd9e9d4b9d390a0376f5ab515a61da2ccad27c7fb7e27f61a",
+      "download_url": "https://samplefile.com/samples/download/log/trace/trace_sample_file_1MB.trace/",
+      "format_url": "https://samplefile.com/samples/log/trace/",
+      "manifest_url": "https://samplefile.com/samples/log/trace/manifest.json"
+    },
+    {
+      "name": "trace_sample_file_200KB.trace",
+      "category": "log",
+      "format": "trace",
+      "extension": ".trace",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 204800,
+      "size_human": "200.0 KB",
+      "sha256": "e4ce703b131fff954b64beb0eb05db0e824ee6cad3b85d92d7ebfc1172ee59b0",
+      "download_url": "https://samplefile.com/samples/download/log/trace/trace_sample_file_200KB.trace/",
+      "format_url": "https://samplefile.com/samples/log/trace/",
+      "manifest_url": "https://samplefile.com/samples/log/trace/manifest.json"
+    },
+    {
+      "name": "trace_sample_file_500KB.trace",
+      "category": "log",
+      "format": "trace",
+      "extension": ".trace",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 512000,
+      "size_human": "500.0 KB",
+      "sha256": "60e602dae4e601454569d87cf5e2e2ea1b7769ed23a35c9844fac12c2e9f69cb",
+      "download_url": "https://samplefile.com/samples/download/log/trace/trace_sample_file_500KB.trace/",
+      "format_url": "https://samplefile.com/samples/log/trace/",
+      "manifest_url": "https://samplefile.com/samples/log/trace/manifest.json"
+    },
+    {
+      "name": "trace_sample_file_50KB.trace",
+      "category": "log",
+      "format": "trace",
+      "extension": ".trace",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 51200,
+      "size_human": "50.0 KB",
+      "sha256": "5960772570855e39581a1267b557ceab64662f7a5e13a4d5c4e7d5a9d2cd082b",
+      "download_url": "https://samplefile.com/samples/download/log/trace/trace_sample_file_50KB.trace/",
+      "format_url": "https://samplefile.com/samples/log/trace/",
+      "manifest_url": "https://samplefile.com/samples/log/trace/manifest.json"
+    }
+  ]
+}

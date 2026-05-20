@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "vtt",
+  "count": 4,
+  "api_url": "https://samplefile.com/samples/api/random?format=vtt",
+  "files": [
+    {
+      "name": "vtt_sample_file_1MB.vtt",
+      "category": "subtitle",
+      "format": "vtt",
+      "extension": ".vtt",
+      "mime_type": "text/vtt",
+      "size_bytes": 1048576,
+      "size_human": "1.0 MB",
+      "sha256": "ad0510b5d921c936068192158fbe05dac316ab951fc2121e3e00e0a356e68056",
+      "download_url": "https://samplefile.com/samples/download/subtitle/vtt/vtt_sample_file_1MB.vtt/",
+      "format_url": "https://samplefile.com/samples/subtitle/vtt/",
+      "manifest_url": "https://samplefile.com/samples/subtitle/vtt/manifest.json"
+    },
+    {
+      "name": "vtt_sample_file_200KB.vtt",
+      "category": "subtitle",
+      "format": "vtt",
+      "extension": ".vtt",
+      "mime_type": "text/vtt",
+      "size_bytes": 204800,
+      "size_human": "200.0 KB",
+      "sha256": "5478d4a5518ad59661505af40d3432cb564e66db678d77c91727b7f4f1f0d92b",
+      "download_url": "https://samplefile.com/samples/download/subtitle/vtt/vtt_sample_file_200KB.vtt/",
+      "format_url": "https://samplefile.com/samples/subtitle/vtt/",
+      "manifest_url": "https://samplefile.com/samples/subtitle/vtt/manifest.json"
+    },
+    {
+      "name": "vtt_sample_file_500KB.vtt",
+      "category": "subtitle",
+      "format": "vtt",
+      "extension": ".vtt",
+      "mime_type": "text/vtt",
+      "size_bytes": 512000,
+      "size_human": "500.0 KB",
+      "sha256": "a957f7254d6f453d0dad512395e08e8fdb663a3a954ada31c0aa106812c38fe9",
+      "download_url": "https://samplefile.com/samples/download/subtitle/vtt/vtt_sample_file_500KB.vtt/",
+      "format_url": "https://samplefile.com/samples/subtitle/vtt/",
+      "manifest_url": "https://samplefile.com/samples/subtitle/vtt/manifest.json"
+    },
+    {
+      "name": "vtt_sample_file_50KB.vtt",
+      "category": "subtitle",
+      "format": "vtt",
+      "extension": ".vtt",
+      "mime_type": "text/vtt",
+      "size_bytes": 51200,
+      "size_human": "50.0 KB",
+      "sha256": "2f1c3265f8162427a72aa28ac2a5f5739e73c7af814f7ed76a14e26f95440acf",
+      "download_url": "https://samplefile.com/samples/download/subtitle/vtt/vtt_sample_file_50KB.vtt/",
+      "format_url": "https://samplefile.com/samples/subtitle/vtt/",
+      "manifest_url": "https://samplefile.com/samples/subtitle/vtt/manifest.json"
+    }
+  ]
+}

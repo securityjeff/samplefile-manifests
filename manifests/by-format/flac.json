@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "flac",
+  "count": 4,
+  "api_url": "https://samplefile.com/samples/api/random?format=flac",
+  "files": [
+    {
+      "name": "flac_15s_sample_file_566KB.flac",
+      "category": "audio",
+      "format": "flac",
+      "extension": ".flac",
+      "mime_type": "audio/x-flac",
+      "size_bytes": 579089,
+      "size_human": "565.5 KB",
+      "sha256": "d7a5d8027d43d1c64afd16022fa6ad15b343e039e24dc576101721f7738cc1cf",
+      "download_url": "https://samplefile.com/samples/download/audio/flac/flac_15s_sample_file_566KB.flac/",
+      "format_url": "https://samplefile.com/samples/audio/flac/",
+      "manifest_url": "https://samplefile.com/samples/audio/flac/manifest.json"
+    },
+    {
+      "name": "flac_30s_sample_file_1.1MB.flac",
+      "category": "audio",
+      "format": "flac",
+      "extension": ".1MB.flac",
+      "mime_type": "audio/x-flac",
+      "size_bytes": 1164151,
+      "size_human": "1.1 MB",
+      "sha256": "d65ad90fac35caa7e0e7948f3dcdd147d99cd80848d13664d7bb02c82a4d2576",
+      "download_url": "https://samplefile.com/samples/download/audio/flac/flac_30s_sample_file_1.1MB.flac/",
+      "format_url": "https://samplefile.com/samples/audio/flac/",
+      "manifest_url": "https://samplefile.com/samples/audio/flac/manifest.json"
+    },
+    {
+      "name": "flac_5s_sample_file_185KB.flac",
+      "category": "audio",
+      "format": "flac",
+      "extension": ".flac",
+      "mime_type": "audio/x-flac",
+      "size_bytes": 188559,
+      "size_human": "184.1 KB",
+      "sha256": "8a1fb5746d06f6444b546fd22120dded9c73e5ed47b8f2afb855d7601b8214a6",
+      "download_url": "https://samplefile.com/samples/download/audio/flac/flac_5s_sample_file_185KB.flac/",
+      "format_url": "https://samplefile.com/samples/audio/flac/",
+      "manifest_url": "https://samplefile.com/samples/audio/flac/manifest.json"
+    },
+    {
+      "name": "flac_60s_sample_file_2.2MB.flac",
+      "category": "audio",
+      "format": "flac",
+      "extension": ".2MB.flac",
+      "mime_type": "audio/x-flac",
+      "size_bytes": 2334835,
+      "size_human": "2.2 MB",
+      "sha256": "2c97465c58751141b26ac00635ec3077eba34199a581feaaa921b418f3e15f85",
+      "download_url": "https://samplefile.com/samples/download/audio/flac/flac_60s_sample_file_2.2MB.flac/",
+      "format_url": "https://samplefile.com/samples/audio/flac/",
+      "manifest_url": "https://samplefile.com/samples/audio/flac/manifest.json"
+    }
+  ]
+}

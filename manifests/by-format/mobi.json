@@ -1,0 +1,112 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "mobi",
+  "count": 8,
+  "api_url": "https://samplefile.com/samples/api/random?format=mobi",
+  "files": [
+    {
+      "name": "mobi_sample_file_1MB.mobi",
+      "category": "document",
+      "format": "mobi",
+      "extension": ".mobi",
+      "mime_type": "application/x-mobipocket-ebook",
+      "size_bytes": 241456,
+      "size_human": "235.8 KB",
+      "sha256": "1b5ab75c23d3b69da3843d6db2901398ff2ccdfcabb27993fa7c4bf8c9e776f7",
+      "download_url": "https://samplefile.com/samples/download/document/mobi/mobi_sample_file_1MB.mobi/",
+      "format_url": "https://samplefile.com/samples/document/mobi/",
+      "manifest_url": "https://samplefile.com/samples/document/mobi/manifest.json"
+    },
+    {
+      "name": "mobi_sample_file_200KB.mobi",
+      "category": "document",
+      "format": "mobi",
+      "extension": ".mobi",
+      "mime_type": "application/x-mobipocket-ebook",
+      "size_bytes": 241456,
+      "size_human": "235.8 KB",
+      "sha256": "20c76e72471e61780d59e718cf41f4f306734bbda0d33d323148685c32efab39",
+      "download_url": "https://samplefile.com/samples/download/document/mobi/mobi_sample_file_200KB.mobi/",
+      "format_url": "https://samplefile.com/samples/document/mobi/",
+      "manifest_url": "https://samplefile.com/samples/document/mobi/manifest.json"
+    },
+    {
+      "name": "mobi_sample_file_500KB.mobi",
+      "category": "document",
+      "format": "mobi",
+      "extension": ".mobi",
+      "mime_type": "application/x-mobipocket-ebook",
+      "size_bytes": 54794,
+      "size_human": "53.5 KB",
+      "sha256": "d0c4aa4c917d1b9dea9ee7a76698f7a14739109047c88bb907501f84178c59df",
+      "download_url": "https://samplefile.com/samples/download/document/mobi/mobi_sample_file_500KB.mobi/",
+      "format_url": "https://samplefile.com/samples/document/mobi/",
+      "manifest_url": "https://samplefile.com/samples/document/mobi/manifest.json"
+    },
+    {
+      "name": "mobi_sample_file_50KB.mobi",
+      "category": "document",
+      "format": "mobi",
+      "extension": ".mobi",
+      "mime_type": "application/x-mobipocket-ebook",
+      "size_bytes": 241456,
+      "size_human": "235.8 KB",
+      "sha256": "fb2136187f81e082c2416ff7068974a808c4b9fdb8041e40f2362b4d842afab1",
+      "download_url": "https://samplefile.com/samples/download/document/mobi/mobi_sample_file_50KB.mobi/",
+      "format_url": "https://samplefile.com/samples/document/mobi/",
+      "manifest_url": "https://samplefile.com/samples/document/mobi/manifest.json"
+    },
+    {
+      "name": "mobi_sample_file_1MB.mobi",
+      "category": "ebook",
+      "format": "mobi",
+      "extension": ".mobi",
+      "mime_type": "application/x-mobipocket-ebook",
+      "size_bytes": 241456,
+      "size_human": "235.8 KB",
+      "sha256": "1b5ab75c23d3b69da3843d6db2901398ff2ccdfcabb27993fa7c4bf8c9e776f7",
+      "download_url": "https://samplefile.com/samples/download/ebook/mobi/mobi_sample_file_1MB.mobi/",
+      "format_url": "https://samplefile.com/samples/ebook/mobi/",
+      "manifest_url": "https://samplefile.com/samples/ebook/mobi/manifest.json"
+    },
+    {
+      "name": "mobi_sample_file_200KB.mobi",
+      "category": "ebook",
+      "format": "mobi",
+      "extension": ".mobi",
+      "mime_type": "application/x-mobipocket-ebook",
+      "size_bytes": 54794,
+      "size_human": "53.5 KB",
+      "sha256": "e7cf3c6e5a6a46f79096f4e4494029cf0434a3e1f913606f038963f14b0407d0",
+      "download_url": "https://samplefile.com/samples/download/ebook/mobi/mobi_sample_file_200KB.mobi/",
+      "format_url": "https://samplefile.com/samples/ebook/mobi/",
+      "manifest_url": "https://samplefile.com/samples/ebook/mobi/manifest.json"
+    },
+    {
+      "name": "mobi_sample_file_500KB.mobi",
+      "category": "ebook",
+      "format": "mobi",
+      "extension": ".mobi",
+      "mime_type": "application/x-mobipocket-ebook",
+      "size_bytes": 54794,
+      "size_human": "53.5 KB",
+      "sha256": "d0c4aa4c917d1b9dea9ee7a76698f7a14739109047c88bb907501f84178c59df",
+      "download_url": "https://samplefile.com/samples/download/ebook/mobi/mobi_sample_file_500KB.mobi/",
+      "format_url": "https://samplefile.com/samples/ebook/mobi/",
+      "manifest_url": "https://samplefile.com/samples/ebook/mobi/manifest.json"
+    },
+    {
+      "name": "mobi_sample_file_50KB.mobi",
+      "category": "ebook",
+      "format": "mobi",
+      "extension": ".mobi",
+      "mime_type": "application/x-mobipocket-ebook",
+      "size_bytes": 20768,
+      "size_human": "20.3 KB",
+      "sha256": "366ade25903db4c0388c082bc5870a5305a964c98615ebb1a7cb5d90795c4b4e",
+      "download_url": "https://samplefile.com/samples/download/ebook/mobi/mobi_sample_file_50KB.mobi/",
+      "format_url": "https://samplefile.com/samples/ebook/mobi/",
+      "manifest_url": "https://samplefile.com/samples/ebook/mobi/manifest.json"
+    }
+  ]
+}

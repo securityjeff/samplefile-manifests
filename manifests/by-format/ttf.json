@@ -1,0 +1,21 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "ttf",
+  "count": 1,
+  "api_url": "https://samplefile.com/samples/api/random?format=ttf",
+  "files": [
+    {
+      "name": "font.ttf",
+      "category": "font",
+      "format": "ttf",
+      "extension": ".ttf",
+      "mime_type": "font/ttf",
+      "size_bytes": 759720,
+      "size_human": "741.9 KB",
+      "sha256": "ae7b7855e115a5966d8b1b3f80f254ccc117ec86f9965e202ee2940453837280",
+      "download_url": "https://samplefile.com/samples/download/font/ttf/font.ttf/",
+      "format_url": "https://samplefile.com/samples/font/ttf/",
+      "manifest_url": "https://samplefile.com/samples/font/ttf/manifest.json"
+    }
+  ]
+}

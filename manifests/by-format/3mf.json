@@ -1,0 +1,47 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "3mf",
+  "count": 3,
+  "api_url": "https://samplefile.com/samples/api/random?format=3mf",
+  "files": [
+    {
+      "name": "3mf_calibration_cube_sample.3mf",
+      "category": "three-d",
+      "format": "3mf",
+      "extension": ".3mf",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 1094,
+      "size_human": "1.1 KB",
+      "sha256": "a05983b2f9ac3ab74bc4eed9e6a2106b34eee780b772d8eb34eac0695718b9f3",
+      "download_url": "https://samplefile.com/samples/download/three-d/3mf/3mf_calibration_cube_sample.3mf/",
+      "format_url": "https://samplefile.com/samples/three-d/3mf/",
+      "manifest_url": "https://samplefile.com/samples/three-d/3mf/manifest.json"
+    },
+    {
+      "name": "3mf_mounting_bracket_sample.3mf",
+      "category": "three-d",
+      "format": "3mf",
+      "extension": ".3mf",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 1099,
+      "size_human": "1.1 KB",
+      "sha256": "5c25ccd9e4d38a235d28dd378f382594f5b0bf6e5a2cc586077bd1813b1054ba",
+      "download_url": "https://samplefile.com/samples/download/three-d/3mf/3mf_mounting_bracket_sample.3mf/",
+      "format_url": "https://samplefile.com/samples/three-d/3mf/",
+      "manifest_url": "https://samplefile.com/samples/three-d/3mf/manifest.json"
+    },
+    {
+      "name": "3mf_print_bed_layout_sample.3mf",
+      "category": "three-d",
+      "format": "3mf",
+      "extension": ".3mf",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 1105,
+      "size_human": "1.1 KB",
+      "sha256": "e2f83664f0856a7b2cc8afe076f809aa8af1cea338ab33c3ffc5795e1ba24f67",
+      "download_url": "https://samplefile.com/samples/download/three-d/3mf/3mf_print_bed_layout_sample.3mf/",
+      "format_url": "https://samplefile.com/samples/three-d/3mf/",
+      "manifest_url": "https://samplefile.com/samples/three-d/3mf/manifest.json"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "js",
+  "count": 6,
+  "api_url": "https://samplefile.com/samples/api/random?format=js",
+  "files": [
+    {
+      "name": "js_sample_file_1MB.js",
+      "category": "code",
+      "format": "js",
+      "extension": ".js",
+      "mime_type": "text/javascript",
+      "size_bytes": 1048586,
+      "size_human": "1.0 MB",
+      "sha256": "10591da3fd63489b50e06a11ca173ab7d287208839cf0642064ee50f003a05f0",
+      "download_url": "https://samplefile.com/samples/download/code/js/js_sample_file_1MB.js/",
+      "format_url": "https://samplefile.com/samples/code/js/",
+      "manifest_url": "https://samplefile.com/samples/code/js/manifest.json"
+    },
+    {
+      "name": "js_sample_file_200KB.js",
+      "category": "code",
+      "format": "js",
+      "extension": ".js",
+      "mime_type": "text/javascript",
+      "size_bytes": 204820,
+      "size_human": "200.0 KB",
+      "sha256": "677e8f15342d4ba383623b37a11598f5da2283f56b0c47f693d1bfc11d05e8d7",
+      "download_url": "https://samplefile.com/samples/download/code/js/js_sample_file_200KB.js/",
+      "format_url": "https://samplefile.com/samples/code/js/",
+      "manifest_url": "https://samplefile.com/samples/code/js/manifest.json"
+    },
+    {
+      "name": "js_sample_file_2MB.js",
+      "category": "code",
+      "format": "js",
+      "extension": ".js",
+      "mime_type": "text/javascript",
+      "size_bytes": 2103948,
+      "size_human": "2.0 MB",
+      "sha256": "0b5db014492d2a1565a61251ef1b0578796860cea62c3e6e0682088f4ca9c960",
+      "download_url": "https://samplefile.com/samples/download/code/js/js_sample_file_2MB.js/",
+      "format_url": "https://samplefile.com/samples/code/js/",
+      "manifest_url": "https://samplefile.com/samples/code/js/manifest.json"
+    },
+    {
+      "name": "js_sample_file_500KB.js",
+      "category": "code",
+      "format": "js",
+      "extension": ".js",
+      "mime_type": "text/javascript",
+      "size_bytes": 512050,
+      "size_human": "500.0 KB",
+      "sha256": "ae1c725bb615f6e9f9a2ed87e9afbd3e0aab164568121048f406f421e2862bca",
+      "download_url": "https://samplefile.com/samples/download/code/js/js_sample_file_500KB.js/",
+      "format_url": "https://samplefile.com/samples/code/js/",
+      "manifest_url": "https://samplefile.com/samples/code/js/manifest.json"
+    },
+    {
+      "name": "js_sample_file_50KB.js",
+      "category": "code",
+      "format": "js",
+      "extension": ".js",
+      "mime_type": "text/javascript",
+      "size_bytes": 51282,
+      "size_human": "50.1 KB",
+      "sha256": "763af50df121d00ea8e16310a74d9eed72f5e0aec127251fc8252d93a2a4c32f",
+      "download_url": "https://samplefile.com/samples/download/code/js/js_sample_file_50KB.js/",
+      "format_url": "https://samplefile.com/samples/code/js/",
+      "manifest_url": "https://samplefile.com/samples/code/js/manifest.json"
+    },
+    {
+      "name": "js_sample_file_5MB.js",
+      "category": "code",
+      "format": "js",
+      "extension": ".js",
+      "mime_type": "text/javascript",
+      "size_bytes": 5242954,
+      "size_human": "5.0 MB",
+      "sha256": "da3761e63ecb9bddc93f577b524e7c2461657a8605b255f8fcee053f13e9fcb0",
+      "download_url": "https://samplefile.com/samples/download/code/js/js_sample_file_5MB.js/",
+      "format_url": "https://samplefile.com/samples/code/js/",
+      "manifest_url": "https://samplefile.com/samples/code/js/manifest.json"
+    }
+  ]
+}

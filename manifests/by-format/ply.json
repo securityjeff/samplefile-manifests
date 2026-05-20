@@ -1,0 +1,47 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "ply",
+  "count": 3,
+  "api_url": "https://samplefile.com/samples/api/random?format=ply",
+  "files": [
+    {
+      "name": "ply_ascii_point_cloud_sample.ply",
+      "category": "three-d",
+      "format": "ply",
+      "extension": ".ply",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 408,
+      "size_human": "408 B",
+      "sha256": "03c9da175d1831421af0af7dac1c7f97618575b9fcd2e6738cf2d897c749718d",
+      "download_url": "https://samplefile.com/samples/download/three-d/ply/ply_ascii_point_cloud_sample.ply/",
+      "format_url": "https://samplefile.com/samples/three-d/ply/",
+      "manifest_url": "https://samplefile.com/samples/three-d/ply/manifest.json"
+    },
+    {
+      "name": "ply_scan_mesh_sample.ply",
+      "category": "three-d",
+      "format": "ply",
+      "extension": ".ply",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 436,
+      "size_human": "436 B",
+      "sha256": "04c9db9c0fd17497d9727765dab72b8c33abb669e44a5e31299896e81c6a74f4",
+      "download_url": "https://samplefile.com/samples/download/three-d/ply/ply_scan_mesh_sample.ply/",
+      "format_url": "https://samplefile.com/samples/three-d/ply/",
+      "manifest_url": "https://samplefile.com/samples/three-d/ply/manifest.json"
+    },
+    {
+      "name": "ply_vertex_color_mesh_sample.ply",
+      "category": "three-d",
+      "format": "ply",
+      "extension": ".ply",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 417,
+      "size_human": "417 B",
+      "sha256": "10a535309f8816c6625768345faee24c927e8ba5d410f8135dc7eb21fb937f51",
+      "download_url": "https://samplefile.com/samples/download/three-d/ply/ply_vertex_color_mesh_sample.ply/",
+      "format_url": "https://samplefile.com/samples/three-d/ply/",
+      "manifest_url": "https://samplefile.com/samples/three-d/ply/manifest.json"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "bson",
+  "count": 3,
+  "api_url": "https://samplefile.com/samples/api/random?format=bson",
+  "files": [
+    {
+      "name": "bson_binary_attachment_sample.bson",
+      "category": "data",
+      "format": "bson",
+      "extension": ".bson",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 104,
+      "size_human": "104 B",
+      "sha256": "3a42993f7800aaf78cf9532ac991261ec2833b1cd99e6bb82fef2bd13ee96f1f",
+      "download_url": "https://samplefile.com/samples/download/data/bson/bson_binary_attachment_sample.bson/",
+      "format_url": "https://samplefile.com/samples/data/bson/",
+      "manifest_url": "https://samplefile.com/samples/data/bson/manifest.json"
+    },
+    {
+      "name": "bson_nested_profile_sample.bson",
+      "category": "data",
+      "format": "bson",
+      "extension": ".bson",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 150,
+      "size_human": "150 B",
+      "sha256": "c045692dc66539ad2a4ea1f8839e9a859560fa965211815ef3979208128e1370",
+      "download_url": "https://samplefile.com/samples/download/data/bson/bson_nested_profile_sample.bson/",
+      "format_url": "https://samplefile.com/samples/data/bson/",
+      "manifest_url": "https://samplefile.com/samples/data/bson/manifest.json"
+    },
+    {
+      "name": "bson_order_payload_sample.bson",
+      "category": "data",
+      "format": "bson",
+      "extension": ".bson",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 156,
+      "size_human": "156 B",
+      "sha256": "f9f4c9072d5852991b45fc7dcd58123d9b2491ec4d193607e31b928c76fbfbb0",
+      "download_url": "https://samplefile.com/samples/download/data/bson/bson_order_payload_sample.bson/",
+      "format_url": "https://samplefile.com/samples/data/bson/",
+      "manifest_url": "https://samplefile.com/samples/data/bson/manifest.json"
+    }
+  ]
+}

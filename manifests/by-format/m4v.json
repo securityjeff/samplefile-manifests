@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "m4v",
+  "count": 4,
+  "api_url": "https://samplefile.com/samples/api/random?format=m4v",
+  "files": [
+    {
+      "name": "m4v_sample_file_1MB.m4v",
+      "category": "video",
+      "format": "m4v",
+      "extension": ".m4v",
+      "mime_type": "video/x-m4v",
+      "size_bytes": 989460,
+      "size_human": "966.3 KB",
+      "sha256": "342c2dedb245b2002c583680b18570722ef58700a9773f3b46a9c7d0a06c363a",
+      "download_url": "https://samplefile.com/samples/download/video/m4v/m4v_sample_file_1MB.m4v/",
+      "format_url": "https://samplefile.com/samples/video/m4v/",
+      "manifest_url": "https://samplefile.com/samples/video/m4v/manifest.json"
+    },
+    {
+      "name": "m4v_sample_file_200KB.m4v",
+      "category": "video",
+      "format": "m4v",
+      "extension": ".m4v",
+      "mime_type": "video/x-m4v",
+      "size_bytes": 193115,
+      "size_human": "188.6 KB",
+      "sha256": "14a43b47ccb1d43cdba669961610aa22d73a818786f400515e4735e9c99ee1ba",
+      "download_url": "https://samplefile.com/samples/download/video/m4v/m4v_sample_file_200KB.m4v/",
+      "format_url": "https://samplefile.com/samples/video/m4v/",
+      "manifest_url": "https://samplefile.com/samples/video/m4v/manifest.json"
+    },
+    {
+      "name": "m4v_sample_file_500KB.m4v",
+      "category": "video",
+      "format": "m4v",
+      "extension": ".m4v",
+      "mime_type": "video/x-m4v",
+      "size_bytes": 488882,
+      "size_human": "477.4 KB",
+      "sha256": "0765de50d94ad3fc0be033b76a04d6349ed4359986bb004080366560dff1419b",
+      "download_url": "https://samplefile.com/samples/download/video/m4v/m4v_sample_file_500KB.m4v/",
+      "format_url": "https://samplefile.com/samples/video/m4v/",
+      "manifest_url": "https://samplefile.com/samples/video/m4v/manifest.json"
+    },
+    {
+      "name": "m4v_sample_file_50KB.m4v",
+      "category": "video",
+      "format": "m4v",
+      "extension": ".m4v",
+      "mime_type": "video/x-m4v",
+      "size_bytes": 51438,
+      "size_human": "50.2 KB",
+      "sha256": "52b019bec7784a5dafa8301399f10a2ccaf9585d88bfe23ccbd0d014e97a511b",
+      "download_url": "https://samplefile.com/samples/download/video/m4v/m4v_sample_file_50KB.m4v/",
+      "format_url": "https://samplefile.com/samples/video/m4v/",
+      "manifest_url": "https://samplefile.com/samples/video/m4v/manifest.json"
+    }
+  ]
+}

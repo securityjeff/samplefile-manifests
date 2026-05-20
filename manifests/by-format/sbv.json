@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "sbv",
+  "count": 4,
+  "api_url": "https://samplefile.com/samples/api/random?format=sbv",
+  "files": [
+    {
+      "name": "sbv_sample_file_1MB.sbv",
+      "category": "subtitle",
+      "format": "sbv",
+      "extension": ".sbv",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 1048576,
+      "size_human": "1.0 MB",
+      "sha256": "dad7bb7bfa48904051643823f7c836444a69c5c5d458975194488fead3028d69",
+      "download_url": "https://samplefile.com/samples/download/subtitle/sbv/sbv_sample_file_1MB.sbv/",
+      "format_url": "https://samplefile.com/samples/subtitle/sbv/",
+      "manifest_url": "https://samplefile.com/samples/subtitle/sbv/manifest.json"
+    },
+    {
+      "name": "sbv_sample_file_200KB.sbv",
+      "category": "subtitle",
+      "format": "sbv",
+      "extension": ".sbv",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 204800,
+      "size_human": "200.0 KB",
+      "sha256": "04be93be7016e35962dbe41dc8f5aa4403e5b4e67e506c104a6cdf3f77d1eede",
+      "download_url": "https://samplefile.com/samples/download/subtitle/sbv/sbv_sample_file_200KB.sbv/",
+      "format_url": "https://samplefile.com/samples/subtitle/sbv/",
+      "manifest_url": "https://samplefile.com/samples/subtitle/sbv/manifest.json"
+    },
+    {
+      "name": "sbv_sample_file_500KB.sbv",
+      "category": "subtitle",
+      "format": "sbv",
+      "extension": ".sbv",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 512000,
+      "size_human": "500.0 KB",
+      "sha256": "417788d14901147f90da95d53bdde11cc8501035c0f397e813d94a99cd25db48",
+      "download_url": "https://samplefile.com/samples/download/subtitle/sbv/sbv_sample_file_500KB.sbv/",
+      "format_url": "https://samplefile.com/samples/subtitle/sbv/",
+      "manifest_url": "https://samplefile.com/samples/subtitle/sbv/manifest.json"
+    },
+    {
+      "name": "sbv_sample_file_50KB.sbv",
+      "category": "subtitle",
+      "format": "sbv",
+      "extension": ".sbv",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 51200,
+      "size_human": "50.0 KB",
+      "sha256": "ffeaeca5e454a8262512dce079f421a2234941578c2da412c4f936675bb01f9b",
+      "download_url": "https://samplefile.com/samples/download/subtitle/sbv/sbv_sample_file_50KB.sbv/",
+      "format_url": "https://samplefile.com/samples/subtitle/sbv/",
+      "manifest_url": "https://samplefile.com/samples/subtitle/sbv/manifest.json"
+    }
+  ]
+}

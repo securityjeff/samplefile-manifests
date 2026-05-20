@@ -1,0 +1,47 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "har",
+  "count": 3,
+  "api_url": "https://samplefile.com/samples/api/random?format=har",
+  "files": [
+    {
+      "name": "har_browser_asset_waterfall_sample.har",
+      "category": "data",
+      "format": "har",
+      "extension": ".har",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 2993,
+      "size_human": "2.9 KB",
+      "sha256": "41c5f1050f13ae51b4ae7037690924c51a668551c8fd7fc8d6497ce91f39c504",
+      "download_url": "https://samplefile.com/samples/download/data/har/har_browser_asset_waterfall_sample.har/",
+      "format_url": "https://samplefile.com/samples/data/har/",
+      "manifest_url": "https://samplefile.com/samples/data/har/manifest.json"
+    },
+    {
+      "name": "har_checkout_api_trace_sample.har",
+      "category": "data",
+      "format": "har",
+      "extension": ".har",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 1811,
+      "size_human": "1.8 KB",
+      "sha256": "0f5b094fc9672b6f753d6884dbf305fdebe9daa9740e8d8b2c21148e412683d1",
+      "download_url": "https://samplefile.com/samples/download/data/har/har_checkout_api_trace_sample.har/",
+      "format_url": "https://samplefile.com/samples/data/har/",
+      "manifest_url": "https://samplefile.com/samples/data/har/manifest.json"
+    },
+    {
+      "name": "har_webhook_retry_session_sample.har",
+      "category": "data",
+      "format": "har",
+      "extension": ".har",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 1844,
+      "size_human": "1.8 KB",
+      "sha256": "f09ee4781a1b1de989bba7c19b6a0af9228be22bf6dc6d08eaeeea474d793020",
+      "download_url": "https://samplefile.com/samples/download/data/har/har_webhook_retry_session_sample.har/",
+      "format_url": "https://samplefile.com/samples/data/har/",
+      "manifest_url": "https://samplefile.com/samples/data/har/manifest.json"
+    }
+  ]
+}

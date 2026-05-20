@@ -1,0 +1,86 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "hcl",
+  "count": 6,
+  "api_url": "https://samplefile.com/samples/api/random?format=hcl",
+  "files": [
+    {
+      "name": "hcl_sample_file_1MB.hcl",
+      "category": "data",
+      "format": "hcl",
+      "extension": ".hcl",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 1048639,
+      "size_human": "1.0 MB",
+      "sha256": "ae1309dcebf264799a6d5dbd2cc739611755543adc81ddb72b2e08fe6c687aed",
+      "download_url": "https://samplefile.com/samples/download/data/hcl/hcl_sample_file_1MB.hcl/",
+      "format_url": "https://samplefile.com/samples/data/hcl/",
+      "manifest_url": "https://samplefile.com/samples/data/hcl/manifest.json"
+    },
+    {
+      "name": "hcl_sample_file_200KB.hcl",
+      "category": "data",
+      "format": "hcl",
+      "extension": ".hcl",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 204800,
+      "size_human": "200.0 KB",
+      "sha256": "116287eb6882b63227d03787cbe0ae92a4561bdd55d3b03fe7c04a6539b7d06a",
+      "download_url": "https://samplefile.com/samples/download/data/hcl/hcl_sample_file_200KB.hcl/",
+      "format_url": "https://samplefile.com/samples/data/hcl/",
+      "manifest_url": "https://samplefile.com/samples/data/hcl/manifest.json"
+    },
+    {
+      "name": "hcl_sample_file_2MB.hcl",
+      "category": "data",
+      "format": "hcl",
+      "extension": ".hcl",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 2097212,
+      "size_human": "2.0 MB",
+      "sha256": "166550afb7c1bd592f7aeb8846a91c3ac97376e286e636623734bac6e40df05b",
+      "download_url": "https://samplefile.com/samples/download/data/hcl/hcl_sample_file_2MB.hcl/",
+      "format_url": "https://samplefile.com/samples/data/hcl/",
+      "manifest_url": "https://samplefile.com/samples/data/hcl/manifest.json"
+    },
+    {
+      "name": "hcl_sample_file_500KB.hcl",
+      "category": "data",
+      "format": "hcl",
+      "extension": ".hcl",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 512000,
+      "size_human": "500.0 KB",
+      "sha256": "56df1b11b063c189655ee98bf57c68914e80848e8a95959b53567dc937900e65",
+      "download_url": "https://samplefile.com/samples/download/data/hcl/hcl_sample_file_500KB.hcl/",
+      "format_url": "https://samplefile.com/samples/data/hcl/",
+      "manifest_url": "https://samplefile.com/samples/data/hcl/manifest.json"
+    },
+    {
+      "name": "hcl_sample_file_50KB.hcl",
+      "category": "data",
+      "format": "hcl",
+      "extension": ".hcl",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 51200,
+      "size_human": "50.0 KB",
+      "sha256": "69830527f5845bf6f05a4dbc2ff176ad14564e5cd03a1175fb6db041c5fc1353",
+      "download_url": "https://samplefile.com/samples/download/data/hcl/hcl_sample_file_50KB.hcl/",
+      "format_url": "https://samplefile.com/samples/data/hcl/",
+      "manifest_url": "https://samplefile.com/samples/data/hcl/manifest.json"
+    },
+    {
+      "name": "hcl_sample_file_5MB.hcl",
+      "category": "data",
+      "format": "hcl",
+      "extension": ".hcl",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 5242940,
+      "size_human": "5.0 MB",
+      "sha256": "dc7c4f2736364da978e7114d85e0972b791c0900b8a515d168bacab3029d928e",
+      "download_url": "https://samplefile.com/samples/download/data/hcl/hcl_sample_file_5MB.hcl/",
+      "format_url": "https://samplefile.com/samples/data/hcl/",
+      "manifest_url": "https://samplefile.com/samples/data/hcl/manifest.json"
+    }
+  ]
+}

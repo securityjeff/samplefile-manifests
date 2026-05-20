@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "wmv",
+  "count": 4,
+  "api_url": "https://samplefile.com/samples/api/random?format=wmv",
+  "files": [
+    {
+      "name": "wmv_15s_sample_file_955KB.wmv",
+      "category": "video",
+      "format": "wmv",
+      "extension": ".wmv",
+      "mime_type": "video/x-ms-wmv",
+      "size_bytes": 976991,
+      "size_human": "954.1 KB",
+      "sha256": "d25633dd859731690652ad54a0300e0dd457c7702a252175e96f0af3840f6188",
+      "download_url": "https://samplefile.com/samples/download/video/wmv/wmv_15s_sample_file_955KB.wmv/",
+      "format_url": "https://samplefile.com/samples/video/wmv/",
+      "manifest_url": "https://samplefile.com/samples/video/wmv/manifest.json"
+    },
+    {
+      "name": "wmv_30s_sample_file_1.9MB.wmv",
+      "category": "video",
+      "format": "wmv",
+      "extension": ".9MB.wmv",
+      "mime_type": "video/x-ms-wmv",
+      "size_bytes": 1949881,
+      "size_human": "1.9 MB",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "download_url": "https://samplefile.com/samples/download/video/wmv/wmv_30s_sample_file_1.9MB.wmv/",
+      "format_url": "https://samplefile.com/samples/video/wmv/",
+      "manifest_url": "https://samplefile.com/samples/video/wmv/manifest.json"
+    },
+    {
+      "name": "wmv_5s_sample_file_323KB.wmv",
+      "category": "video",
+      "format": "wmv",
+      "extension": ".wmv",
+      "mime_type": "video/x-ms-wmv",
+      "size_bytes": 330531,
+      "size_human": "322.8 KB",
+      "sha256": "1e66d2346072fa54425b1d5bd182f2ee48699137570d36ee64529b49f182c104",
+      "download_url": "https://samplefile.com/samples/download/video/wmv/wmv_5s_sample_file_323KB.wmv/",
+      "format_url": "https://samplefile.com/samples/video/wmv/",
+      "manifest_url": "https://samplefile.com/samples/video/wmv/manifest.json"
+    },
+    {
+      "name": "wmv_60s_sample_file_3.7MB.wmv",
+      "category": "video",
+      "format": "wmv",
+      "extension": ".7MB.wmv",
+      "mime_type": "video/x-ms-wmv",
+      "size_bytes": 3898861,
+      "size_human": "3.7 MB",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "download_url": "https://samplefile.com/samples/download/video/wmv/wmv_60s_sample_file_3.7MB.wmv/",
+      "format_url": "https://samplefile.com/samples/video/wmv/",
+      "manifest_url": "https://samplefile.com/samples/video/wmv/manifest.json"
+    }
+  ]
+}

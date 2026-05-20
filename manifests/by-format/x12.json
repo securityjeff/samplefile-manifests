@@ -1,0 +1,47 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "x12",
+  "count": 3,
+  "api_url": "https://samplefile.com/samples/api/random?format=x12",
+  "files": [
+    {
+      "name": "x12_claim_status_277_sample.x12",
+      "category": "data",
+      "format": "x12",
+      "extension": ".x12",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 448,
+      "size_human": "448 B",
+      "sha256": "ca41dd738dcd1df490a3d0238abee392f546882c6d45474133e90a3515c33e67",
+      "download_url": "https://samplefile.com/samples/download/data/x12/x12_claim_status_277_sample.x12/",
+      "format_url": "https://samplefile.com/samples/data/x12/",
+      "manifest_url": "https://samplefile.com/samples/data/x12/manifest.json"
+    },
+    {
+      "name": "x12_invoice_810_sample.x12",
+      "category": "data",
+      "format": "x12",
+      "extension": ".x12",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 376,
+      "size_human": "376 B",
+      "sha256": "1c471d654859c4ba245cf10adc0164e0a51570f928041dde096fa663569d84e6",
+      "download_url": "https://samplefile.com/samples/download/data/x12/x12_invoice_810_sample.x12/",
+      "format_url": "https://samplefile.com/samples/data/x12/",
+      "manifest_url": "https://samplefile.com/samples/data/x12/manifest.json"
+    },
+    {
+      "name": "x12_payment_order_820_sample.x12",
+      "category": "data",
+      "format": "x12",
+      "extension": ".x12",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 433,
+      "size_human": "433 B",
+      "sha256": "a3e18abcd8253020f2a0e63771ab9cb3d1bb2be7bbe9dba40d706604f44ca1e0",
+      "download_url": "https://samplefile.com/samples/download/data/x12/x12_payment_order_820_sample.x12/",
+      "format_url": "https://samplefile.com/samples/data/x12/",
+      "manifest_url": "https://samplefile.com/samples/data/x12/manifest.json"
+    }
+  ]
+}

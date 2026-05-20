@@ -1,0 +1,47 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "dxf",
+  "count": 3,
+  "api_url": "https://samplefile.com/samples/api/random?format=dxf",
+  "files": [
+    {
+      "name": "dxf_floorplan_outline_sample.dxf",
+      "category": "three-d",
+      "format": "dxf",
+      "extension": ".dxf",
+      "mime_type": "image/vnd.dxf",
+      "size_bytes": 302,
+      "size_human": "302 B",
+      "sha256": "5f670530410cbf5370dbe2515733fea320c5547cc81de2bffb618fb0639ce6ac",
+      "download_url": "https://samplefile.com/samples/download/three-d/dxf/dxf_floorplan_outline_sample.dxf/",
+      "format_url": "https://samplefile.com/samples/three-d/dxf/",
+      "manifest_url": "https://samplefile.com/samples/three-d/dxf/manifest.json"
+    },
+    {
+      "name": "dxf_mechanical_bracket_sample.dxf",
+      "category": "three-d",
+      "format": "dxf",
+      "extension": ".dxf",
+      "mime_type": "image/vnd.dxf",
+      "size_bytes": 397,
+      "size_human": "397 B",
+      "sha256": "21566be078310e274d15715736a09313dd419aa7c64786cc9f5dd207dbee0c01",
+      "download_url": "https://samplefile.com/samples/download/three-d/dxf/dxf_mechanical_bracket_sample.dxf/",
+      "format_url": "https://samplefile.com/samples/three-d/dxf/",
+      "manifest_url": "https://samplefile.com/samples/three-d/dxf/manifest.json"
+    },
+    {
+      "name": "dxf_r12_exchange_sample.dxf",
+      "category": "three-d",
+      "format": "dxf",
+      "extension": ".dxf",
+      "mime_type": "image/vnd.dxf",
+      "size_bytes": 6766,
+      "size_human": "6.6 KB",
+      "sha256": "b476d3e53fe24c1db3c701d20b2bebd774f7bd7966b12d81891505b9b29e4d21",
+      "download_url": "https://samplefile.com/samples/download/three-d/dxf/dxf_r12_exchange_sample.dxf/",
+      "format_url": "https://samplefile.com/samples/three-d/dxf/",
+      "manifest_url": "https://samplefile.com/samples/three-d/dxf/manifest.json"
+    }
+  ]
+}

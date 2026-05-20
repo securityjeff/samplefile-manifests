@@ -1,0 +1,34 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "mbox",
+  "count": 2,
+  "api_url": "https://samplefile.com/samples/api/random?format=mbox",
+  "files": [
+    {
+      "name": "mbox_export_review_sample.mbox",
+      "category": "document",
+      "format": "mbox",
+      "extension": ".mbox",
+      "mime_type": "application/mbox",
+      "size_bytes": 2507,
+      "size_human": "2.4 KB",
+      "sha256": "eff8ec87f111e6b0507bfa4dbb8109c4798e4a0b41a6dbf426a0d6c8519c4576",
+      "download_url": "https://samplefile.com/samples/download/document/mbox/mbox_export_review_sample.mbox/",
+      "format_url": "https://samplefile.com/samples/document/mbox/",
+      "manifest_url": "https://samplefile.com/samples/document/mbox/manifest.json"
+    },
+    {
+      "name": "mbox_support_archive_sample.mbox",
+      "category": "document",
+      "format": "mbox",
+      "extension": ".mbox",
+      "mime_type": "application/mbox",
+      "size_bytes": 2398,
+      "size_human": "2.3 KB",
+      "sha256": "2b974b86db1d6d1170692fca6b7e2e41f26d56d190fe0ff67557b6129d282934",
+      "download_url": "https://samplefile.com/samples/download/document/mbox/mbox_support_archive_sample.mbox/",
+      "format_url": "https://samplefile.com/samples/document/mbox/",
+      "manifest_url": "https://samplefile.com/samples/document/mbox/manifest.json"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "hdf5",
+  "count": 3,
+  "api_url": "https://samplefile.com/samples/api/random?format=hdf5",
+  "files": [
+    {
+      "name": "hdf5_big_endian_dataset_sample.h5",
+      "category": "data",
+      "format": "hdf5",
+      "extension": ".h5",
+      "mime_type": "application/x-hdf5",
+      "size_bytes": 72368,
+      "size_human": "70.7 KB",
+      "sha256": "3602ed2a0435f2bfe93c0d89c3615683e46e9717bbe32a02fedcf779bdb406b5",
+      "download_url": "https://samplefile.com/samples/download/data/hdf5/hdf5_big_endian_dataset_sample.h5/",
+      "format_url": "https://samplefile.com/samples/data/hdf5/",
+      "manifest_url": "https://samplefile.com/samples/data/hdf5/manifest.json"
+    },
+    {
+      "name": "hdf5_charset_dataset_sample.h5",
+      "category": "data",
+      "format": "hdf5",
+      "extension": ".h5",
+      "mime_type": "application/x-hdf5",
+      "size_bytes": 8288,
+      "size_human": "8.1 KB",
+      "sha256": "5369018e38eef09f49a0f61f288f7692005995bfd8acd36014cf7b6a57f0d7b2",
+      "download_url": "https://samplefile.com/samples/download/data/hdf5/hdf5_charset_dataset_sample.h5/",
+      "format_url": "https://samplefile.com/samples/data/hdf5/",
+      "manifest_url": "https://samplefile.com/samples/data/hdf5/manifest.json"
+    },
+    {
+      "name": "hdf5_table_dataset_sample.h5",
+      "category": "data",
+      "format": "hdf5",
+      "extension": ".h5",
+      "mime_type": "application/x-hdf5",
+      "size_bytes": 53880,
+      "size_human": "52.6 KB",
+      "sha256": "5762fb7360439a87a4f166b3ec47d3132f7adf35cfc9548269dbb735ab6b0d49",
+      "download_url": "https://samplefile.com/samples/download/data/hdf5/hdf5_table_dataset_sample.h5/",
+      "format_url": "https://samplefile.com/samples/data/hdf5/",
+      "manifest_url": "https://samplefile.com/samples/data/hdf5/manifest.json"
+    }
+  ]
+}

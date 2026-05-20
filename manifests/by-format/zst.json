@@ -1,0 +1,112 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "zst",
+  "count": 8,
+  "api_url": "https://samplefile.com/samples/api/random?format=zst",
+  "files": [
+    {
+      "name": "zst_sample_file_1MB 2.zst",
+      "category": "archive",
+      "format": "zst",
+      "extension": ".zst",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 1048576,
+      "size_human": "1.0 MB",
+      "sha256": "d86d821ef9676fe0a04ab094985f6b35ac2c1a35c721f9f54178776da8713e1b",
+      "download_url": "https://samplefile.com/samples/download/archive/zst/zst_sample_file_1MB 2.zst/",
+      "format_url": "https://samplefile.com/samples/archive/zst/",
+      "manifest_url": "https://samplefile.com/samples/archive/zst/manifest.json"
+    },
+    {
+      "name": "zst_sample_file_1MB.zst",
+      "category": "archive",
+      "format": "zst",
+      "extension": ".zst",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 1048614,
+      "size_human": "1.0 MB",
+      "sha256": "931d1ce316c9a077441be9eab97788009a07e7f3b54d4d29d79178f34496d0d8",
+      "download_url": "https://samplefile.com/samples/download/archive/zst/zst_sample_file_1MB.zst/",
+      "format_url": "https://samplefile.com/samples/archive/zst/",
+      "manifest_url": "https://samplefile.com/samples/archive/zst/manifest.json"
+    },
+    {
+      "name": "zst_sample_file_200KB 2.zst",
+      "category": "archive",
+      "format": "zst",
+      "extension": ".zst",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 204800,
+      "size_human": "200.0 KB",
+      "sha256": "787cda20476a1033329dabc3c9402651b27ed77767acbaaff38c0d5af4bacb9e",
+      "download_url": "https://samplefile.com/samples/download/archive/zst/zst_sample_file_200KB 2.zst/",
+      "format_url": "https://samplefile.com/samples/archive/zst/",
+      "manifest_url": "https://samplefile.com/samples/archive/zst/manifest.json"
+    },
+    {
+      "name": "zst_sample_file_200KB.zst",
+      "category": "archive",
+      "format": "zst",
+      "extension": ".zst",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 204819,
+      "size_human": "200.0 KB",
+      "sha256": "d6b69ff45d85369635541e5448dbd43f65e8be4c7d772773e0122e2155ee84fe",
+      "download_url": "https://samplefile.com/samples/download/archive/zst/zst_sample_file_200KB.zst/",
+      "format_url": "https://samplefile.com/samples/archive/zst/",
+      "manifest_url": "https://samplefile.com/samples/archive/zst/manifest.json"
+    },
+    {
+      "name": "zst_sample_file_500KB 2.zst",
+      "category": "archive",
+      "format": "zst",
+      "extension": ".zst",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 512000,
+      "size_human": "500.0 KB",
+      "sha256": "05249fda9bb670ead2517579af161d5789cdf46138b1fab9216b1d06720dc254",
+      "download_url": "https://samplefile.com/samples/download/archive/zst/zst_sample_file_500KB 2.zst/",
+      "format_url": "https://samplefile.com/samples/archive/zst/",
+      "manifest_url": "https://samplefile.com/samples/archive/zst/manifest.json"
+    },
+    {
+      "name": "zst_sample_file_500KB.zst",
+      "category": "archive",
+      "format": "zst",
+      "extension": ".zst",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 512025,
+      "size_human": "500.0 KB",
+      "sha256": "850df05ea5f8b81607d35699b3edf6e0257cd643c795fd72bc47db715ebf28d7",
+      "download_url": "https://samplefile.com/samples/download/archive/zst/zst_sample_file_500KB.zst/",
+      "format_url": "https://samplefile.com/samples/archive/zst/",
+      "manifest_url": "https://samplefile.com/samples/archive/zst/manifest.json"
+    },
+    {
+      "name": "zst_sample_file_50KB 2.zst",
+      "category": "archive",
+      "format": "zst",
+      "extension": ".zst",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 51200,
+      "size_human": "50.0 KB",
+      "sha256": "f9e8daf12a5a529b4a1962e3733778c03f8be4248a7131761bd2f1d3d52e0e67",
+      "download_url": "https://samplefile.com/samples/download/archive/zst/zst_sample_file_50KB 2.zst/",
+      "format_url": "https://samplefile.com/samples/archive/zst/",
+      "manifest_url": "https://samplefile.com/samples/archive/zst/manifest.json"
+    },
+    {
+      "name": "zst_sample_file_50KB.zst",
+      "category": "archive",
+      "format": "zst",
+      "extension": ".zst",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 51214,
+      "size_human": "50.0 KB",
+      "sha256": "145c5a3e9beb3149349513d2cc19ff031c8efd4a9db98e286b4b03dd53eefb40",
+      "download_url": "https://samplefile.com/samples/download/archive/zst/zst_sample_file_50KB.zst/",
+      "format_url": "https://samplefile.com/samples/archive/zst/",
+      "manifest_url": "https://samplefile.com/samples/archive/zst/manifest.json"
+    }
+  ]
+}

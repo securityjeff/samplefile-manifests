@@ -1,0 +1,99 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "svg",
+  "count": 7,
+  "api_url": "https://samplefile.com/samples/api/random?format=svg",
+  "files": [
+    {
+      "name": "svg_1000x600_sample_file_1KB.svg",
+      "category": "image",
+      "format": "svg",
+      "extension": ".svg",
+      "mime_type": "image/svg+xml",
+      "size_bytes": 249,
+      "size_human": "249 B",
+      "sha256": "17357e113e6fae3d5c80f64bc81632aa5a46bfc9e78b290f04fd4f727ded0e9c",
+      "download_url": "https://samplefile.com/samples/download/image/svg/svg_1000x600_sample_file_1KB.svg/",
+      "format_url": "https://samplefile.com/samples/image/svg/",
+      "manifest_url": "https://samplefile.com/samples/image/svg/manifest.json"
+    },
+    {
+      "name": "svg_100x100_sample_file_1KB.svg",
+      "category": "image",
+      "format": "svg",
+      "extension": ".svg",
+      "mime_type": "image/svg+xml",
+      "size_bytes": 248,
+      "size_human": "248 B",
+      "sha256": "0a7943b241d1483eb99c7f10fb787c291e0c5dead8ba5540af365d058d56a2b6",
+      "download_url": "https://samplefile.com/samples/download/image/svg/svg_100x100_sample_file_1KB.svg/",
+      "format_url": "https://samplefile.com/samples/image/svg/",
+      "manifest_url": "https://samplefile.com/samples/image/svg/manifest.json"
+    },
+    {
+      "name": "svg_2000x1200_sample_file_1KB.svg",
+      "category": "image",
+      "format": "svg",
+      "extension": ".svg",
+      "mime_type": "image/svg+xml",
+      "size_bytes": 250,
+      "size_human": "250 B",
+      "sha256": "db96b8b82081a535e0f84b7bef37e9c7943570d5ca42968c362c9ed52de11f02",
+      "download_url": "https://samplefile.com/samples/download/image/svg/svg_2000x1200_sample_file_1KB.svg/",
+      "format_url": "https://samplefile.com/samples/image/svg/",
+      "manifest_url": "https://samplefile.com/samples/image/svg/manifest.json"
+    },
+    {
+      "name": "svg_500x300_sample_file_1KB.svg",
+      "category": "image",
+      "format": "svg",
+      "extension": ".svg",
+      "mime_type": "image/svg+xml",
+      "size_bytes": 248,
+      "size_human": "248 B",
+      "sha256": "e44bede34ac0d76c5c7320bcee0513a453fce33ce449b773532e4e001a5b4427",
+      "download_url": "https://samplefile.com/samples/download/image/svg/svg_500x300_sample_file_1KB.svg/",
+      "format_url": "https://samplefile.com/samples/image/svg/",
+      "manifest_url": "https://samplefile.com/samples/image/svg/manifest.json"
+    },
+    {
+      "name": "svg_dashboard_wireframe_sample.svg",
+      "category": "image",
+      "format": "svg",
+      "extension": ".svg",
+      "mime_type": "image/svg+xml",
+      "size_bytes": 1690,
+      "size_human": "1.7 KB",
+      "sha256": "169a1a352346500537bd45f3d661bb03876113d6bf1c286c72e9d96417bdbfbe",
+      "download_url": "https://samplefile.com/samples/download/image/svg/svg_dashboard_wireframe_sample.svg/",
+      "format_url": "https://samplefile.com/samples/image/svg/",
+      "manifest_url": "https://samplefile.com/samples/image/svg/manifest.json"
+    },
+    {
+      "name": "svg_floorplan_overlay_sample.svg",
+      "category": "image",
+      "format": "svg",
+      "extension": ".svg",
+      "mime_type": "image/svg+xml",
+      "size_bytes": 1523,
+      "size_human": "1.5 KB",
+      "sha256": "8306cddf0238d23ae7cb48c05becaad16115b93ec48c6dbce69ca245a47964d7",
+      "download_url": "https://samplefile.com/samples/download/image/svg/svg_floorplan_overlay_sample.svg/",
+      "format_url": "https://samplefile.com/samples/image/svg/",
+      "manifest_url": "https://samplefile.com/samples/image/svg/manifest.json"
+    },
+    {
+      "name": "svg_logo_mark_sample.svg",
+      "category": "image",
+      "format": "svg",
+      "extension": ".svg",
+      "mime_type": "image/svg+xml",
+      "size_bytes": 888,
+      "size_human": "888 B",
+      "sha256": "e85020f126f6954d81967df6e5a252fb79e60a1b8ec33af79f08739dbd88c21d",
+      "download_url": "https://samplefile.com/samples/download/image/svg/svg_logo_mark_sample.svg/",
+      "format_url": "https://samplefile.com/samples/image/svg/",
+      "manifest_url": "https://samplefile.com/samples/image/svg/manifest.json"
+    }
+  ]
+}

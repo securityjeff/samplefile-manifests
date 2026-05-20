@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "m4a",
+  "count": 4,
+  "api_url": "https://samplefile.com/samples/api/random?format=m4a",
+  "files": [
+    {
+      "name": "m4a_15s_sample_file_141KB.m4a",
+      "category": "audio",
+      "format": "m4a",
+      "extension": ".m4a",
+      "mime_type": "audio/mp4a-latm",
+      "size_bytes": 143514,
+      "size_human": "140.2 KB",
+      "sha256": "9526e6248b94cc89642543276a7d125123f3522fada31fe1cb7e3f4ecc8c96fc",
+      "download_url": "https://samplefile.com/samples/download/audio/m4a/m4a_15s_sample_file_141KB.m4a/",
+      "format_url": "https://samplefile.com/samples/audio/m4a/",
+      "manifest_url": "https://samplefile.com/samples/audio/m4a/manifest.json"
+    },
+    {
+      "name": "m4a_30s_sample_file_285KB.m4a",
+      "category": "audio",
+      "format": "m4a",
+      "extension": ".m4a",
+      "mime_type": "audio/mp4a-latm",
+      "size_bytes": 291673,
+      "size_human": "284.8 KB",
+      "sha256": "aa8a7f81ada8223a23ecd5300d37cc7729ac64567d3406290f41202c6f5d8d63",
+      "download_url": "https://samplefile.com/samples/download/audio/m4a/m4a_30s_sample_file_285KB.m4a/",
+      "format_url": "https://samplefile.com/samples/audio/m4a/",
+      "manifest_url": "https://samplefile.com/samples/audio/m4a/manifest.json"
+    },
+    {
+      "name": "m4a_5s_sample_file_44KB.m4a",
+      "category": "audio",
+      "format": "m4a",
+      "extension": ".m4a",
+      "mime_type": "audio/mp4a-latm",
+      "size_bytes": 44910,
+      "size_human": "43.9 KB",
+      "sha256": "94a3173ca6038aa0b9fad639ce61e947d18855397b00964f0cac7b9224169538",
+      "download_url": "https://samplefile.com/samples/download/audio/m4a/m4a_5s_sample_file_44KB.m4a/",
+      "format_url": "https://samplefile.com/samples/audio/m4a/",
+      "manifest_url": "https://samplefile.com/samples/audio/m4a/manifest.json"
+    },
+    {
+      "name": "m4a_60s_sample_file_574KB.m4a",
+      "category": "audio",
+      "format": "m4a",
+      "extension": ".m4a",
+      "mime_type": "audio/mp4a-latm",
+      "size_bytes": 587509,
+      "size_human": "573.7 KB",
+      "sha256": "54a2f88a0764889e3511ccd396b89d54ba77ab4bc83da4525b8dc9244e5148e1",
+      "download_url": "https://samplefile.com/samples/download/audio/m4a/m4a_60s_sample_file_574KB.m4a/",
+      "format_url": "https://samplefile.com/samples/audio/m4a/",
+      "manifest_url": "https://samplefile.com/samples/audio/m4a/manifest.json"
+    }
+  ]
+}

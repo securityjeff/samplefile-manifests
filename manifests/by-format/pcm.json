@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "pcm",
+  "count": 4,
+  "api_url": "https://samplefile.com/samples/api/random?format=pcm",
+  "files": [
+    {
+      "name": "pcm_15s_sample_file_1.3MB.pcm",
+      "category": "audio",
+      "format": "pcm",
+      "extension": ".3MB.pcm",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 1323000,
+      "size_human": "1.3 MB",
+      "sha256": "46402bf49c8637c29e0b3475df78a94e7e8d1bfcdb1cadcc6789d1d8bd55c669",
+      "download_url": "https://samplefile.com/samples/download/audio/pcm/pcm_15s_sample_file_1.3MB.pcm/",
+      "format_url": "https://samplefile.com/samples/audio/pcm/",
+      "manifest_url": "https://samplefile.com/samples/audio/pcm/manifest.json"
+    },
+    {
+      "name": "pcm_30s_sample_file_2.5MB.pcm",
+      "category": "audio",
+      "format": "pcm",
+      "extension": ".5MB.pcm",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 2646000,
+      "size_human": "2.5 MB",
+      "sha256": "b98f6307d7c027d3a145369f2954577383a6b21e7067d157a700753b31e7300a",
+      "download_url": "https://samplefile.com/samples/download/audio/pcm/pcm_30s_sample_file_2.5MB.pcm/",
+      "format_url": "https://samplefile.com/samples/audio/pcm/",
+      "manifest_url": "https://samplefile.com/samples/audio/pcm/manifest.json"
+    },
+    {
+      "name": "pcm_5s_sample_file_431KB.pcm",
+      "category": "audio",
+      "format": "pcm",
+      "extension": ".pcm",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 441000,
+      "size_human": "430.7 KB",
+      "sha256": "68ab9e124dcfa263e8db5841e353eeeedc14704402d7de08fee052cabb68597c",
+      "download_url": "https://samplefile.com/samples/download/audio/pcm/pcm_5s_sample_file_431KB.pcm/",
+      "format_url": "https://samplefile.com/samples/audio/pcm/",
+      "manifest_url": "https://samplefile.com/samples/audio/pcm/manifest.json"
+    },
+    {
+      "name": "pcm_60s_sample_file_5.0MB.pcm",
+      "category": "audio",
+      "format": "pcm",
+      "extension": ".0MB.pcm",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 5292000,
+      "size_human": "5.0 MB",
+      "sha256": "5a6f31380a92a3ca32e42b38b741a750cfddf3bc3f5feb37b9a9ffcdfcc4afa2",
+      "download_url": "https://samplefile.com/samples/download/audio/pcm/pcm_60s_sample_file_5.0MB.pcm/",
+      "format_url": "https://samplefile.com/samples/audio/pcm/",
+      "manifest_url": "https://samplefile.com/samples/audio/pcm/manifest.json"
+    }
+  ]
+}

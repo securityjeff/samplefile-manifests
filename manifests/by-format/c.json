@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "c",
+  "count": 4,
+  "api_url": "https://samplefile.com/samples/api/random?format=c",
+  "files": [
+    {
+      "name": "c_sample_file_1MB.c",
+      "category": "code",
+      "format": "c",
+      "extension": ".c",
+      "mime_type": "text/x-c",
+      "size_bytes": 1048576,
+      "size_human": "1.0 MB",
+      "sha256": "245cb0c4085722d66b83e0d4408f2aae4ac6401b48b47f2be51ada1a46444a1b",
+      "download_url": "https://samplefile.com/samples/download/code/c/c_sample_file_1MB.c/",
+      "format_url": "https://samplefile.com/samples/code/c/",
+      "manifest_url": "https://samplefile.com/samples/code/c/manifest.json"
+    },
+    {
+      "name": "c_sample_file_200KB.c",
+      "category": "code",
+      "format": "c",
+      "extension": ".c",
+      "mime_type": "text/x-c",
+      "size_bytes": 204800,
+      "size_human": "200.0 KB",
+      "sha256": "a840b9bdfb7b0ef3e525780572cf053574c1fb343681ddb933ab4edbcaa55277",
+      "download_url": "https://samplefile.com/samples/download/code/c/c_sample_file_200KB.c/",
+      "format_url": "https://samplefile.com/samples/code/c/",
+      "manifest_url": "https://samplefile.com/samples/code/c/manifest.json"
+    },
+    {
+      "name": "c_sample_file_500KB.c",
+      "category": "code",
+      "format": "c",
+      "extension": ".c",
+      "mime_type": "text/x-c",
+      "size_bytes": 512000,
+      "size_human": "500.0 KB",
+      "sha256": "54ba456b2fb68a86312c1b5830be8b822fee45d774a874c8542dec86ed3432ec",
+      "download_url": "https://samplefile.com/samples/download/code/c/c_sample_file_500KB.c/",
+      "format_url": "https://samplefile.com/samples/code/c/",
+      "manifest_url": "https://samplefile.com/samples/code/c/manifest.json"
+    },
+    {
+      "name": "c_sample_file_50KB.c",
+      "category": "code",
+      "format": "c",
+      "extension": ".c",
+      "mime_type": "text/x-c",
+      "size_bytes": 51200,
+      "size_human": "50.0 KB",
+      "sha256": "95770c0abf456c93c417e602da8aaedfe0925a352b4023f388475bc560ed86b8",
+      "download_url": "https://samplefile.com/samples/download/code/c/c_sample_file_50KB.c/",
+      "format_url": "https://samplefile.com/samples/code/c/",
+      "manifest_url": "https://samplefile.com/samples/code/c/manifest.json"
+    }
+  ]
+}

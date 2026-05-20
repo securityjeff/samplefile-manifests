@@ -1,0 +1,47 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "qif",
+  "count": 3,
+  "api_url": "https://samplefile.com/samples/api/random?format=qif",
+  "files": [
+    {
+      "name": "qif_checking_register_sample.qif",
+      "category": "data",
+      "format": "qif",
+      "extension": ".qif",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 256,
+      "size_human": "256 B",
+      "sha256": "c7f8a8c4fc7e35828545ca611b667fe189c90d03dedb4cc34e3873ed22a2491b",
+      "download_url": "https://samplefile.com/samples/download/data/qif/qif_checking_register_sample.qif/",
+      "format_url": "https://samplefile.com/samples/data/qif/",
+      "manifest_url": "https://samplefile.com/samples/data/qif/manifest.json"
+    },
+    {
+      "name": "qif_credit_card_register_sample.qif",
+      "category": "data",
+      "format": "qif",
+      "extension": ".qif",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 224,
+      "size_human": "224 B",
+      "sha256": "2f4c090cb44b6ffa7931d14653122267538082cff76f78080d1f3c0770b4fb94",
+      "download_url": "https://samplefile.com/samples/download/data/qif/qif_credit_card_register_sample.qif/",
+      "format_url": "https://samplefile.com/samples/data/qif/",
+      "manifest_url": "https://samplefile.com/samples/data/qif/manifest.json"
+    },
+    {
+      "name": "qif_split_transaction_sample.qif",
+      "category": "data",
+      "format": "qif",
+      "extension": ".qif",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 136,
+      "size_human": "136 B",
+      "sha256": "68cc840e73ed90b1b89b8e6ea3d10709990d4b217ab762910be17815d29fd700",
+      "download_url": "https://samplefile.com/samples/download/data/qif/qif_split_transaction_sample.qif/",
+      "format_url": "https://samplefile.com/samples/data/qif/",
+      "manifest_url": "https://samplefile.com/samples/data/qif/manifest.json"
+    }
+  ]
+}

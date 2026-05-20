@@ -1,0 +1,47 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "step",
+  "count": 3,
+  "api_url": "https://samplefile.com/samples/api/random?format=step",
+  "files": [
+    {
+      "name": "step_assembly_exchange_sample.step",
+      "category": "three-d",
+      "format": "step",
+      "extension": ".step",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 1544,
+      "size_human": "1.5 KB",
+      "sha256": "b55ca67f8d68350aba7c0079507ac2b63fdcd23fc332b669d76ca3a3812b4b3f",
+      "download_url": "https://samplefile.com/samples/download/three-d/step/step_assembly_exchange_sample.step/",
+      "format_url": "https://samplefile.com/samples/three-d/step/",
+      "manifest_url": "https://samplefile.com/samples/three-d/step/manifest.json"
+    },
+    {
+      "name": "step_block_part_sample.step",
+      "category": "three-d",
+      "format": "step",
+      "extension": ".step",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 1371,
+      "size_human": "1.3 KB",
+      "sha256": "94353b4938d4df40cb1eca524901887f8f9297750600129432e7e086955a66e0",
+      "download_url": "https://samplefile.com/samples/download/three-d/step/step_block_part_sample.step/",
+      "format_url": "https://samplefile.com/samples/three-d/step/",
+      "manifest_url": "https://samplefile.com/samples/three-d/step/manifest.json"
+    },
+    {
+      "name": "step_reference_exchange_sample.step",
+      "category": "three-d",
+      "format": "step",
+      "extension": ".step",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 517,
+      "size_human": "517 B",
+      "sha256": "2f4d41778d1e464bb0159d301aa17769cbf266c39c3b86d7b8f03913eb1880aa",
+      "download_url": "https://samplefile.com/samples/download/three-d/step/step_reference_exchange_sample.step/",
+      "format_url": "https://samplefile.com/samples/three-d/step/",
+      "manifest_url": "https://samplefile.com/samples/three-d/step/manifest.json"
+    }
+  ]
+}

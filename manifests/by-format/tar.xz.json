@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "tar.xz",
+  "count": 4,
+  "api_url": "https://samplefile.com/samples/api/random?format=tar.xz",
+  "files": [
+    {
+      "name": "tar.xz_sample_file_1MB.tar.xz",
+      "category": "archive",
+      "format": "tar.xz",
+      "extension": ".xz_sample_file_1MB.tar.xz",
+      "mime_type": "application/x-tar",
+      "size_bytes": 1049616,
+      "size_human": "1.0 MB",
+      "sha256": "da4bd2723a223c35f3a41e0f34d7f3047ff202758b2614c26750b9e7785b4012",
+      "download_url": "https://samplefile.com/samples/download/archive/tar.xz/tar.xz_sample_file_1MB.tar.xz/",
+      "format_url": "https://samplefile.com/samples/archive/tar.xz/",
+      "manifest_url": "https://samplefile.com/samples/archive/tar.xz/manifest.json"
+    },
+    {
+      "name": "tar.xz_sample_file_200KB.tar.xz",
+      "category": "archive",
+      "format": "tar.xz",
+      "extension": ".xz_sample_file_200KB.tar.xz",
+      "mime_type": "application/x-tar",
+      "size_bytes": 205836,
+      "size_human": "201.0 KB",
+      "sha256": "70f41817bd39d791eaef5815905dc81c2ab86d4161d2fefbb781ee8797f508ed",
+      "download_url": "https://samplefile.com/samples/download/archive/tar.xz/tar.xz_sample_file_200KB.tar.xz/",
+      "format_url": "https://samplefile.com/samples/archive/tar.xz/",
+      "manifest_url": "https://samplefile.com/samples/archive/tar.xz/manifest.json"
+    },
+    {
+      "name": "tar.xz_sample_file_500KB.tar.xz",
+      "category": "archive",
+      "format": "tar.xz",
+      "extension": ".xz_sample_file_500KB.tar.xz",
+      "mime_type": "application/x-tar",
+      "size_bytes": 513144,
+      "size_human": "501.1 KB",
+      "sha256": "15adeb754fce2f9711212b93c989d58fe8065a9becf481ef22acca780a9f1de1",
+      "download_url": "https://samplefile.com/samples/download/archive/tar.xz/tar.xz_sample_file_500KB.tar.xz/",
+      "format_url": "https://samplefile.com/samples/archive/tar.xz/",
+      "manifest_url": "https://samplefile.com/samples/archive/tar.xz/manifest.json"
+    },
+    {
+      "name": "tar.xz_sample_file_50KB.tar.xz",
+      "category": "archive",
+      "format": "tar.xz",
+      "extension": ".xz_sample_file_50KB.tar.xz",
+      "mime_type": "application/x-tar",
+      "size_bytes": 52128,
+      "size_human": "50.9 KB",
+      "sha256": "31aadc2369a27e6471808434b00085faef9fb664b2425cac7951d5e2317107f9",
+      "download_url": "https://samplefile.com/samples/download/archive/tar.xz/tar.xz_sample_file_50KB.tar.xz/",
+      "format_url": "https://samplefile.com/samples/archive/tar.xz/",
+      "manifest_url": "https://samplefile.com/samples/archive/tar.xz/manifest.json"
+    }
+  ]
+}

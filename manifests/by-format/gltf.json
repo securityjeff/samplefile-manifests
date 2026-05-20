@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "gltf",
+  "count": 4,
+  "api_url": "https://samplefile.com/samples/api/random?format=gltf",
+  "files": [
+    {
+      "name": "gltf_sample_file_1MB.gltf",
+      "category": "three-d",
+      "format": "gltf",
+      "extension": ".gltf",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 1048576,
+      "size_human": "1.0 MB",
+      "sha256": "1371a1c3d681af35d6614b789377cb7b44862d857747e221109b782fe66211ca",
+      "download_url": "https://samplefile.com/samples/download/three-d/gltf/gltf_sample_file_1MB.gltf/",
+      "format_url": "https://samplefile.com/samples/three-d/gltf/",
+      "manifest_url": "https://samplefile.com/samples/three-d/gltf/manifest.json"
+    },
+    {
+      "name": "gltf_sample_file_200KB.gltf",
+      "category": "three-d",
+      "format": "gltf",
+      "extension": ".gltf",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 204800,
+      "size_human": "200.0 KB",
+      "sha256": "d3f4837ae3cebc7780125bff28f55896db06576be7c8b08309836cf65d422c06",
+      "download_url": "https://samplefile.com/samples/download/three-d/gltf/gltf_sample_file_200KB.gltf/",
+      "format_url": "https://samplefile.com/samples/three-d/gltf/",
+      "manifest_url": "https://samplefile.com/samples/three-d/gltf/manifest.json"
+    },
+    {
+      "name": "gltf_sample_file_500KB.gltf",
+      "category": "three-d",
+      "format": "gltf",
+      "extension": ".gltf",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 512000,
+      "size_human": "500.0 KB",
+      "sha256": "c44a6f130e0771eec2944a6e715e1b681f773d98c47f0535c4f5db1fd47d35a7",
+      "download_url": "https://samplefile.com/samples/download/three-d/gltf/gltf_sample_file_500KB.gltf/",
+      "format_url": "https://samplefile.com/samples/three-d/gltf/",
+      "manifest_url": "https://samplefile.com/samples/three-d/gltf/manifest.json"
+    },
+    {
+      "name": "gltf_sample_file_50KB.gltf",
+      "category": "three-d",
+      "format": "gltf",
+      "extension": ".gltf",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 51200,
+      "size_human": "50.0 KB",
+      "sha256": "569acd524ee3700a4676cdcee9405364e38631cc9587d2b8a5d28014afc2a952",
+      "download_url": "https://samplefile.com/samples/download/three-d/gltf/gltf_sample_file_50KB.gltf/",
+      "format_url": "https://samplefile.com/samples/three-d/gltf/",
+      "manifest_url": "https://samplefile.com/samples/three-d/gltf/manifest.json"
+    }
+  ]
+}

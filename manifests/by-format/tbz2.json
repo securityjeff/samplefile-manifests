@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "tbz2",
+  "count": 4,
+  "api_url": "https://samplefile.com/samples/api/random?format=tbz2",
+  "files": [
+    {
+      "name": "tbz2_sample_file_1MB.tbz2",
+      "category": "archive",
+      "format": "tbz2",
+      "extension": ".tbz2",
+      "mime_type": "application/x-tar",
+      "size_bytes": 1053573,
+      "size_human": "1.0 MB",
+      "sha256": "34735723e40e2a02738a79e0004d76c5d9cde28f1d176698067d870d14a0daa6",
+      "download_url": "https://samplefile.com/samples/download/archive/tbz2/tbz2_sample_file_1MB.tbz2/",
+      "format_url": "https://samplefile.com/samples/archive/tbz2/",
+      "manifest_url": "https://samplefile.com/samples/archive/tbz2/manifest.json"
+    },
+    {
+      "name": "tbz2_sample_file_200KB.tbz2",
+      "category": "archive",
+      "format": "tbz2",
+      "extension": ".tbz2",
+      "mime_type": "application/x-tar",
+      "size_bytes": 206251,
+      "size_human": "201.4 KB",
+      "sha256": "6892b47cb9e405490160f50e6cbc30d5c7d3bece58489c8499a1374d9f9b3f1e",
+      "download_url": "https://samplefile.com/samples/download/archive/tbz2/tbz2_sample_file_200KB.tbz2/",
+      "format_url": "https://samplefile.com/samples/archive/tbz2/",
+      "manifest_url": "https://samplefile.com/samples/archive/tbz2/manifest.json"
+    },
+    {
+      "name": "tbz2_sample_file_500KB.tbz2",
+      "category": "archive",
+      "format": "tbz2",
+      "extension": ".tbz2",
+      "mime_type": "application/x-tar",
+      "size_bytes": 514967,
+      "size_human": "502.9 KB",
+      "sha256": "9c510c6154462ff1f0b5c8326116c1aea9d13b384e2b6d7b31f5ebb5d942132c",
+      "download_url": "https://samplefile.com/samples/download/archive/tbz2/tbz2_sample_file_500KB.tbz2/",
+      "format_url": "https://samplefile.com/samples/archive/tbz2/",
+      "manifest_url": "https://samplefile.com/samples/archive/tbz2/manifest.json"
+    },
+    {
+      "name": "tbz2_sample_file_50KB.tbz2",
+      "category": "archive",
+      "format": "tbz2",
+      "extension": ".tbz2",
+      "mime_type": "application/x-tar",
+      "size_bytes": 51894,
+      "size_human": "50.7 KB",
+      "sha256": "cba5425aeffce3dfcdad1a0da943168859ff6152f581a67b1fae07ce5c7ff578",
+      "download_url": "https://samplefile.com/samples/download/archive/tbz2/tbz2_sample_file_50KB.tbz2/",
+      "format_url": "https://samplefile.com/samples/archive/tbz2/",
+      "manifest_url": "https://samplefile.com/samples/archive/tbz2/manifest.json"
+    }
+  ]
+}

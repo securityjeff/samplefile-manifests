@@ -1,0 +1,47 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "msgpack",
+  "count": 3,
+  "api_url": "https://samplefile.com/samples/api/random?format=msgpack",
+  "files": [
+    {
+      "name": "msgpack_cache_payload_sample.msgpack",
+      "category": "data",
+      "format": "msgpack",
+      "extension": ".msgpack",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 130,
+      "size_human": "130 B",
+      "sha256": "565fc210a41bad9416d74ac55d33d996316afdbf708d74d3e67e254434850595",
+      "download_url": "https://samplefile.com/samples/download/data/msgpack/msgpack_cache_payload_sample.msgpack/",
+      "format_url": "https://samplefile.com/samples/data/msgpack/",
+      "manifest_url": "https://samplefile.com/samples/data/msgpack/manifest.json"
+    },
+    {
+      "name": "msgpack_event_batch_sample.msgpack",
+      "category": "data",
+      "format": "msgpack",
+      "extension": ".msgpack",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 153,
+      "size_human": "153 B",
+      "sha256": "d6a4f471b5111c22eec827ff8bd26bd2ee86238967fbe51a8cd9676c166e65f6",
+      "download_url": "https://samplefile.com/samples/download/data/msgpack/msgpack_event_batch_sample.msgpack/",
+      "format_url": "https://samplefile.com/samples/data/msgpack/",
+      "manifest_url": "https://samplefile.com/samples/data/msgpack/manifest.json"
+    },
+    {
+      "name": "msgpack_nested_session_sample.msgpack",
+      "category": "data",
+      "format": "msgpack",
+      "extension": ".msgpack",
+      "mime_type": "application/octet-stream",
+      "size_bytes": 108,
+      "size_human": "108 B",
+      "sha256": "c3c15a732fa0334a4e4021c0c4c11e0ac695db26238319a568450acd1297d764",
+      "download_url": "https://samplefile.com/samples/download/data/msgpack/msgpack_nested_session_sample.msgpack/",
+      "format_url": "https://samplefile.com/samples/data/msgpack/",
+      "manifest_url": "https://samplefile.com/samples/data/msgpack/manifest.json"
+    }
+  ]
+}

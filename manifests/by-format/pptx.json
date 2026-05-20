@@ -1,0 +1,73 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "pptx",
+  "count": 5,
+  "api_url": "https://samplefile.com/samples/api/random?format=pptx",
+  "files": [
+    {
+      "name": "pptx_sample_file_10MB.pptx",
+      "category": "document",
+      "format": "pptx",
+      "extension": ".pptx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size_bytes": 9811803,
+      "size_human": "9.4 MB",
+      "sha256": "5ccd6ec1de59d310430e11726e59e17cdc6aa69132477ede5b2fc4128ceba5bc",
+      "download_url": "https://samplefile.com/samples/download/document/pptx/pptx_sample_file_10MB.pptx/",
+      "format_url": "https://samplefile.com/samples/document/pptx/",
+      "manifest_url": "https://samplefile.com/samples/document/pptx/manifest.json"
+    },
+    {
+      "name": "pptx_sample_file_1MB.pptx",
+      "category": "document",
+      "format": "pptx",
+      "extension": ".pptx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size_bytes": 31265,
+      "size_human": "30.5 KB",
+      "sha256": "6ad445df41daafe05f24f172b0b01a1b1d4c6a4adba4fd5460154472c57a203d",
+      "download_url": "https://samplefile.com/samples/download/document/pptx/pptx_sample_file_1MB.pptx/",
+      "format_url": "https://samplefile.com/samples/document/pptx/",
+      "manifest_url": "https://samplefile.com/samples/document/pptx/manifest.json"
+    },
+    {
+      "name": "pptx_sample_file_200KB.pptx",
+      "category": "document",
+      "format": "pptx",
+      "extension": ".pptx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size_bytes": 28404,
+      "size_human": "27.7 KB",
+      "sha256": "2414c43eae3f72f8a570704f6c54a43814d7590d8515b7ff922d3222bbd96081",
+      "download_url": "https://samplefile.com/samples/download/document/pptx/pptx_sample_file_200KB.pptx/",
+      "format_url": "https://samplefile.com/samples/document/pptx/",
+      "manifest_url": "https://samplefile.com/samples/document/pptx/manifest.json"
+    },
+    {
+      "name": "pptx_sample_file_500KB.pptx",
+      "category": "document",
+      "format": "pptx",
+      "extension": ".pptx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size_bytes": 29446,
+      "size_human": "28.8 KB",
+      "sha256": "085feff7c3414f9ab2db8f7354b8984fba6d5c7fcc5b8c1caa8fb55990ce6f0a",
+      "download_url": "https://samplefile.com/samples/download/document/pptx/pptx_sample_file_500KB.pptx/",
+      "format_url": "https://samplefile.com/samples/document/pptx/",
+      "manifest_url": "https://samplefile.com/samples/document/pptx/manifest.json"
+    },
+    {
+      "name": "pptx_sample_file_50KB.pptx",
+      "category": "document",
+      "format": "pptx",
+      "extension": ".pptx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size_bytes": 27872,
+      "size_human": "27.2 KB",
+      "sha256": "2227d7da1874c465f90112ce5957f8d5e10432198b7cb715b7221a6bef643ecc",
+      "download_url": "https://samplefile.com/samples/download/document/pptx/pptx_sample_file_50KB.pptx/",
+      "format_url": "https://samplefile.com/samples/document/pptx/",
+      "manifest_url": "https://samplefile.com/samples/document/pptx/manifest.json"
+    }
+  ]
+}

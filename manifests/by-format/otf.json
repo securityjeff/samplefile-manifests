@@ -1,0 +1,21 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "otf",
+  "count": 1,
+  "api_url": "https://samplefile.com/samples/api/random?format=otf",
+  "files": [
+    {
+      "name": "font.otf",
+      "category": "font",
+      "format": "otf",
+      "extension": ".otf",
+      "mime_type": "font/otf",
+      "size_bytes": 759720,
+      "size_human": "741.9 KB",
+      "sha256": "ae7b7855e115a5966d8b1b3f80f254ccc117ec86f9965e202ee2940453837280",
+      "download_url": "https://samplefile.com/samples/download/font/otf/font.otf/",
+      "format_url": "https://samplefile.com/samples/font/otf/",
+      "manifest_url": "https://samplefile.com/samples/font/otf/manifest.json"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "tgz",
+  "count": 4,
+  "api_url": "https://samplefile.com/samples/api/random?format=tgz",
+  "files": [
+    {
+      "name": "tgz_sample_file_1MB.tgz",
+      "category": "archive",
+      "format": "tgz",
+      "extension": ".tgz",
+      "mime_type": "application/x-tar",
+      "size_bytes": 1048954,
+      "size_human": "1.0 MB",
+      "sha256": "c537e697282416f3fc2a0fd69facca787cb40c62fb6b988a7aca5e084cedf1a8",
+      "download_url": "https://samplefile.com/samples/download/archive/tgz/tgz_sample_file_1MB.tgz/",
+      "format_url": "https://samplefile.com/samples/archive/tgz/",
+      "manifest_url": "https://samplefile.com/samples/archive/tgz/manifest.json"
+    },
+    {
+      "name": "tgz_sample_file_200KB.tgz",
+      "category": "archive",
+      "format": "tgz",
+      "extension": ".tgz",
+      "mime_type": "application/x-tar",
+      "size_bytes": 205073,
+      "size_human": "200.3 KB",
+      "sha256": "0e7be7ee9c27492c5c36f195618ab2cb3a57f6a62d3c198a651c496c18c074e1",
+      "download_url": "https://samplefile.com/samples/download/archive/tgz/tgz_sample_file_200KB.tgz/",
+      "format_url": "https://samplefile.com/samples/archive/tgz/",
+      "manifest_url": "https://samplefile.com/samples/archive/tgz/manifest.json"
+    },
+    {
+      "name": "tgz_sample_file_500KB.tgz",
+      "category": "archive",
+      "format": "tgz",
+      "extension": ".tgz",
+      "mime_type": "application/x-tar",
+      "size_bytes": 512320,
+      "size_human": "500.3 KB",
+      "sha256": "48a1ceb01976b177d1bd1a7ff6128b9ea1ec14c657a1f8a12d90b82d99328ca2",
+      "download_url": "https://samplefile.com/samples/download/archive/tgz/tgz_sample_file_500KB.tgz/",
+      "format_url": "https://samplefile.com/samples/archive/tgz/",
+      "manifest_url": "https://samplefile.com/samples/archive/tgz/manifest.json"
+    },
+    {
+      "name": "tgz_sample_file_50KB.tgz",
+      "category": "archive",
+      "format": "tgz",
+      "extension": ".tgz",
+      "mime_type": "application/x-tar",
+      "size_bytes": 51451,
+      "size_human": "50.2 KB",
+      "sha256": "31b8f2ad77e4ee3a76fa2c4409a01733b000992b3e6462aeca574ca193dd1834",
+      "download_url": "https://samplefile.com/samples/download/archive/tgz/tgz_sample_file_50KB.tgz/",
+      "format_url": "https://samplefile.com/samples/archive/tgz/",
+      "manifest_url": "https://samplefile.com/samples/archive/tgz/manifest.json"
+    }
+  ]
+}

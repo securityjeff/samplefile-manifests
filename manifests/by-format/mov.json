@@ -1,0 +1,73 @@
+{
+  "generated_at": "2026-05-20T18:34:01Z",
+  "format": "mov",
+  "count": 5,
+  "api_url": "https://samplefile.com/samples/api/random?format=mov",
+  "files": [
+    {
+      "name": "mov_15s_sample_file_868KB.mov",
+      "category": "video",
+      "format": "mov",
+      "extension": ".mov",
+      "mime_type": "video/quicktime",
+      "size_bytes": 888039,
+      "size_human": "867.2 KB",
+      "sha256": "e0c772b6b4f7e77c60ed9385b03407a6ab6ca24ca531b189f7942147a4276bcf",
+      "download_url": "https://samplefile.com/samples/download/video/mov/mov_15s_sample_file_868KB.mov/",
+      "format_url": "https://samplefile.com/samples/video/mov/",
+      "manifest_url": "https://samplefile.com/samples/video/mov/manifest.json"
+    },
+    {
+      "name": "mov_30s_sample_file_1.7MB.mov",
+      "category": "video",
+      "format": "mov",
+      "extension": ".7MB.mov",
+      "mime_type": "video/quicktime",
+      "size_bytes": 1792221,
+      "size_human": "1.7 MB",
+      "sha256": "78d1d0db2b3b5b25f087eb3f923b7185f8bd2e858281efcb5f8720cb04920e83",
+      "download_url": "https://samplefile.com/samples/download/video/mov/mov_30s_sample_file_1.7MB.mov/",
+      "format_url": "https://samplefile.com/samples/video/mov/",
+      "manifest_url": "https://samplefile.com/samples/video/mov/manifest.json"
+    },
+    {
+      "name": "mov_5s_sample_file_279KB.mov",
+      "category": "video",
+      "format": "mov",
+      "extension": ".mov",
+      "mime_type": "video/quicktime",
+      "size_bytes": 285023,
+      "size_human": "278.3 KB",
+      "sha256": "ba8f64984311f9a8d4f1628f700419783c306811dcf7d46c99a03e38bfe3f7bf",
+      "download_url": "https://samplefile.com/samples/download/video/mov/mov_5s_sample_file_279KB.mov/",
+      "format_url": "https://samplefile.com/samples/video/mov/",
+      "manifest_url": "https://samplefile.com/samples/video/mov/manifest.json"
+    },
+    {
+      "name": "mov_60s_sample_file_3.4MB.mov",
+      "category": "video",
+      "format": "mov",
+      "extension": ".4MB.mov",
+      "mime_type": "video/quicktime",
+      "size_bytes": 3609697,
+      "size_human": "3.4 MB",
+      "sha256": "1799324db5d76d1f439c7078e8732a1da0673152e035b56e830f02750a04f872",
+      "download_url": "https://samplefile.com/samples/download/video/mov/mov_60s_sample_file_3.4MB.mov/",
+      "format_url": "https://samplefile.com/samples/video/mov/",
+      "manifest_url": "https://samplefile.com/samples/video/mov/manifest.json"
+    },
+    {
+      "name": "mov_h264_aac_edit_sample.mov",
+      "category": "video",
+      "format": "mov",
+      "extension": ".mov",
+      "mime_type": "video/quicktime",
+      "size_bytes": 111092,
+      "size_human": "108.5 KB",
+      "sha256": "9e811e9e748e099492577fb5873e796f5c90b5eab853bee003f682904fe704b7",
+      "download_url": "https://samplefile.com/samples/download/video/mov/mov_h264_aac_edit_sample.mov/",
+      "format_url": "https://samplefile.com/samples/video/mov/",
+      "manifest_url": "https://samplefile.com/samples/video/mov/manifest.json"
+    }
+  ]
+}
